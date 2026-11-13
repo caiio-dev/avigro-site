@@ -3,3 +3,6 @@ public/assets/videos/
 *.mov
 *.avi
 *.mkv
+
+/storage/curriculos/*
+!/storage/curriculos/.gitkeep

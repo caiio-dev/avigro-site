@@ -1,0 +1,971 @@
+/* ========================================
+   PRIVACIDADE E PROTEÇÃO DE DADOS - AVIGRO
+======================================== */
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.privacy-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 520px;
+    padding: 150px 0 100px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #B9141B 0%,
+            #EB1E25 100%
+        );
+
+    overflow: hidden;
+}
+
+.privacy-hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    top: -170px;
+    right: -100px;
+
+    background: rgba(245, 205, 88, 0.13);
+
+    border-radius: 50%;
+}
+
+.privacy-hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    bottom: -150px;
+    left: -70px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border-radius: 50%;
+}
+
+.privacy-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.privacy-label {
+    display: inline-block;
+
+    margin-bottom: 15px;
+
+    color: #EB1E25;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.privacy-hero .privacy-label {
+    color: #F5CD58;
+}
+
+.privacy-hero h1 {
+    max-width: 850px;
+
+    margin: 0 0 25px;
+
+    color: #FFFFFF;
+
+    font-size: clamp(44px, 5vw, 72px);
+    font-weight: 700;
+
+    line-height: 1.08;
+}
+
+.privacy-hero p {
+    max-width: 700px;
+
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.90);
+
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   CONTEÚDO
+======================================== */
+
+.privacy-content {
+    padding: 110px 0;
+
+    background: #EEEDEB;
+}
+
+.privacy-container {
+    max-width: 1120px;
+}
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.privacy-header {
+    max-width: 800px;
+
+    margin: 0 auto 80px;
+
+    text-align: center;
+}
+
+.privacy-header h2 {
+    margin: 0 0 25px;
+
+    color: #EB1E25;
+
+    font-size: clamp(38px, 4vw, 56px);
+
+    line-height: 1.1;
+}
+
+.privacy-header p {
+    margin: 0;
+
+    color: #555555;
+
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.privacy-update {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+    padding: 12px 18px;
+
+    background: #FFFFFF;
+
+    color: #555555;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.privacy-update i {
+    color: #EB1E25;
+}
+
+
+/* ========================================
+   SEÇÕES
+======================================== */
+
+.privacy-section {
+    position: relative;
+    overflow: hidden;
+
+    display: grid;
+
+    grid-template-columns: 90px 1fr;
+
+    gap: 35px;
+
+    margin-bottom: 35px;
+
+    padding: 50px;
+
+    background: #FFFFFF;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.04);
+
+    opacity: 1;
+    transform: translateY(0);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* só esconde se o JavaScript estiver ativo */
+html.privacy-effects-ready .privacy-section {
+    opacity: 0;
+    transform: translateY(35px);
+}
+
+html.privacy-effects-ready .privacy-section.privacy-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.privacy-section:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.10);
+}
+
+
+/* brilho passando pelo card */
+.privacy-section::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -130%;
+
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.60),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+
+    transition: left 0.8s ease;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+.privacy-section:hover::before {
+    left: 140%;
+}
+
+.privacy-section > * {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* ========================================
+   ÍCONES
+======================================== */
+
+.privacy-section-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 75px;
+    height: 75px;
+
+    background: #EB1E25;
+
+    color: #F5CD58;
+
+    border-radius: 50%;
+
+    font-size: 27px;
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.privacy-section:hover .privacy-section-icon {
+    transform: scale(1.08) rotate(-4deg);
+
+    background: #F5CD58;
+
+    color: #B9141B;
+
+    box-shadow:
+        0 10px 25px rgba(235, 30, 37, 0.18);
+}
+
+
+/* ========================================
+   NUMERAÇÃO
+======================================== */
+
+.privacy-number {
+    position: relative;
+
+    display: inline-block;
+
+    margin-bottom: 8px;
+
+    color: #EB1E25;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.privacy-number::after {
+    content: "";
+
+    display: block;
+
+    width: 0;
+    height: 2px;
+
+    margin-top: 5px;
+
+    background: #EB1E25;
+
+    transition: width 0.35s ease;
+}
+
+.privacy-section:hover .privacy-number::after {
+    width: 30px;
+}
+
+
+/* ========================================
+   TÍTULOS
+======================================== */
+
+.privacy-section h2 {
+    margin: 0 0 20px;
+
+    color: #EB1E25;
+
+    font-size: 32px;
+
+    line-height: 1.2;
+}
+
+.privacy-section h3 {
+    margin: 30px 0 10px;
+
+    color: #333333;
+
+    font-size: 19px;
+}
+
+
+/* ========================================
+   TEXTOS
+======================================== */
+
+.privacy-section p {
+    margin: 0 0 18px;
+
+    color: #555555;
+
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.privacy-section p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   CONTATO
+======================================== */
+
+.privacy-contact {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 5px;
+
+    color: #EB1E25;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.privacy-contact:hover {
+    color: #B9141B;
+    transform: translateX(3px);
+}
+
+.privacy-dpo {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    margin-top: 28px;
+
+    padding: 22px;
+
+    background: #EEEDEB;
+
+    border-left: 4px solid #EB1E25;
+
+    border-radius: 8px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.privacy-dpo:hover {
+    transform: translateX(5px);
+
+    border-color: #F5CD58;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.privacy-dpo strong {
+    color: #EB1E25;
+}
+
+
+/* ========================================
+   CARDS PEQUENOS
+======================================== */
+
+.privacy-list-cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 230px));
+
+    gap: 15px;
+
+    margin: 25px 0 30px;
+}
+
+.privacy-list-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    background: #EEEDEB;
+
+    border-radius: 10px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.privacy-list-card:hover {
+    transform: translateY(-5px);
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.privacy-list-card i {
+    color: #EB1E25;
+
+    font-size: 22px;
+
+    transition: transform 0.3s ease;
+}
+
+.privacy-list-card:hover i {
+    transform: scale(1.15);
+}
+
+.privacy-list-card strong {
+    color: #333333;
+}
+
+
+/* ========================================
+   LISTA
+======================================== */
+
+.privacy-list {
+    margin: 20px 0 0;
+
+    padding-left: 20px;
+}
+
+.privacy-list li {
+    margin-bottom: 10px;
+
+    color: #555555;
+
+    font-size: 16px;
+}
+
+
+/* ========================================
+   DIREITOS
+======================================== */
+
+.privacy-rights {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+
+    margin-top: 30px;
+}
+
+.privacy-right {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 13px;
+
+    padding: 20px;
+
+    background: #EEEDEB;
+
+    border-radius: 10px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.privacy-right:hover {
+    transform: translateY(-4px);
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.privacy-right i {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 28px;
+
+    width: 28px;
+    height: 28px;
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+
+    border-radius: 50%;
+
+    font-size: 11px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.privacy-right:hover i {
+    transform: scale(1.12);
+
+    background: #B9141B;
+}
+
+.privacy-right span {
+    color: #555555;
+
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+
+/* ========================================
+   AVISO
+======================================== */
+
+.privacy-callout {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    margin-top: 30px;
+
+    padding: 22px;
+
+    background: #F5CD58;
+
+    border-radius: 10px;
+
+    color: #B9141B;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.privacy-callout:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.privacy-callout i {
+    margin-top: 4px;
+
+    font-size: 22px;
+}
+
+.privacy-callout p {
+    margin: 0;
+
+    color: #6B5100;
+}
+
+
+/* ========================================
+   BOTÃO
+======================================== */
+
+.privacy-main-button {
+    position: relative;
+
+    overflow: hidden;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+    padding: 14px 24px;
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.privacy-main-button:hover {
+    transform: translateY(-4px);
+
+    background: #F5CD58;
+
+    color: #B9141B;
+
+    box-shadow:
+        0 12px 25px rgba(235, 30, 37, 0.25);
+}
+
+.privacy-main-button::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+
+    transition: left 0.6s ease;
+
+    pointer-events: none;
+}
+
+.privacy-main-button:hover::before {
+    left: 140%;
+}
+
+
+/* ========================================
+   FINAL
+======================================== */
+
+.privacy-final {
+    position: relative;
+
+    overflow: hidden;
+
+    margin-top: 70px;
+
+    padding: 70px 50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #B9141B,
+            #EB1E25
+        );
+
+    color: #FFFFFF;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.privacy-final:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 22px 50px rgba(0, 0, 0, 0.16);
+}
+
+.privacy-final > i {
+    margin-bottom: 25px;
+
+    color: #F5CD58;
+
+    font-size: 50px;
+
+    animation: privacyPulse 2.8s ease-in-out infinite;
+}
+
+.privacy-final h2 {
+    max-width: 700px;
+
+    margin: 0 auto 20px;
+
+    color: #FFFFFF;
+
+    font-size: clamp(32px, 4vw, 48px);
+
+    line-height: 1.15;
+}
+
+.privacy-final p {
+    margin: 0 auto 25px;
+
+    color: rgba(255, 255, 255, 0.90);
+
+    font-size: 17px;
+}
+
+.privacy-main-button-light {
+    background: #FFFFFF;
+
+    color: #EB1E25;
+}
+
+.privacy-main-button-light:hover {
+    background: #F5CD58;
+
+    color: #B9141B;
+}
+
+
+/* ========================================
+   ANIMAÇÕES DO HERO
+======================================== */
+
+.privacy-hero .privacy-label {
+    animation: privacyFadeUp 0.6s ease both;
+}
+
+.privacy-hero h1 {
+    animation: privacyFadeUp 0.8s ease 0.12s both;
+}
+
+.privacy-hero p {
+    animation: privacyFadeUp 0.8s ease 0.24s both;
+}
+
+
+/* ========================================
+   KEYFRAMES
+======================================== */
+
+@keyframes privacyFadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes privacyPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.10);
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVO
+======================================== */
+
+@media (max-width: 900px) {
+
+    .privacy-content {
+        padding: 80px 0;
+    }
+
+    .privacy-section {
+        grid-template-columns: 70px 1fr;
+
+        padding: 38px;
+
+        gap: 25px;
+    }
+
+    .privacy-section-icon {
+        width: 60px;
+        height: 60px;
+
+        font-size: 22px;
+    }
+
+    .privacy-rights {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 650px) {
+
+    .privacy-hero {
+        min-height: auto;
+
+        padding: 120px 0 70px;
+    }
+
+    .privacy-hero h1 {
+        font-size: 40px;
+    }
+
+    .privacy-hero p {
+        font-size: 16px;
+    }
+
+    .privacy-content {
+        padding: 65px 0;
+    }
+
+    .privacy-header {
+        margin-bottom: 50px;
+    }
+
+    .privacy-section {
+        display: block;
+
+        padding: 30px 24px;
+    }
+
+    .privacy-section-icon {
+        margin-bottom: 25px;
+    }
+
+    .privacy-section h2 {
+        font-size: 27px;
+    }
+
+    .privacy-list-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .privacy-final {
+        padding: 50px 25px;
+    }
+
+}
+
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .privacy-hero .privacy-label,
+    .privacy-hero h1,
+    .privacy-hero p,
+    .privacy-section,
+    .privacy-final > i {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+}

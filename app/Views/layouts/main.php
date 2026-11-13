@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -45,7 +44,9 @@
         rel="stylesheet"
         href="/Site_Avigro_MVC/public/assets/css/navbar.css">
 
-
+    <link
+        rel="stylesheet"
+        href="/Site_Avigro_MVC/public/assets/css/privacidade.css">
     <!-- ========================================
          ANIMAÇÕES
     ======================================== -->
@@ -94,6 +95,10 @@
     <link
         rel="stylesheet"
         href="/Site_Avigro_MVC/public/assets/css/social.css">
+
+    <link
+        rel="stylesheet"
+        href="/Site_Avigro_MVC/public/assets/css/carreiras.css">
 
 
     <!-- ========================================
@@ -182,6 +187,10 @@
     <script
         src="/Site_Avigro_MVC/public/assets/js/products.js">
     </script>
+
+    <script src="/Site_Avigro_MVC/public/assets/js/privacidade.js"></script>
+
+    <script src="/Site_Avigro_MVC/public/assets/js/carreiras.js"></script>
 
 
     <!-- ========================================

@@ -2,37 +2,61 @@
 
 return [
 
-    /*
-    ============================================================
-    QUANDO O RH PASSAR AS VAGAS, CADASTRE NESTE FORMATO:
-
     [
-        'id' => 'auxiliar-producao',
-        'titulo' => 'Auxiliar de Produção',
+        'id' => 'teste-auxiliar-producao',
+
+        'titulo' => 'Auxiliar de Produção - TESTE',
+
         'setor' => 'Produção',
-        'local' => 'Conceição da Feira - BA',
+
         'tipo' => 'Presencial',
+
         'contrato' => 'CLT',
 
-        'resumo' => 'Breve descrição da oportunidade.',
+        'local' => 'Conceição da Feira - BA',
 
-        'descricao' => '
-            Descrição completa da vaga.
-        ',
+        'resumo' =>
+            'Vaga criada exclusivamente para testar o sistema de candidaturas do novo site da AVIGRO.',
+
+        'descricao' =>
+            'Esta é uma vaga temporária criada exclusivamente para validação do sistema de recrutamento do site.
+
+O objetivo é testar a página de detalhes da oportunidade, o formulário de candidatura, o envio do currículo e o registro das informações no banco de dados.
+
+Esta vaga não representa uma oportunidade real de contratação e deverá ser removida após a conclusão dos testes.',
+
+        'responsabilidades' => [
+
+            'Auxiliar nas atividades operacionais do setor.',
+
+            'Seguir os procedimentos e orientações da equipe responsável.',
+
+            'Manter organização e atenção durante a execução das atividades.',
+
+            'Cumprir os procedimentos internos de segurança e qualidade.',
+
+        ],
 
         'requisitos' => [
-            'Requisito 1',
-            'Requisito 2',
-            'Requisito 3'
+
+            'Ensino médio completo ou em andamento.',
+
+            'Disponibilidade para trabalho presencial.',
+
+            'Organização e responsabilidade.',
+
+            'Facilidade para trabalhar em equipe.',
+
         ],
 
         'diferenciais' => [
-            'Diferencial 1',
-            'Diferencial 2'
-        ]
-    ],
 
-    ============================================================
-    */
+            'Experiência anterior em ambiente industrial.',
+
+            'Experiência em atividades de produção.',
+
+        ],
+
+    ],
 
 ];

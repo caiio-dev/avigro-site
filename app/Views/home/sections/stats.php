@@ -3,35 +3,67 @@
     <div class="container stats-container">
 
         <div class="stats-header">
-            <span>NOSSA HISTÓRIA</span>
+
+            <span>
+                NOSSA HISTÓRIA
+            </span>
 
             <h2>
                 Uma história construída
                 <br>
                 com dedicação.
             </h2>
+
         </div>
 
         <div class="stats-grid">
 
             <div class="stat-item">
-                <strong>60+</strong>
-                <span>Anos de história</span>
+
+                <strong>
+                    60+
+                </strong>
+
+                <span>
+                    Anos de história
+                </span>
+
             </div>
 
             <div class="stat-item">
-                <strong>000+</strong>
-                <span>Colaboradores</span>
+
+                <strong>
+                    1.000+
+                </strong>
+
+                <span>
+                    Colaboradores
+                </span>
+
             </div>
 
             <div class="stat-item">
-                <strong>00+</strong>
-                <span>Produtos</span>
+
+                <strong>
+                    40
+                </strong>
+
+                <span>
+                    Produtos
+                </span>
+
             </div>
 
             <div class="stat-item">
-                <strong>1957</strong>
-                <span>Ano de fundação</span>
+
+                <strong>
+                    1957
+                </strong>
+
+                <span>
+                    Ano de fundação
+                </span>
+
             </div>
 
         </div>

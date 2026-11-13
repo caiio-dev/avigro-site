@@ -12,10 +12,12 @@
 
                 <a
                     href="/Site_Avigro_MVC/public/"
-                    class="footer-logo">
+                    class="footer-logo"
+                >
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/logo.png"
-                        alt="AVIGRO">
+                        alt="AVIGRO"
+                    >
                 </a>
 
                 <p>
@@ -35,7 +37,8 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Instagram da AVIGRO"
-                        title="Instagram">
+                        title="Instagram"
+                    >
                         <i class="fa-brands fa-instagram"></i>
                     </a>
 
@@ -75,20 +78,26 @@
                     </li>
 
                     <li>
-                        <a href="/Site_Avigro_MVC/public/#receitas">
+                        <a href="/Site_Avigro_MVC/public/index.php?route=receitas">
                             Receitas
                         </a>
                     </li>
 
                     <li>
-                        <a href="#">
-                            Notícias
+                        <a href="/Site_Avigro_MVC/public/index.php?route=social">
+                            Social
                         </a>
                     </li>
 
                     <li>
                         <a href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco">
                             Trabalhe Conosco
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/Site_Avigro_MVC/public/index.php?route=privacidade">
+                            Privacidade e Proteção de Dados
                         </a>
                     </li>
 
@@ -150,6 +159,19 @@
 
                     </li>
 
+
+                    <!-- PRIVACIDADE / DPO -->
+
+                    <li>
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <a href="mailto:dpo@avigro.com.br">
+                            dpo@avigro.com.br
+                        </a>
+
+                    </li>
+
                 </ul>
 
             </div>
@@ -172,7 +194,8 @@
                         loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade"
                         allowfullscreen
-                        title="Localização da AVIGRO">
+                        title="Localização da AVIGRO"
+                    >
                     </iframe>
 
                 </div>
@@ -192,6 +215,16 @@
                 &copy; <?= date('Y') ?> AVIGRO.
                 Todos os direitos reservados.
             </p>
+
+
+            <div class="footer-bottom-links">
+
+                <a href="/Site_Avigro_MVC/public/index.php?route=privacidade">
+                    Privacidade e Proteção de Dados
+                </a>
+
+            </div>
+
 
             <p>
                 Desenvolvido para AVIGRO

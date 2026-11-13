@@ -1,8 +1,23 @@
 <?php
 
 $title = $vaga
-    ? 'AVIGRO | ' . $vaga['titulo']
+    ? 'AVIGRO | ' . ($vaga['titulo'] ?? 'Vaga')
     : 'AVIGRO | Vaga não encontrada';
+
+
+/* ========================================
+   FUNÇÃO PARA ESCAPAR TEXTO
+======================================== */
+
+$escape = function ($valor): string {
+
+    return htmlspecialchars(
+        (string) $valor,
+        ENT_QUOTES,
+        'UTF-8'
+    );
+};
+
 
 ob_start();
 
@@ -14,20 +29,28 @@ ob_start();
     <div class="container">
 
 
+        <!-- ========================================
+             VOLTAR
+        ======================================== -->
+
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco"
-            class="career-back"
+            href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco#vagas"
+            class="social-back"
         >
 
             <i class="fa-solid fa-arrow-left"></i>
 
-            Voltar para oportunidades
+            Voltar para vagas
 
         </a>
 
 
         <?php if ($vaga === null): ?>
 
+
+            <!-- ========================================
+                 VAGA NÃO ENCONTRADA
+            ======================================== -->
 
             <div class="career-not-found">
 
@@ -42,6 +65,18 @@ ob_start();
                     ou pode ter sido encerrada.
                 </p>
 
+
+                <a
+                    href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco"
+                    class="career-apply-button"
+                >
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Ver outras oportunidades
+
+                </a>
+
             </div>
 
 
@@ -55,71 +90,90 @@ ob_start();
             <div class="career-detail-header">
 
 
-                <span class="careers-label">
+                <?php if (!empty($vaga['setor'])): ?>
 
-                    <?= htmlspecialchars(
-                        $vaga['setor'],
-                        ENT_QUOTES,
-                        'UTF-8'
-                    ) ?>
+                    <span class="careers-label">
 
-                </span>
+                        <?= $escape($vaga['setor']) ?>
+
+                    </span>
+
+                <?php endif; ?>
 
 
                 <h1>
 
-                    <?= htmlspecialchars(
-                        $vaga['titulo'],
-                        ENT_QUOTES,
-                        'UTF-8'
+                    <?= $escape(
+                        $vaga['titulo']
+                        ?? ''
                     ) ?>
 
                 </h1>
 
 
+                <!-- ========================================
+                     INFORMAÇÕES DA VAGA
+                ======================================== -->
+
                 <div class="career-detail-meta">
 
 
-                    <span>
+                    <?php if (!empty($vaga['local'])): ?>
 
-                        <i class="fa-solid fa-location-dot"></i>
+                        <span>
 
-                        <?= htmlspecialchars(
-                            $vaga['local'],
-                            ENT_QUOTES,
-                            'UTF-8'
-                        ) ?>
+                            <i class="fa-solid fa-location-dot"></i>
 
-                    </span>
+                            <?= $escape($vaga['local']) ?>
 
+                        </span>
 
-                    <span>
-
-                        <i class="fa-solid fa-building"></i>
-
-                        <?= htmlspecialchars(
-                            $vaga['tipo'],
-                            ENT_QUOTES,
-                            'UTF-8'
-                        ) ?>
-
-                    </span>
+                    <?php endif; ?>
 
 
-                    <span>
+                    <?php if (!empty($vaga['tipo'])): ?>
 
-                        <i class="fa-solid fa-file-contract"></i>
+                        <span>
 
-                        <?= htmlspecialchars(
-                            $vaga['contrato'],
-                            ENT_QUOTES,
-                            'UTF-8'
-                        ) ?>
+                            <i class="fa-solid fa-building"></i>
 
-                    </span>
+                            <?= $escape($vaga['tipo']) ?>
+
+                        </span>
+
+                    <?php endif; ?>
+
+
+                    <?php if (!empty($vaga['contrato'])): ?>
+
+                        <span>
+
+                            <i class="fa-solid fa-file-contract"></i>
+
+                            <?= $escape($vaga['contrato']) ?>
+
+                        </span>
+
+                    <?php endif; ?>
 
 
                 </div>
+
+
+                <!-- ========================================
+                     CTA PRINCIPAL
+                ======================================== -->
+
+                <a
+                    href="/Site_Avigro_MVC/public/index.php?route=candidatar&id=<?= urlencode($vaga['id']) ?>"
+                    class="career-apply-button"
+                >
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Candidatar-se à vaga
+
+                </a>
 
 
             </div>
@@ -132,36 +186,48 @@ ob_start();
             <div class="career-detail-grid">
 
 
+                <!-- ========================================
+                     COLUNA PRINCIPAL
+                ======================================== -->
+
                 <div class="career-detail-content">
 
 
-                    <section class="career-detail-section">
+                    <!-- ========================================
+                         DESCRIÇÃO
+                    ======================================== -->
 
-                        <span class="careers-label">
-                            SOBRE A VAGA
-                        </span>
+                    <?php if (!empty($vaga['descricao'])): ?>
 
-                        <h2>
-                            Descrição da oportunidade
-                        </h2>
+                        <section class="career-detail-section">
 
+                            <span class="careers-label">
+                                SOBRE A VAGA
+                            </span>
 
-                        <p>
-
-                            <?= nl2br(
-                                htmlspecialchars(
-                                    $vaga['descricao'],
-                                    ENT_QUOTES,
-                                    'UTF-8'
-                                )
-                            ) ?>
-
-                        </p>
-
-                    </section>
+                            <h2>
+                                Descrição da oportunidade
+                            </h2>
 
 
-                    <!-- REQUISITOS -->
+                            <p>
+
+                                <?= nl2br(
+                                    $escape(
+                                        $vaga['descricao']
+                                    )
+                                ) ?>
+
+                            </p>
+
+                        </section>
+
+                    <?php endif; ?>
+
+
+                    <!-- ========================================
+                         REQUISITOS
+                    ======================================== -->
 
                     <?php if (!empty($vaga['requisitos'])): ?>
 
@@ -178,7 +244,10 @@ ob_start();
 
                             <ul class="career-list">
 
-                                <?php foreach ($vaga['requisitos'] as $requisito): ?>
+                                <?php foreach (
+                                    $vaga['requisitos']
+                                    as $requisito
+                                ): ?>
 
                                     <li>
 
@@ -186,10 +255,8 @@ ob_start();
 
                                         <span>
 
-                                            <?= htmlspecialchars(
-                                                $requisito,
-                                                ENT_QUOTES,
-                                                'UTF-8'
+                                            <?= $escape(
+                                                $requisito
                                             ) ?>
 
                                         </span>
@@ -205,7 +272,9 @@ ob_start();
                     <?php endif; ?>
 
 
-                    <!-- DIFERENCIAIS -->
+                    <!-- ========================================
+                         DIFERENCIAIS
+                    ======================================== -->
 
                     <?php if (!empty($vaga['diferenciais'])): ?>
 
@@ -222,7 +291,10 @@ ob_start();
 
                             <ul class="career-list">
 
-                                <?php foreach ($vaga['diferenciais'] as $diferencial): ?>
+                                <?php foreach (
+                                    $vaga['diferenciais']
+                                    as $diferencial
+                                ): ?>
 
                                     <li>
 
@@ -230,10 +302,56 @@ ob_start();
 
                                         <span>
 
-                                            <?= htmlspecialchars(
-                                                $diferencial,
-                                                ENT_QUOTES,
-                                                'UTF-8'
+                                            <?= $escape(
+                                                $diferencial
+                                            ) ?>
+
+                                        </span>
+
+                                    </li>
+
+                                <?php endforeach; ?>
+
+                            </ul>
+
+                        </section>
+
+                    <?php endif; ?>
+
+
+                    <!-- ========================================
+                         RESPONSABILIDADES
+                         OPCIONAL
+                    ======================================== -->
+
+                    <?php if (!empty($vaga['responsabilidades'])): ?>
+
+                        <section class="career-detail-section">
+
+                            <span class="careers-label">
+                                ATIVIDADES
+                            </span>
+
+                            <h2>
+                                Principais responsabilidades
+                            </h2>
+
+
+                            <ul class="career-list">
+
+                                <?php foreach (
+                                    $vaga['responsabilidades']
+                                    as $responsabilidade
+                                ): ?>
+
+                                    <li>
+
+                                        <i class="fa-solid fa-check"></i>
+
+                                        <span>
+
+                                            <?= $escape(
+                                                $responsabilidade
                                             ) ?>
 
                                         </span>
@@ -253,10 +371,17 @@ ob_start();
 
 
                 <!-- ========================================
-                     FORMULÁRIO
+                     COLUNA LATERAL
                 ======================================== -->
 
                 <aside class="career-application">
+
+
+                    <div class="career-application-icon">
+
+                        <i class="fa-solid fa-user-plus"></i>
+
+                    </div>
 
 
                     <span class="careers-label">
@@ -265,166 +390,71 @@ ob_start();
 
 
                     <h2>
-                        Candidate-se
+                        Interessado nesta oportunidade?
                     </h2>
 
 
                     <p>
-                        Preencha seus dados para demonstrar
-                        interesse nesta oportunidade.
+                        Clique no botão abaixo para preencher
+                        seus dados e enviar seu currículo para
+                        esta vaga.
                     </p>
 
 
-                    <form
-                        id="careerApplicationForm"
-                        class="career-form"
-                        enctype="multipart/form-data"
+                    <a
+                        href="/Site_Avigro_MVC/public/index.php?route=candidatar&id=<?= urlencode($vaga['id']) ?>"
+                        class="career-apply-button"
                     >
 
+                        <i class="fa-solid fa-paper-plane"></i>
 
-                        <input
-                            type="hidden"
-                            name="vaga"
-                            value="<?= htmlspecialchars(
-                                $vaga['titulo'],
-                                ENT_QUOTES,
-                                'UTF-8'
-                            ) ?>"
-                        >
+                        Candidatar-se à vaga
+
+                    </a>
 
 
-                        <!-- NOME -->
+                    <div class="career-application-divider"></div>
 
-                        <div class="career-form-group">
 
-                            <label for="nome">
-                                Nome completo *
-                            </label>
+                    <p class="career-application-secondary">
 
-                            <input
-                                type="text"
-                                id="nome"
-                                name="nome"
-                                required
+                        Esta vaga não combina com o seu perfil?
+
+                    </p>
+
+
+                    <a
+                        href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco#banco-talentos"
+                        class="career-talent-link"
+                    >
+
+                        <i class="fa-solid fa-users"></i>
+
+                        Cadastrar no Banco de Talentos
+
+                    </a>
+
+
+                    <div class="career-privacy-note">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <span>
+
+                            Seus dados serão tratados conforme
+                            nosso
+
+                            <a
+                                href="/Site_Avigro_MVC/public/index.php?route=privacidade"
+                                target="_blank"
+                                rel="noopener noreferrer"
                             >
+                                Aviso de Privacidade
+                            </a>.
 
-                        </div>
+                        </span>
 
-
-                        <!-- EMAIL -->
-
-                        <div class="career-form-group">
-
-                            <label for="email">
-                                E-mail *
-                            </label>
-
-                            <input
-                                type="email"
-                                id="email"
-                                name="email"
-                                required
-                            >
-
-                        </div>
-
-
-                        <!-- TELEFONE -->
-
-                        <div class="career-form-group">
-
-                            <label for="telefone">
-                                Telefone *
-                            </label>
-
-                            <input
-                                type="tel"
-                                id="telefone"
-                                name="telefone"
-                                required
-                            >
-
-                        </div>
-
-
-                        <!-- CIDADE -->
-
-                        <div class="career-form-group">
-
-                            <label for="cidade">
-                                Cidade *
-                            </label>
-
-                            <input
-                                type="text"
-                                id="cidade"
-                                name="cidade"
-                                required
-                            >
-
-                        </div>
-
-
-                        <!-- CURRÍCULO -->
-
-                        <div class="career-form-group">
-
-                            <label for="curriculo">
-                                Currículo
-                            </label>
-
-                            <input
-                                type="file"
-                                id="curriculo"
-                                name="curriculo"
-                                accept=".pdf,.doc,.docx"
-                            >
-
-                            <small>
-                                PDF, DOC ou DOCX.
-                            </small>
-
-                        </div>
-
-
-                        <!-- MENSAGEM -->
-
-                        <div class="career-form-group">
-
-                            <label for="mensagem">
-                                Mensagem
-                            </label>
-
-                            <textarea
-                                id="mensagem"
-                                name="mensagem"
-                                rows="5"
-                            ></textarea>
-
-                        </div>
-
-
-                        <button
-                            type="submit"
-                            class="career-submit"
-                        >
-
-                            Enviar candidatura
-
-                            <i class="fa-solid fa-paper-plane"></i>
-
-                        </button>
-
-
-                        <p class="career-form-notice">
-
-                            O envio online será habilitado
-                            na próxima etapa de desenvolvimento.
-
-                        </p>
-
-
-                    </form>
+                    </div>
 
 
                 </aside>

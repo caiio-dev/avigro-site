@@ -31,8 +31,7 @@
                 <h3>Qualidade</h3>
 
                 <p>
-                    Processos orientados pela busca
-                    constante por qualidade.
+                    Processos orientados pela busca constante pela qualidade.
                 </p>
 
             </article>
@@ -63,8 +62,7 @@
                 <h3>Tecnologia</h3>
 
                 <p>
-                    Tecnologia e processos modernos
-                    para melhorar continuamente.
+                    Tecnologia e processos modernos para garantir eficiência e evolução contínua.
                 </p>
 
             </article>

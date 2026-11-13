@@ -526,7 +526,7 @@ ob_start();
 
 
 <!-- ========================================
-     MISSÃO / VISÃO / VALORES
+     MISSÃO E VISÃO
 ======================================== -->
 
 <section class="company-values">
@@ -544,8 +544,8 @@ ob_start();
             </h2>
 
             <p>
-                Compromissos que fazem parte da atuação
-                e da história da empresa.
+                Princípios que direcionam nossas decisões,
+                nosso crescimento e nossa forma de trabalhar.
             </p>
 
         </div>
@@ -561,11 +561,13 @@ ob_start();
                 <i class="fa-solid fa-bullseye"></i>
 
                 <h3>
-                    Missão
+                    Nossa Missão
                 </h3>
 
                 <p>
-                    Gerar empregos para os conterrâneos.
+                    Oferecer alimentos saudáveis de forma sustentável,
+                    gerando resultados dentro da ética e legalidade,
+                    preservando o legado dos fundadores.
                 </p>
 
             </article>
@@ -578,28 +580,152 @@ ob_start();
                 <i class="fa-solid fa-eye"></i>
 
                 <h3>
-                    Visão
+                    Nossa Visão
                 </h3>
 
                 <p>
-                    Movimentar a economia da cidade.
+                    Expandir nacional e internacionalmente,
+                    oferecendo proteína animal com qualidade superior,
+                    prezando pela integridade em todos os processos.
                 </p>
 
             </article>
 
 
-            <!-- VALORES -->
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     VALORES
+======================================== -->
+
+<section class="company-values company-values-list">
+
+    <div class="container">
+
+        <div class="company-values-header">
+
+            <span class="company-label">
+                NOSSOS VALORES
+            </span>
+
+            <h2>
+                Valores que fazem parte
+                da nossa identidade
+            </h2>
+
+        </div>
+
+
+        <div class="company-values-grid">
+
+
+            <!-- AMOR -->
 
             <article class="company-value-card">
 
                 <i class="fa-solid fa-heart"></i>
 
                 <h3>
-                    Valores
+                    Amor
                 </h3>
 
                 <p>
-                    Ajudar famílias.
+                    Amor em tudo que faz.
+                </p>
+
+            </article>
+
+
+            <!-- PESSOAS -->
+
+            <article class="company-value-card">
+
+                <i class="fa-solid fa-people-group"></i>
+
+                <h3>
+                    Valorização de pessoas
+                </h3>
+
+                <p>
+                    Pessoas fazem parte da essência
+                    e do desenvolvimento da AVIGRO.
+                </p>
+
+            </article>
+
+
+            <!-- INOVAÇÃO -->
+
+            <article class="company-value-card">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                <h3>
+                    Inovação
+                </h3>
+
+                <p>
+                    Evoluir continuamente e buscar
+                    novas formas de fazer melhor.
+                </p>
+
+            </article>
+
+
+            <!-- GOVERNANÇA -->
+
+            <article class="company-value-card">
+
+                <i class="fa-solid fa-building-columns"></i>
+
+                <h3>
+                    Governança
+                </h3>
+
+                <p>
+                    Atuar com responsabilidade,
+                    organização e transparência.
+                </p>
+
+            </article>
+
+
+            <!-- RESPEITO -->
+
+            <article class="company-value-card">
+
+                <i class="fa-solid fa-handshake"></i>
+
+                <h3>
+                    Respeito
+                </h3>
+
+                <p>
+                    Construir relações baseadas
+                    em respeito e confiança.
+                </p>
+
+            </article>
+
+
+            <!-- ORGULHO -->
+
+            <article class="company-value-card">
+
+                <i class="fa-solid fa-star"></i>
+
+                <h3>
+                    Orgulho de ser AVIGRO
+                </h3>
+
+                <p>
+                    Valorizar nossa história,
+                    nossa empresa e tudo o que construímos.
                 </p>
 
             </article>
@@ -616,7 +742,7 @@ ob_start();
      NOSSO LEGADO
 ======================================== -->
 
-<section class="company-values">
+<section class="company-values company-values-legacy">
 
     <div class="container">
 
