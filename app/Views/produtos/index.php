@@ -68,32 +68,28 @@ ob_start();
             <button
                 type="button"
                 class="product-filter active"
-                data-filter="todos"
-            >
+                data-filter="todos">
                 Todos
             </button>
 
             <button
                 type="button"
                 class="product-filter"
-                data-filter="bandejas"
-            >
+                data-filter="bandejas">
                 Bandejas
             </button>
 
             <button
                 type="button"
                 class="product-filter"
-                data-filter="temperados"
-            >
+                data-filter="temperados">
                 Temperados
             </button>
 
             <button
                 type="button"
                 class="product-filter"
-                data-filter="congelados"
-            >
+                data-filter="congelados">
                 Congelados
             </button>
 
@@ -116,15 +112,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/asa1.png"
-                        alt="Asa de frango Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/ASINHA.png"
+                        alt="Asa de frango Avigro">
 
                 </div>
 
@@ -144,8 +138,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=asa"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -159,15 +152,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/coxa2.png"
-                        alt="Coxa de frango Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/COXA.png"
+                        alt="Coxa de frango Avigro">
 
                 </div>
 
@@ -187,8 +178,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxa"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -202,15 +192,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/sobrecoxa2.png"
-                        alt="Sobrecoxa de frango Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/SOBRECOXA.png"
+                        alt="Sobrecoxa de frango Avigro">
 
                 </div>
 
@@ -230,8 +218,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=sobrecoxa"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -245,15 +232,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/CORACAO.png"
-                        alt="Coração de frango Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/CORAÇÃO.png"
+                        alt="Coração de frango Avigro">
 
                 </div>
 
@@ -273,8 +258,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=coracao"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -288,15 +272,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/COXINHA DA ASA.png"
-                        alt="Coxinha da asa Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/COXINHA-DA-ASA.png"
+                        alt="Coxinha da asa Avigro">
 
                 </div>
 
@@ -316,8 +298,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxinha-da-asa"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -331,15 +312,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/FÍGADO.png"
-                        alt="Fígado de frango Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/FIGADO.png"
+                        alt="Fígado de frango Avigro">
 
                 </div>
 
@@ -359,8 +338,126 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=figado"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
+                        Ver produto
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- PEITO -->
+
+            <article
+                class="product-page-card"
+                data-category="bandejas">
+
+                <div class="product-page-image">
+
+                    <img
+                        src="/Site_Avigro_MVC/public/assets/images/PEITO.png"
+                        alt="Filé de peito Avigro">
+
+                </div>
+
+                <div class="product-page-content">
+
+                    <span class="product-page-category">
+                        BANDEJAS
+                    </span>
+
+                    <h3>
+                        Peito
+                    </h3>
+
+                    <p>
+                        Um corte suculento e versátil, ideal para assados, grelhados e receitas do dia a dia.
+                    </p>
+
+                    <a
+                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=peito"
+                        class="product-page-button">
+                        Ver produto
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- SASSAMI BANDEJA -->
+
+            <article
+                class="product-page-card"
+                data-category="bandejas">
+
+                <div class="product-page-image">
+
+                    <img
+                        src="/Site_Avigro_MVC/public/assets/images/SASSAMI1.png"
+                        alt="Sassami de frango Avigro">
+
+                </div>
+
+                <div class="product-page-content">
+
+                    <span class="product-page-category">
+                        BANDEJAS
+                    </span>
+
+                    <h3>
+                        Sassami
+                    </h3>
+
+                    <p>
+                        Corte macio e prático, ideal para preparações rápidas e variadas.
+                    </p>
+
+                    <a
+                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=sassami-bandeja"
+                        class="product-page-button">
+                        Ver produto
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- COXA E SOBRECOXA BANDEJA -->
+
+            <article
+                class="product-page-card"
+                data-category="bandejas">
+
+                <div class="product-page-image">
+
+                    <img
+                        src="/Site_Avigro_MVC/public/assets/images/COXA-SOBRECOXA.png"
+                        alt="Coxa e sobrecoxa de frango Avigro">
+
+                </div>
+
+                <div class="product-page-content">
+
+                    <span class="product-page-category">
+                        BANDEJAS
+                    </span>
+
+                    <h3>
+                        Coxa e Sobrecoxa
+                    </h3>
+
+                    <p>
+                        Cortes saborosos e suculentos, ideais para assados e diferentes receitas.
+                    </p>
+
+                    <a
+                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxa-sobrecoxa"
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -374,15 +471,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/FILÉ DE PEITO.png"
-                        alt="Filé de peito Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/FILE-DE-PEITO.png"
+                        alt="Filé de peito Avigro">
 
                 </div>
 
@@ -402,8 +497,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=file-de-peito"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -417,15 +511,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/MEIO DA ASA.png"
-                        alt="Meio da asa Avigro"
-                    >
+                        alt="Meio da asa Avigro">
 
                 </div>
 
@@ -445,8 +537,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=meio-da-asa"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -460,15 +551,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="bandejas"
-            >
+                data-category="bandejas">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/moela.png"
-                        alt="Moela de frango Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/MOELA.png"
+                        alt="Moela de frango Avigro">
 
                 </div>
 
@@ -488,8 +577,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=moela"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -508,15 +596,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/ASA TEMPERADA.png"
-                        alt="Asa temperada Avigro"
-                    >
+                        alt="Asa temperada Avigro">
 
                 </div>
 
@@ -536,8 +622,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=asa-temperada"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -551,15 +636,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/COXA E SOBRECOXA TEMPERADA.png"
-                        alt="Coxa e sobrecoxa temperada Avigro"
-                    >
+                        alt="Coxa e sobrecoxa temperada Avigro">
 
                 </div>
 
@@ -579,8 +662,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxa-sobrecoxa-temperada"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -594,15 +676,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/COXA TEMPERADA.png"
-                        alt="Coxa temperada Avigro"
-                    >
+                        alt="Coxa temperada Avigro">
 
                 </div>
 
@@ -622,8 +702,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxa-temperada"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -637,15 +716,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/COXINHA DA ASA TEMPERADA.png"
-                        alt="Coxinha da asa temperada Avigro"
-                    >
+                        alt="Coxinha da asa temperada Avigro">
 
                 </div>
 
@@ -665,8 +742,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxinha-asa-temperada"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -680,15 +756,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/FILE DE PEITO TEMPERADO.png"
-                        alt="Filé de peito temperado Avigro"
-                    >
+                        alt="Filé de peito temperado Avigro">
 
                 </div>
 
@@ -708,8 +782,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=file-peito-temperado"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -723,15 +796,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/frango a passarinho.png"
-                        alt="Frango a passarinho temperado Avigro"
-                    >
+                        alt="Frango a passarinho temperado Avigro">
 
                 </div>
 
@@ -751,8 +822,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-passarinho-temperado"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -766,15 +836,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/meio da asa temperada.png"
-                        alt="Meio da asa temperada Avigro"
-                    >
+                        alt="Meio da asa temperada Avigro">
 
                 </div>
 
@@ -794,8 +862,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=meio-asa-temperada"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -809,15 +876,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/sassami.png"
-                        alt="Sassami Avigro"
-                    >
+                        alt="Sassami Avigro">
 
                 </div>
 
@@ -837,8 +902,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=sassami"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -852,15 +916,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="temperados"
-            >
+                data-category="temperados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/SOBRECOXA TEMPERADA.png"
-                        alt="Sobrecoxa temperada Avigro"
-                    >
+                        alt="Sobrecoxa temperada Avigro">
 
                 </div>
 
@@ -880,8 +942,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=sobrecoxa-temperada"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -900,15 +961,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="congelados"
-            >
+                data-category="congelados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/Frango Congelado.png"
-                        alt="Frango congelado Avigro"
-                    >
+                        alt="Frango congelado Avigro">
 
                 </div>
 
@@ -928,8 +987,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-congelado"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -943,15 +1001,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="congelados"
-            >
+                data-category="congelados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/Frango congelado 2 figados.png"
-                        alt="Frango congelado com dois fígados Avigro"
-                    >
+                        alt="Frango congelado com dois fígados Avigro">
 
                 </div>
 
@@ -971,8 +1027,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-congelado-2-figados"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -986,15 +1041,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="congelados"
-            >
+                data-category="congelados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/Frango congelado  2 moelas e 2 figados.png"
-                        alt="Frango congelado com duas moelas e dois fígados Avigro"
-                    >
+                        alt="Frango congelado com duas moelas e dois fígados Avigro">
 
                 </div>
 
@@ -1014,8 +1067,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-2-moelas-2-figados"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -1029,15 +1081,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="congelados"
-            >
+                data-category="congelados">
 
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/Frango a passarinho congelado 1kg.png"
-                        alt="Frango a passarinho congelado Avigro"
-                    >
+                        src="/Site_Avigro_MVC/public/assets/images/Frango a Passarinho congelado 1kg.png"
+                        alt="Frango a passarinho congelado Avigro">
 
                 </div>
 
@@ -1057,8 +1107,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-passarinho-congelado"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -1072,15 +1121,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="congelados"
-            >
+                data-category="congelados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/congelado.png"
-                        alt="Galinha congelada Avigro"
-                    >
+                        alt="Galinha congelada Avigro">
 
                 </div>
 
@@ -1100,8 +1147,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=galinha-congelada"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -1115,15 +1161,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="congelados"
-            >
+                data-category="congelados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/LINGUIÇA DE FRANGO 1KG.png"
-                        alt="Linguiça de frango congelada Avigro 1 kg"
-                    >
+                        alt="Linguiça de frango congelada Avigro 1 kg">
 
                 </div>
 
@@ -1143,8 +1187,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=linguica-frango-1kg"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -1158,15 +1201,13 @@ ob_start();
 
             <article
                 class="product-page-card"
-                data-category="congelados"
-            >
+                data-category="congelados">
 
                 <div class="product-page-image">
 
                     <img
                         src="/Site_Avigro_MVC/public/assets/images/LINGUIÇA DE FRANGO 5KG.png"
-                        alt="Linguiça de frango congelada Avigro 5 kg"
-                    >
+                        alt="Linguiça de frango congelada Avigro 5 kg">
 
                 </div>
 
@@ -1186,8 +1227,7 @@ ob_start();
 
                     <a
                         href="/Site_Avigro_MVC/public/index.php?route=produto&id=linguica-frango-5kg"
-                        class="product-page-button"
-                    >
+                        class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>

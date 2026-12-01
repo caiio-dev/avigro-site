@@ -2,17 +2,27 @@
 
 require_once __DIR__ . '/../Core/Database.php';
 
+
 class CandidaturaController
 {
     /* ========================================
-       PÁGINA DE CANDIDATURA
+       PÁGINA
     ======================================== */
 
     public function index(): void
     {
-        $vagaId = trim($_GET['id'] ?? '');
+        $vagaId =
+            trim(
+                $_GET['id']
+                ?? ''
+            );
 
-        $vaga = $this->buscarVaga($vagaId);
+
+        $vaga =
+            $this->buscarVaga(
+                $vagaId
+            );
+
 
         if (!$vaga) {
 
@@ -43,7 +53,7 @@ class CandidaturaController
 
 
     /* ========================================
-       SALVA CANDIDATURA
+       SALVA
     ======================================== */
 
     public function store(): void
@@ -159,7 +169,7 @@ class CandidaturaController
 
 
         /* ========================================
-           CAMPOS OBRIGATÓRIOS
+           OBRIGATÓRIOS
         ======================================== */
 
         if (
@@ -176,10 +186,6 @@ class CandidaturaController
         }
 
 
-        /* ========================================
-           EMAIL
-        ======================================== */
-
         if (
             !filter_var(
                 $email,
@@ -193,10 +199,6 @@ class CandidaturaController
             );
         }
 
-
-        /* ========================================
-           LGPD
-        ======================================== */
 
         if (!$privacidade) {
 
@@ -240,10 +242,6 @@ class CandidaturaController
         }
 
 
-        /* ========================================
-           LIMITE 5 MB
-        ======================================== */
-
         $tamanhoMaximo =
             5 * 1024 * 1024;
 
@@ -274,7 +272,7 @@ class CandidaturaController
 
 
         /* ========================================
-           EXTENSÃO ORIGINAL
+           EXTENSÃO
         ======================================== */
 
         $extensaoOriginal =
@@ -306,7 +304,7 @@ class CandidaturaController
 
 
         /* ========================================
-           MIME TYPE
+           MIME
         ======================================== */
 
         $finfo =
@@ -406,11 +404,7 @@ class CandidaturaController
             . DIRECTORY_SEPARATOR;
 
 
-        if (
-            !is_dir(
-                $diretorio
-            )
-        ) {
+        if (!is_dir($diretorio)) {
 
             if (
                 !mkdir(
@@ -433,10 +427,6 @@ class CandidaturaController
             . $nomeSeguro;
 
 
-        /* ========================================
-           SALVA ARQUIVO
-        ======================================== */
-
         if (
             !move_uploaded_file(
                 $arquivo['tmp_name'],
@@ -458,7 +448,7 @@ class CandidaturaController
 
 
         /* ========================================
-           SALVA NO BANCO
+           BANCO
         ======================================== */
 
         try {
@@ -472,6 +462,7 @@ class CandidaturaController
                 (
                     vaga_id,
                     vaga_titulo,
+                    vaga_setor,
                     nome,
                     email,
                     telefone,
@@ -487,6 +478,7 @@ class CandidaturaController
                 (
                     :vaga_id,
                     :vaga_titulo,
+                    :vaga_setor,
                     :nome,
                     :email,
                     :telefone,
@@ -514,6 +506,10 @@ class CandidaturaController
 
                 ':vaga_titulo' =>
                     $vaga['titulo'],
+
+                ':vaga_setor' =>
+                    $vaga['setor']
+                    ?? null,
 
                 ':nome' =>
                     $nome,
@@ -553,11 +549,6 @@ class CandidaturaController
                 );
             }
 
-
-            /*
-             * O erro técnico vai apenas para
-             * o log do PHP.
-             */
 
             error_log(
                 'Erro candidatura AVIGRO: '
@@ -606,39 +597,67 @@ class CandidaturaController
     ): ?array {
 
         if ($id === '') {
+
             return null;
         }
 
 
-        $vagas =
-            require __DIR__
-            . '/../Data/vagas.php';
+        try {
+
+            $pdo =
+                Database::connect();
 
 
-        foreach (
-            $vagas
-            as $vaga
-        ) {
+            $stmt =
+                $pdo->prepare(
+                    '
+                    SELECT
+                        slug AS id,
+                        titulo,
+                        setor,
+                        localizacao AS local
+                    FROM vagas
+                    WHERE slug = :slug
+                      AND status = :status
+                    LIMIT 1
+                    '
+                );
 
-            if (
-                isset(
-                    $vaga['id']
-                )
-                && (string) $vaga['id']
-                === $id
-            ) {
 
-                return $vaga;
+            $stmt->execute([
+                ':slug' => $id,
+                ':status' => 'publicada'
+            ]);
+
+
+            $vaga =
+                $stmt->fetch();
+
+
+            if (!$vaga) {
+
+                return null;
             }
+
+
+            return $vaga;
+
+
+        } catch (Throwable $e) {
+
+            error_log(
+                'Erro ao buscar vaga para candidatura AVIGRO: '
+                . $e->getMessage()
+            );
+
+
+            return null;
         }
-
-
-        return null;
     }
 
 
     /* ========================================
-       REDIRECT ERRO
+       ERRO
     ======================================== */
 
     private function redirectError(

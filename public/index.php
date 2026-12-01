@@ -26,7 +26,7 @@ require_once __DIR__
 
 
 /* ========================================
-   CONTROLLERS
+   CONTROLLERS PÚBLICOS
 ======================================== */
 
 require_once __DIR__
@@ -58,6 +58,26 @@ require_once __DIR__
 
 
 /* ========================================
+   CONTROLLERS RH
+======================================== */
+
+require_once __DIR__
+    . '/../app/Controllers/RhAuthController.php';
+
+require_once __DIR__
+    . '/../app/Controllers/RhDashboardController.php';
+
+require_once __DIR__
+    . '/../app/Controllers/RhCandidatosController.php';
+
+require_once __DIR__
+    . '/../app/Controllers/RhVagasController.php';
+
+require_once __DIR__
+    . '/../app/Controllers/RhConfiguracoesController.php';
+
+
+/* ========================================
    ROUTER
 ======================================== */
 
@@ -66,7 +86,7 @@ $router =
 
 
 /* ========================================
-   CONTROLLERS
+   INSTÂNCIAS
 ======================================== */
 
 $homeController =
@@ -95,6 +115,21 @@ $bancoTalentosController =
 
 $candidaturaController =
     new CandidaturaController();
+
+$rhAuthController =
+    new RhAuthController();
+
+$rhDashboardController =
+    new RhDashboardController();
+
+$rhCandidatosController =
+    new RhCandidatosController();
+
+$rhVagasController =
+    new RhVagasController();
+
+$rhConfiguracoesController =
+    new RhConfiguracoesController();
 
 
 /* ========================================
@@ -128,7 +163,7 @@ $router->get(
 
 
 /* ========================================
-   TRABALHE CONOSCO
+   CARREIRAS
 ======================================== */
 
 $router->get(
@@ -154,7 +189,7 @@ $router->get(
 
 
 /* ========================================
-   BANCO DE TALENTOS
+   BANCO DE TALENTOS - PÚBLICO
 ======================================== */
 
 $router->post(
@@ -169,7 +204,7 @@ $router->post(
 
 
 /* ========================================
-   CANDIDATURA
+   CANDIDATURAS
 ======================================== */
 
 $router->get(
@@ -288,7 +323,242 @@ $router->get(
 
 
 /* ========================================
-   IDENTIFICA A ROTA
+   RH LOGIN
+======================================== */
+
+$router->get(
+    '/rh/login',
+    function () use (
+        $rhAuthController
+    ) {
+
+        $rhAuthController->login();
+    }
+);
+
+
+$router->post(
+    '/rh/login',
+    function () use (
+        $rhAuthController
+    ) {
+
+        $rhAuthController->authenticate();
+    }
+);
+
+
+/* ========================================
+   RH LOGOUT
+======================================== */
+
+$router->post(
+    '/rh/logout',
+    function () use (
+        $rhAuthController
+    ) {
+
+        $rhAuthController->logout();
+    }
+);
+
+
+/* ========================================
+   RH DASHBOARD
+======================================== */
+
+$router->get(
+    '/rh',
+    function () use (
+        $rhDashboardController
+    ) {
+
+        $rhDashboardController->index();
+    }
+);
+
+
+/* ========================================
+   RH CANDIDATOS
+======================================== */
+
+$router->get(
+    '/rh/candidatos',
+    function () use (
+        $rhCandidatosController
+    ) {
+
+        $rhCandidatosController->index();
+    }
+);
+
+
+/* ========================================
+   RH BANCO DE TALENTOS
+======================================== */
+
+$router->get(
+    '/rh/banco-talentos',
+    function () use (
+        $rhCandidatosController
+    ) {
+
+        $rhCandidatosController
+            ->bancoTalentos();
+    }
+);
+
+
+/* ========================================
+   RH DETALHE DO CANDIDATO
+======================================== */
+
+$router->get(
+    '/rh/candidato',
+    function () use (
+        $rhCandidatosController
+    ) {
+
+        $rhCandidatosController->show();
+    }
+);
+
+
+/* ========================================
+   RH DOWNLOAD PROTEGIDO
+======================================== */
+
+$router->get(
+    '/rh/candidato/download',
+    function () use (
+        $rhCandidatosController
+    ) {
+
+        $rhCandidatosController->download();
+    }
+);
+
+
+/* ========================================
+   RH VAGAS
+======================================== */
+
+$router->get(
+    '/rh/vagas',
+    function () use (
+        $rhVagasController
+    ) {
+
+        $rhVagasController->index();
+    }
+);
+
+
+/* ========================================
+   RH NOVA VAGA
+======================================== */
+
+$router->get(
+    '/rh/vaga/nova',
+    function () use (
+        $rhVagasController
+    ) {
+
+        $rhVagasController->create();
+    }
+);
+
+
+/* ========================================
+   RH SALVAR NOVA VAGA
+======================================== */
+
+$router->post(
+    '/rh/vaga/salvar',
+    function () use (
+        $rhVagasController
+    ) {
+
+        $rhVagasController->store();
+    }
+);
+
+
+/* ========================================
+   RH EDITAR VAGA
+======================================== */
+
+$router->get(
+    '/rh/vaga/editar',
+    function () use (
+        $rhVagasController
+    ) {
+
+        $rhVagasController->edit();
+    }
+);
+
+
+/* ========================================
+   RH ATUALIZAR VAGA
+======================================== */
+
+$router->post(
+    '/rh/vaga/atualizar',
+    function () use (
+        $rhVagasController
+    ) {
+
+        $rhVagasController->update();
+    }
+);
+
+
+/* ========================================
+   RH PUBLICAR / ENCERRAR VAGA
+======================================== */
+
+$router->post(
+    '/rh/vaga/status',
+    function () use (
+        $rhVagasController
+    ) {
+
+        $rhVagasController->status();
+    }
+);
+
+
+/* ========================================
+   RH CONFIGURAÇÕES
+======================================== */
+
+$router->get(
+    '/rh/configuracoes',
+    function () use (
+        $rhConfiguracoesController
+    ) {
+
+        $rhConfiguracoesController
+            ->index();
+    }
+);
+
+
+$router->post(
+    '/rh/configuracoes',
+    function () use (
+        $rhConfiguracoesController
+    ) {
+
+        $rhConfiguracoesController
+            ->update();
+    }
+);
+
+
+/* ========================================
+   IDENTIFICA ROTA
 ======================================== */
 
 $route =

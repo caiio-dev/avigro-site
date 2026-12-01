@@ -79,7 +79,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/asa1.png"
+                            src="/Site_Avigro_MVC/public/assets/images/ASINHA.png"
                             alt="Asa de frango Avigro"
                         >
 
@@ -107,7 +107,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/coxa2.png"
+                            src="/Site_Avigro_MVC/public/assets/images/COXA.png"
                             alt="Coxa de frango Avigro"
                         >
 
@@ -135,7 +135,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/sobrecoxa2.png"
+                            src="/Site_Avigro_MVC/public/assets/images/SOBRECOXA.png"
                             alt="Sobrecoxa de frango Avigro"
                         >
 
@@ -163,7 +163,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/CORACAO.png"
+                            src="/Site_Avigro_MVC/public/assets/images/CORAÇÃO.png"
                             alt="Coração de frango Avigro"
                         >
 
@@ -191,7 +191,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/COXINHA DA ASA.png"
+                            src="/Site_Avigro_MVC/public/assets/images/COXINHA-DA-ASA.png"
                             alt="Coxinha da asa de frango Avigro"
                         >
 
@@ -219,7 +219,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/FÍGADO.png"
+                            src="/Site_Avigro_MVC/public/assets/images/FIGADO.png"
                             alt="Fígado de frango Avigro"
                         >
 
@@ -247,7 +247,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/FILÉ DE PEITO.png"
+                            src="/Site_Avigro_MVC/public/assets/images/FILE-DE-PEITO.png"
                             alt="Filé de peito de frango Avigro"
                         >
 
@@ -303,7 +303,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/moela.png"
+                            src="/Site_Avigro_MVC/public/assets/images/MOELA.png"
                             alt="Moela de frango Avigro"
                         >
 
@@ -799,7 +799,7 @@
                     <div class="product-image">
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/Frango a passarinho congelado 1kg.png"
+                            src="/Site_Avigro_MVC/public/assets/images/Frango a Passarinho congelado 1kg.png"
                             alt="Frango a passarinho congelado Avigro"
                         >
 

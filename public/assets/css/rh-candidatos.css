@@ -1,0 +1,1024 @@
+/* ========================================
+   AVIGRO RH - CANDIDATOS
+======================================== */
+
+
+/* ========================================
+   ALERTA
+======================================== */
+
+.rh-page-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 25px;
+    padding: 15px 18px;
+
+    background: #FFF0F0;
+
+    border: 1px solid #F0C4C6;
+    border-radius: 9px;
+
+    color: #9E2025;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   FILTROS
+======================================== */
+
+.rh-filter-card {
+    margin-bottom: 25px;
+
+    padding: 28px;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-filter-title {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+.rh-filter-title h2 {
+    margin: 0;
+
+    font-size: 22px;
+}
+
+
+.rh-results-count {
+    padding: 8px 12px;
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+.rh-filters {
+    display: grid;
+
+    grid-template-columns:
+        1.5fr 1fr 1fr 1fr .8fr .8fr;
+
+    gap: 15px;
+
+    align-items: end;
+}
+
+
+.rh-filter-field {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+.rh-filter-field label {
+    color: #444444;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+.rh-filter-field input,
+.rh-filter-field select {
+    width: 100%;
+
+    height: 44px;
+
+    padding: 0 12px;
+
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+
+    background: #FFFFFF;
+
+    color: #333333;
+
+    outline: none;
+}
+
+
+.rh-filter-field input:focus,
+.rh-filter-field select:focus {
+    border-color: #EB1E25;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(235, 30, 37, .08);
+}
+
+
+.rh-search-input {
+    position: relative;
+}
+
+
+.rh-search-input i {
+    position: absolute;
+
+    top: 50%;
+    left: 13px;
+
+    transform: translateY(-50%);
+
+    color: #999999;
+}
+
+
+.rh-search-input input {
+    padding-left: 38px;
+}
+
+
+.rh-filter-actions {
+    grid-column: 1 / -1;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 5px;
+}
+
+
+.rh-filter-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 43px;
+
+    padding: 0 18px;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background .25s ease,
+        transform .25s ease;
+}
+
+
+.rh-filter-button:hover {
+    transform: translateY(-1px);
+
+    background: #B9141B;
+}
+
+
+.rh-filter-clear {
+    display: inline-flex;
+
+    align-items: center;
+
+    min-height: 43px;
+
+    padding: 0 15px;
+
+    color: #777777;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+/* ========================================
+   TABELA
+======================================== */
+
+.rh-table-card {
+    overflow: hidden;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-table-scroll {
+    overflow-x: auto;
+}
+
+
+.rh-candidates-table {
+    width: 100%;
+
+    min-width: 980px;
+
+    border-collapse: collapse;
+}
+
+
+.rh-candidates-table th {
+    padding: 17px 20px;
+
+    background: #FAFAF9;
+
+    border-bottom: 1px solid #EEEEEC;
+
+    color: #777777;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    letter-spacing: .7px;
+}
+
+
+.rh-candidates-table td {
+    padding: 18px 20px;
+
+    border-bottom: 1px solid #F0F0EE;
+
+    color: #555555;
+
+    font-size: 13px;
+
+    vertical-align: middle;
+}
+
+
+.rh-candidates-table tbody tr {
+    transition:
+        background .2s ease;
+}
+
+
+.rh-candidates-table tbody tr:hover {
+    background: #FFF9F9;
+}
+
+
+.rh-candidates-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+
+/* ========================================
+   CANDIDATO NA LISTAGEM
+======================================== */
+
+.rh-candidate-name {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.rh-candidate-avatar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 42px;
+
+    width: 42px;
+    height: 42px;
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+
+    border-radius: 50%;
+
+    font-size: 15px;
+    font-weight: 800;
+}
+
+
+.rh-candidate-name strong,
+.rh-candidate-name span {
+    display: block;
+}
+
+
+.rh-candidate-name strong {
+    margin-bottom: 4px;
+
+    color: #222222;
+
+    font-size: 13px;
+}
+
+
+.rh-candidate-name span {
+    color: #888888;
+
+    font-size: 11px;
+}
+
+
+.rh-vaga-name {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #333333;
+
+    font-size: 12px;
+}
+
+
+.rh-origin {
+    color: #999999;
+
+    font-size: 11px;
+}
+
+
+/* ========================================
+   STATUS
+======================================== */
+
+.rh-status {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 7px 10px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+.rh-status-novo {
+    background: #FFF0F0;
+
+    color: #EB1E25;
+}
+
+
+.rh-status-em-analise {
+    background: #FFF6DA;
+
+    color: #8A6810;
+}
+
+
+.rh-status-entrevista {
+    background: #EAF3FF;
+
+    color: #2861A2;
+}
+
+
+.rh-status-aprovado {
+    background: #EAF8EE;
+
+    color: #26743C;
+}
+
+
+.rh-status-nao-selecionado {
+    background: #EEEEEE;
+
+    color: #666666;
+}
+
+
+/* ========================================
+   BOTÃO VER DETALHES
+======================================== */
+
+.rh-view-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    min-height: 36px;
+
+    padding: 0 12px;
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+
+    border-radius: 7px;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        background .25s ease,
+        color .25s ease,
+        transform .25s ease;
+}
+
+
+.rh-view-button:hover {
+    transform: translateY(-1px);
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+}
+
+
+/* ========================================
+   SEM RESULTADOS
+======================================== */
+
+.rh-empty-results {
+    padding: 80px 30px;
+
+    text-align: center;
+}
+
+
+.rh-empty-results i {
+    margin-bottom: 20px;
+
+    color: #EB1E25;
+
+    font-size: 45px;
+}
+
+
+.rh-empty-results h3 {
+    margin: 0 0 8px;
+
+    color: #333333;
+}
+
+
+.rh-empty-results p {
+    margin: 0;
+
+    color: #888888;
+}
+
+
+/* ========================================
+   BOTÃO VOLTAR
+======================================== */
+
+.rh-back-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+
+    padding: 9px 12px;
+
+    background: #FFFFFF;
+
+    color: #777777;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 3px 12px
+        rgba(0, 0, 0, .04);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        color .25s ease,
+        transform .25s ease,
+        background .25s ease;
+}
+
+
+.rh-back-button:hover {
+    transform: translateX(-2px);
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+}
+
+
+/* ========================================
+   PERFIL DO CANDIDATO
+======================================== */
+
+.rh-candidate-profile {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+
+    margin-bottom: 25px;
+
+    padding: 30px;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-profile-main {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+.rh-profile-avatar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 72px;
+
+    width: 72px;
+    height: 72px;
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+    font-weight: 800;
+}
+
+
+.rh-profile-main h2 {
+    margin: 0 0 6px;
+
+    color: #222222;
+
+    font-size: 25px;
+}
+
+
+.rh-profile-main p {
+    margin: 0;
+
+    color: #777777;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   GRID DE DETALHES
+======================================== */
+
+.rh-candidate-detail-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 22px;
+}
+
+
+.rh-detail-card {
+    padding: 28px;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-detail-full {
+    grid-column: 1 / -1;
+}
+
+
+/* ========================================
+   CABEÇALHO DOS CARDS
+======================================== */
+
+.rh-detail-card-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+.rh-detail-card-header h3 {
+    margin: 0;
+
+    color: #222222;
+
+    font-size: 19px;
+}
+
+
+.rh-detail-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 44px;
+
+    width: 44px;
+    height: 44px;
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+}
+
+
+/* ========================================
+   LISTA DE DADOS
+======================================== */
+
+.rh-detail-list {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 22px;
+}
+
+
+.rh-detail-list > div {
+    padding-bottom: 15px;
+
+    border-bottom:
+        1px solid #F0F0EE;
+}
+
+
+.rh-detail-list span,
+.rh-detail-list strong {
+    display: block;
+}
+
+
+.rh-detail-list span {
+    margin-bottom: 7px;
+
+    color: #999999;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    letter-spacing: .5px;
+}
+
+
+.rh-detail-list strong {
+    color: #333333;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    word-break: break-word;
+}
+
+
+/* ========================================
+   MENSAGEM DO CANDIDATO
+======================================== */
+
+.rh-candidate-message {
+    padding: 20px;
+
+    background: #FAFAF9;
+
+    border: 1px solid #F0F0EE;
+
+    border-radius: 10px;
+
+    color: #555555;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+.rh-message-empty {
+    color: #999999;
+
+    font-style: italic;
+}
+
+
+/* ========================================
+   CURRÍCULO
+======================================== */
+
+.rh-curriculum-box {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    background: #FAFAF9;
+
+    border: 1px solid #F0F0EE;
+
+    border-radius: 10px;
+}
+
+
+.rh-curriculum-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 46px;
+
+    width: 46px;
+    height: 46px;
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+
+    border-radius: 9px;
+
+    font-size: 18px;
+}
+
+
+.rh-curriculum-box strong,
+.rh-curriculum-box span {
+    display: block;
+}
+
+
+.rh-curriculum-box strong {
+    margin-bottom: 5px;
+
+    color: #333333;
+
+    font-size: 13px;
+
+    word-break: break-word;
+}
+
+
+.rh-curriculum-box span {
+    color: #888888;
+
+    font-size: 11px;
+}
+
+
+.rh-download-pending {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    margin-top: 15px;
+
+    padding: 12px 14px;
+
+    background: #FFF6DA;
+
+    color: #816315;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   CONSENTIMENTO
+======================================== */
+
+.rh-consent-ok {
+    color: #26743C !important;
+}
+
+
+.rh-consent-ok i {
+    margin-right: 5px;
+}
+
+
+/* ========================================
+   RESPONSIVO - FILTROS
+======================================== */
+
+@media (max-width: 1250px) {
+
+    .rh-filters {
+        grid-template-columns:
+            repeat(
+                3,
+                minmax(0, 1fr)
+            );
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVO - DETALHES
+======================================== */
+
+@media (max-width: 900px) {
+
+    .rh-candidate-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .rh-detail-full {
+        grid-column: auto;
+    }
+
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 800px) {
+
+    .rh-filters {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 550px) {
+
+    .rh-filter-title {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .rh-filters {
+        grid-template-columns: 1fr;
+    }
+
+
+    .rh-filter-actions {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .rh-filter-button,
+    .rh-filter-clear {
+        justify-content: center;
+    }
+
+
+    .rh-candidate-profile {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .rh-profile-main {
+        align-items: flex-start;
+    }
+
+
+    .rh-profile-avatar {
+        flex: 0 0 60px;
+
+        width: 60px;
+        height: 60px;
+
+        font-size: 21px;
+    }
+
+
+    .rh-profile-main h2 {
+        font-size: 21px;
+    }
+
+
+    .rh-detail-list {
+        grid-template-columns: 1fr;
+    }
+
+
+    .rh-detail-card {
+        padding: 22px;
+    }
+
+}

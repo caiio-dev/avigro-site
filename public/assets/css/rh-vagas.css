@@ -1,0 +1,877 @@
+/* ========================================
+   AVIGRO RH - VAGAS
+======================================== */
+
+.rh-vagas-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-bottom: 25px;
+}
+
+
+.rh-vagas-heading h2 {
+    margin: 0 0 7px;
+
+    color: #222222;
+
+    font-size: 26px;
+}
+
+
+.rh-vagas-heading p {
+    margin: 0;
+
+    color: #777777;
+
+    font-size: 13px;
+}
+
+
+.rh-new-vaga {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    min-height: 44px;
+
+    padding: 0 19px;
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+
+    border: 0;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.rh-new-vaga:hover {
+    transform: translateY(-2px);
+
+    background: #B9141B;
+
+    box-shadow:
+        0 6px 14px
+        rgba(235, 30, 37, .18);
+}
+
+
+/* ========================================
+   ALERTAS
+======================================== */
+
+.rh-vaga-alert {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 22px;
+
+    padding: 15px 18px;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+}
+
+
+.rh-vaga-alert-success {
+    background: #EAF8EE;
+
+    border: 1px solid #BCE4C7;
+
+    color: #206B35;
+}
+
+
+.rh-vaga-alert-error {
+    background: #FFF0F0;
+
+    border: 1px solid #F0C4C6;
+
+    color: #9E2025;
+}
+
+
+/* ========================================
+   CARD / TABELA
+======================================== */
+
+.rh-vagas-card {
+    overflow: hidden;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-vagas-table-scroll {
+    overflow-x: auto;
+}
+
+
+.rh-vagas-table {
+    width: 100%;
+
+    min-width: 900px;
+
+    border-collapse: collapse;
+}
+
+
+.rh-vagas-table th {
+    padding: 17px 20px;
+
+    background: #FAFAF9;
+
+    border-bottom: 1px solid #EEEEEC;
+
+    color: #777777;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    text-align: left;
+
+    text-transform: uppercase;
+
+    letter-spacing: .6px;
+}
+
+
+.rh-vagas-table td {
+    padding: 19px 20px;
+
+    border-bottom: 1px solid #F0F0EE;
+
+    color: #555555;
+
+    font-size: 13px;
+
+    vertical-align: middle;
+}
+
+
+.rh-vagas-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+
+.rh-vagas-table tbody tr {
+    transition:
+        background .2s ease;
+}
+
+
+.rh-vagas-table tbody tr:hover {
+    background: #FFF9F9;
+}
+
+
+.rh-vaga-title strong,
+.rh-vaga-title span {
+    display: block;
+}
+
+
+.rh-vaga-title strong {
+    margin-bottom: 5px;
+
+    color: #222222;
+
+    font-size: 13px;
+}
+
+
+.rh-vaga-title span {
+    color: #999999;
+
+    font-size: 11px;
+}
+
+
+/* ========================================
+   STATUS
+======================================== */
+
+.rh-vaga-status {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 7px 11px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+.rh-vaga-status-publicada {
+    background: #EAF8EE;
+
+    color: #26743C;
+}
+
+
+.rh-vaga-status-rascunho {
+    background: #FFF6DA;
+
+    color: #8A6810;
+}
+
+
+.rh-vaga-status-encerrada {
+    background: #EEEEEE;
+
+    color: #666666;
+}
+
+
+/* ========================================
+   AÇÕES
+======================================== */
+
+.rh-vaga-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+
+.rh-vaga-actions form {
+    margin: 0;
+}
+
+
+.rh-vaga-action {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 7px;
+
+    background: #F5F5F4;
+
+    color: #555555;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease,
+        transform .2s ease;
+}
+
+
+.rh-vaga-action:hover {
+    transform: translateY(-1px);
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+}
+
+
+.rh-vaga-action-publish {
+    background: #EAF8EE;
+
+    color: #26743C;
+}
+
+
+.rh-vaga-action-close {
+    background: #FFF0F0;
+
+    color: #EB1E25;
+}
+
+
+/* ========================================
+   ESTADO VAZIO
+======================================== */
+
+.rh-vagas-empty {
+    padding: 80px 30px;
+
+    text-align: center;
+}
+
+
+.rh-vagas-empty > i {
+    margin-bottom: 20px;
+
+    color: #EB1E25;
+
+    font-size: 42px;
+}
+
+
+.rh-vagas-empty h3 {
+    margin: 0 0 8px;
+
+    color: #333333;
+}
+
+
+.rh-vagas-empty p {
+    margin: 0;
+
+    color: #888888;
+}
+
+
+/* ========================================
+   FILTROS - BANCO DE TALENTOS
+======================================== */
+
+.rh-vagas-card > form {
+    display: grid;
+
+    grid-template-columns:
+        minmax(170px, 1.2fr)
+        minmax(170px, 1.1fr)
+        minmax(145px, .8fr)
+        minmax(145px, .8fr)
+        auto;
+
+    align-items: end;
+
+    gap: 14px;
+
+    padding: 22px 20px;
+
+    margin: 0;
+
+    background: #FFFFFF;
+
+    border-bottom: 1px solid #F0F0EE;
+}
+
+
+.rh-vagas-card > form > div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+.rh-vagas-card > form label {
+    color: #444444;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: .4px;
+}
+
+
+.rh-vagas-card > form input,
+.rh-vagas-card > form select {
+    width: 100%;
+
+    min-height: 42px;
+
+    padding: 0 12px;
+
+    border: 1px solid #DDDDDD;
+
+    border-radius: 8px;
+
+    background: #FFFFFF;
+
+    color: #333333;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+}
+
+
+.rh-vagas-card > form input::placeholder {
+    color: #AAAAAA;
+}
+
+
+.rh-vagas-card > form input:hover,
+.rh-vagas-card > form select:hover {
+    border-color: #C8C8C8;
+}
+
+
+.rh-vagas-card > form input:focus,
+.rh-vagas-card > form select:focus {
+    border-color: #EB1E25;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(235, 30, 37, .08);
+}
+
+
+/* ========================================
+   AÇÕES DOS FILTROS
+======================================== */
+
+.rh-talentos-filter-actions {
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 8px;
+
+    min-width: 0;
+}
+
+
+.rh-talentos-filter-actions .rh-new-vaga,
+.rh-talentos-clear {
+    min-height: 42px;
+
+    padding-left: 14px;
+    padding-right: 14px;
+}
+
+
+.rh-talentos-filter-actions .rh-new-vaga {
+    white-space: nowrap;
+}
+
+
+.rh-talentos-clear {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+
+    color: #666666;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        color .2s ease,
+        transform .2s ease;
+}
+
+
+.rh-talentos-clear:hover {
+    transform: translateY(-1px);
+
+    background: #F8F8F8;
+
+    border-color: #EB1E25;
+
+    color: #EB1E25;
+}
+
+
+/* ========================================
+   FORMULÁRIO DE VAGA
+======================================== */
+
+.rh-vaga-back {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+
+    color: #777777;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+.rh-vaga-back:hover {
+    color: #EB1E25;
+}
+
+
+.rh-vaga-form {
+    max-width: 1050px;
+}
+
+
+.rh-vaga-form-card {
+    margin-bottom: 22px;
+
+    padding: 30px;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-vaga-form-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 27px;
+}
+
+
+.rh-vaga-form-header h2 {
+    margin: 4px 0 0;
+
+    color: #222222;
+
+    font-size: 21px;
+}
+
+
+.rh-vaga-form-header > i {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+
+    border-radius: 10px;
+}
+
+
+.rh-vaga-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+.rh-vaga-field {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+
+.rh-vaga-field:last-child {
+    margin-bottom: 0;
+}
+
+
+.rh-vaga-field-full {
+    grid-column: 1 / -1;
+}
+
+
+.rh-vaga-field label {
+    color: #333333;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+
+.rh-vaga-field input,
+.rh-vaga-field select,
+.rh-vaga-field textarea {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+
+    background: #FFFFFF;
+
+    color: #333333;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+}
+
+
+.rh-vaga-field input,
+.rh-vaga-field select {
+    min-height: 44px;
+}
+
+
+.rh-vaga-field textarea {
+    resize: vertical;
+
+    line-height: 1.6;
+}
+
+
+.rh-vaga-field input:focus,
+.rh-vaga-field select:focus,
+.rh-vaga-field textarea:focus {
+    border-color: #EB1E25;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(235, 30, 37, .08);
+}
+
+
+.rh-vaga-form-help {
+    margin: -10px 0 22px;
+
+    color: #888888;
+
+    font-size: 12px;
+}
+
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.rh-vaga-form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding-bottom: 40px;
+}
+
+
+.rh-vaga-primary-button,
+.rh-vaga-secondary-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    min-height: 45px;
+
+    padding: 0 20px;
+
+    border: 0;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease,
+        border-color .2s ease,
+        transform .2s ease;
+}
+
+
+.rh-vaga-primary-button {
+    background: #EB1E25;
+
+    color: #FFFFFF;
+}
+
+
+.rh-vaga-primary-button:hover {
+    transform: translateY(-1px);
+
+    background: #B9141B;
+}
+
+
+.rh-vaga-secondary-button {
+    background: #FFFFFF;
+
+    color: #555555;
+
+    border: 1px solid #DDDDDD;
+}
+
+
+.rh-vaga-secondary-button:hover {
+    border-color: #BBBBBB;
+
+    background: #FAFAFA;
+}
+
+
+/* ========================================
+   RESPONSIVO
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .rh-vagas-card > form {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .rh-talentos-filter-actions {
+        grid-column: 1 / -1;
+
+        justify-content: flex-start;
+
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .rh-vagas-heading {
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+
+    .rh-new-vaga {
+        align-self: flex-start;
+    }
+
+
+    .rh-vagas-card > form {
+        grid-template-columns: 1fr;
+
+        padding: 18px;
+    }
+
+
+    .rh-talentos-filter-actions {
+        grid-column: auto;
+
+        flex-direction: column !important;
+
+        align-items: stretch;
+
+        width: 100%;
+    }
+
+
+    .rh-talentos-filter-actions .rh-new-vaga,
+    .rh-talentos-clear {
+        width: 100%;
+    }
+
+
+    .rh-vaga-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .rh-vaga-field-full {
+        grid-column: auto;
+    }
+
+
+    .rh-vaga-form-card {
+        padding: 23px;
+    }
+
+
+    .rh-vaga-form-actions {
+        flex-direction: column;
+    }
+
+
+    .rh-vaga-primary-button,
+    .rh-vaga-secondary-button {
+        width: 100%;
+    }
+
+}

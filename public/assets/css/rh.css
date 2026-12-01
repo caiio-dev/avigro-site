@@ -1,0 +1,876 @@
+/* ========================================
+   AVIGRO - PAINEL RH
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    color: #252525;
+}
+
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* ========================================
+   LOGIN
+======================================== */
+
+.rh-login-body {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #B9141B,
+            #EB1E25
+        );
+}
+
+
+.rh-login-page {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 100vh;
+
+    padding: 40px 20px;
+}
+
+
+.rh-login-card {
+    width: 100%;
+    max-width: 460px;
+
+    padding: 45px;
+
+    background: #FFFFFF;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 30px 70px
+        rgba(0, 0, 0, .20);
+}
+
+
+.rh-login-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 38px;
+}
+
+
+.rh-login-logo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+
+    background: #EB1E25;
+
+    color: #F5CD58;
+
+    border-radius: 13px;
+
+    font-size: 20px;
+}
+
+
+.rh-login-brand span {
+    color: #EB1E25;
+
+    font-size: 21px;
+    font-weight: 800;
+}
+
+
+.rh-login-brand strong {
+    padding-left: 12px;
+
+    border-left:
+        1px solid #DDDDDD;
+
+    color: #777777;
+
+    font-size: 13px;
+}
+
+
+.rh-login-header {
+    margin-bottom: 30px;
+}
+
+
+.rh-login-header h1 {
+    margin: 0 0 10px;
+
+    color: #222222;
+
+    font-size: 31px;
+}
+
+
+.rh-login-header p {
+    margin: 0;
+
+    color: #777777;
+
+    line-height: 1.7;
+}
+
+
+.rh-login-alert {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    margin-bottom: 24px;
+
+    padding: 14px 16px;
+
+    background: #FFF0F0;
+
+    border:
+        1px solid #F0C4C6;
+
+    border-radius: 9px;
+
+    color: #9E2025;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+.rh-field {
+    margin-bottom: 20px;
+}
+
+
+.rh-field label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #333333;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+.rh-input-wrapper {
+    position: relative;
+}
+
+
+.rh-input-wrapper i {
+    position: absolute;
+
+    top: 50%;
+    left: 15px;
+
+    transform:
+        translateY(-50%);
+
+    color: #999999;
+}
+
+
+.rh-input-wrapper input {
+    width: 100%;
+
+    height: 50px;
+
+    padding:
+        0 15px
+        0 44px;
+
+    border:
+        1px solid #D8D7D4;
+
+    border-radius: 8px;
+
+    background: #FFFFFF;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition:
+        border .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.rh-input-wrapper input:focus {
+    border-color: #EB1E25;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(235, 30, 37, .09);
+}
+
+
+.rh-login-button {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    min-height: 52px;
+
+    margin-top: 10px;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background .3s ease,
+        transform .3s ease;
+}
+
+
+.rh-login-button:hover {
+    transform:
+        translateY(-2px);
+
+    background: #B9141B;
+}
+
+
+.rh-login-security {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    margin-top: 25px;
+
+    padding: 14px;
+
+    background: #EEEDEB;
+
+    border-radius: 8px;
+
+    color: #666666;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+.rh-login-security i {
+    color: #EB1E25;
+}
+
+
+.rh-back-site {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 25px;
+
+    color: #777777;
+
+    font-size: 13px;
+
+    text-decoration: none;
+}
+
+
+/* ========================================
+   PAINEL
+======================================== */
+
+.rh-panel-body {
+    background: #F5F5F4;
+}
+
+
+.rh-layout {
+    display: grid;
+
+    grid-template-columns:
+        260px 1fr;
+
+    min-height: 100vh;
+}
+
+
+/* ========================================
+   SIDEBAR
+======================================== */
+
+.rh-sidebar {
+    position: fixed;
+
+    top: 0;
+    bottom: 0;
+    left: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    width: 260px;
+
+    padding: 30px 20px;
+
+    background: #B9141B;
+
+    color: #FFFFFF;
+}
+
+
+.rh-sidebar-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 0 8px 30px;
+}
+
+
+.rh-sidebar-logo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    background: #F5CD58;
+
+    color: #B9141B;
+
+    border-radius: 11px;
+}
+
+
+.rh-sidebar-brand strong {
+    display: block;
+
+    font-size: 20px;
+}
+
+
+.rh-sidebar-brand span {
+    display: block;
+
+    margin-top: 2px;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .65
+        );
+
+    font-size: 11px;
+}
+
+
+/* ========================================
+   MENU
+======================================== */
+
+.rh-menu {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+.rh-menu a {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 13px 15px;
+
+    border-radius: 8px;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .80
+        );
+
+    font-size: 14px;
+
+    text-decoration: none;
+
+    transition:
+        background .25s ease,
+        color .25s ease;
+}
+
+
+.rh-menu a:hover,
+.rh-menu a.active {
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .12
+        );
+
+    color: #FFFFFF;
+}
+
+
+.rh-menu a.active {
+    color: #F5CD58;
+}
+
+
+.rh-menu a i {
+    width: 18px;
+
+    text-align: center;
+}
+
+
+/* ========================================
+   RODAPÉ SIDEBAR
+======================================== */
+
+.rh-sidebar-footer {
+    margin-top: auto;
+}
+
+
+.rh-sidebar-footer form {
+    margin: 0;
+}
+
+
+.rh-logout {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .08
+        );
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition:
+        background .25s ease;
+}
+
+
+.rh-logout:hover {
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .15
+        );
+}
+
+
+/* ========================================
+   CONTEÚDO
+======================================== */
+
+.rh-main {
+    grid-column: 2;
+
+    padding: 35px;
+}
+
+
+.rh-topbar {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 35px;
+}
+
+
+.rh-small-label {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #EB1E25;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+
+.rh-topbar h1 {
+    margin: 0;
+
+    font-size: 30px;
+}
+
+
+/* ========================================
+   USUÁRIO
+======================================== */
+
+.rh-user {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.rh-user-avatar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    background: #EB1E25;
+
+    color: #FFFFFF;
+
+    border-radius: 50%;
+}
+
+
+.rh-user strong,
+.rh-user span {
+    display: block;
+}
+
+
+.rh-user strong {
+    font-size: 13px;
+}
+
+
+.rh-user span {
+    margin-top: 3px;
+
+    color: #888888;
+
+    font-size: 11px;
+}
+
+
+/* ========================================
+   CARDS DO DASHBOARD
+======================================== */
+
+.rh-dashboard-cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            4,
+            minmax(0, 1fr)
+        );
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+
+.rh-dashboard-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 17px;
+
+    min-height: 125px;
+
+    padding: 24px;
+
+    background: #FFFFFF;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-dashboard-card-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 50px;
+
+    width: 50px;
+    height: 50px;
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+
+    border-radius: 12px;
+
+    font-size: 18px;
+}
+
+
+.rh-dashboard-card span {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #777777;
+
+    font-size: 12px;
+}
+
+
+.rh-dashboard-card strong {
+    display: block;
+
+    color: #222222;
+
+    font-size: 27px;
+}
+
+
+/* ========================================
+   WELCOME
+======================================== */
+
+.rh-welcome {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+
+    padding: 40px;
+
+    background: #FFFFFF;
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-welcome h2 {
+    margin: 0 0 15px;
+
+    font-size: 27px;
+}
+
+
+.rh-welcome p {
+    max-width: 650px;
+
+    margin: 0;
+
+    color: #666666;
+
+    line-height: 1.8;
+}
+
+
+.rh-welcome-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 120px;
+
+    width: 120px;
+    height: 120px;
+
+    background: #EB1E25;
+
+    color: #F5CD58;
+
+    border-radius: 25px;
+
+    font-size: 42px;
+}
+
+
+/* ========================================
+   RESPONSIVO
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .rh-dashboard-cards {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .rh-layout {
+        display: block;
+    }
+
+
+    .rh-sidebar {
+        position: static;
+
+        width: 100%;
+
+        min-height: auto;
+    }
+
+
+    .rh-main {
+        padding: 25px 20px;
+    }
+
+
+    .rh-topbar {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .rh-login-card {
+        padding: 30px 22px;
+    }
+
+
+    .rh-dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+
+    .rh-welcome {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .rh-welcome-icon {
+        width: 80px;
+        height: 80px;
+
+        flex-basis: 80px;
+    }
+
+
+    .rh-sidebar {
+        padding: 24px 16px;
+    }
+
+
+    .rh-main {
+        padding: 22px 15px;
+    }
+
+}

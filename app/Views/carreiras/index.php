@@ -1,10 +1,7 @@
+
 <?php
 
 $title = 'AVIGRO | Trabalhe Conosco';
-
-$vagas =
-    require __DIR__ . '/../../Data/vagas.php';
-
 
 /* ========================================
    TOKEN EXCLUSIVO DO BANCO DE TALENTOS

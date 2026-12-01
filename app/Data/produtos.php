@@ -1,3 +1,4 @@
+
 <?php
 
 return [
@@ -10,7 +11,7 @@ return [
         'id' => 'asa',
         'nome' => 'Asa',
         'categoria' => 'Bandejas',
-        'imagem' => 'asa1.png',
+        'imagem' => 'ASINHA.png',
         'descricao' => 'Qualidade Avigro para suas receitas.',
         'peso' => 'Informação em atualização',
         'conservacao' => 'Informação em atualização',
@@ -21,7 +22,7 @@ return [
         'id' => 'coxa',
         'nome' => 'Coxa',
         'categoria' => 'Bandejas',
-        'imagem' => 'coxa2.png',
+        'imagem' => 'COXA.png',
         'descricao' => 'Sabor e qualidade em cada embalagem.',
         'peso' => 'Informação em atualização',
         'conservacao' => 'Informação em atualização',
@@ -32,7 +33,7 @@ return [
         'id' => 'sobrecoxa',
         'nome' => 'Sobrecoxa',
         'categoria' => 'Bandejas',
-        'imagem' => 'sobrecoxa2.png',
+        'imagem' => 'SOBRECOXA.png',
         'descricao' => 'Sabor e qualidade para suas receitas.',
         'peso' => 'Informação em atualização',
         'conservacao' => 'Informação em atualização',
@@ -43,7 +44,7 @@ return [
         'id' => 'coracao',
         'nome' => 'Coração',
         'categoria' => 'Bandejas',
-        'imagem' => 'CORACAO.png',
+        'imagem' => 'CORAÇÃO.png',
         'descricao' => 'Sabor marcante e qualidade Avigro.',
         'peso' => 'Informação em atualização',
         'conservacao' => 'Informação em atualização',
@@ -54,7 +55,7 @@ return [
         'id' => 'coxinha-da-asa',
         'nome' => 'Coxinha da Asa',
         'categoria' => 'Bandejas',
-        'imagem' => 'COXINHA DA ASA.png',
+        'imagem' => 'COXINHA-DA-ASA.png',
         'descricao' => 'Um corte saboroso para suas receitas.',
         'peso' => 'Informação em atualização',
         'conservacao' => 'Informação em atualização',
@@ -65,8 +66,41 @@ return [
         'id' => 'figado',
         'nome' => 'Fígado',
         'categoria' => 'Bandejas',
-        'imagem' => 'FÍGADO.png',
+        'imagem' => 'FIGADO.png',
         'descricao' => 'Qualidade e sabor em cada embalagem.',
+        'peso' => 'Informação em atualização',
+        'conservacao' => 'Informação em atualização',
+        'informacoes' => 'Informações adicionais em atualização.'
+    ],
+
+    [
+        'id' => 'peito',
+        'nome' => 'Peito',
+        'categoria' => 'Bandejas',
+        'imagem' => 'PEITO.png',
+        'descricao' => 'Um corte suculento e versátil, ideal para assados, grelhados e receitas do dia a dia.',
+        'peso' => 'Informação em atualização',
+        'conservacao' => 'Informação em atualização',
+        'informacoes' => 'Informações adicionais em atualização.'
+    ],
+
+    [
+        'id' => 'sassami-bandeja',
+        'nome' => 'Sassami',
+        'categoria' => 'Bandejas',
+        'imagem' => 'SASSAMI1.png',
+        'descricao' => 'Corte macio e prático, ideal para preparações rápidas e variadas.',
+        'peso' => 'Informação em atualização',
+        'conservacao' => 'Informação em atualização',
+        'informacoes' => 'Informações adicionais em atualização.'
+    ],
+
+    [
+        'id' => 'coxa-sobrecoxa',
+        'nome' => 'Coxa e Sobrecoxa',
+        'categoria' => 'Bandejas',
+        'imagem' => 'COXA-SOBRECOXA.png',
+        'descricao' => 'Cortes saborosos e suculentos, ideais para assados e diferentes receitas.',
         'peso' => 'Informação em atualização',
         'conservacao' => 'Informação em atualização',
         'informacoes' => 'Informações adicionais em atualização.'
@@ -76,7 +110,7 @@ return [
         'id' => 'file-de-peito',
         'nome' => 'Filé de Peito',
         'categoria' => 'Bandejas',
-        'imagem' => 'FILÉ DE PEITO.png',
+        'imagem' => 'FILE-DE-PEITO.png',
         'descricao' => 'Um corte versátil para diferentes preparações.',
         'peso' => 'Informação em atualização',
         'conservacao' => 'Informação em atualização',
@@ -98,7 +132,7 @@ return [
         'id' => 'moela',
         'nome' => 'Moela',
         'categoria' => 'Bandejas',
-        'imagem' => 'moela.png',
+        'imagem' => 'MOELA.png',
         'descricao' => 'Qualidade Avigro para diferentes preparações.',
         'peso' => 'Informação em atualização',
         'conservacao' => 'Informação em atualização',
@@ -251,7 +285,7 @@ return [
         'id' => 'frango-passarinho-congelado',
         'nome' => 'Frango a Passarinho',
         'categoria' => 'Congelados',
-        'imagem' => 'Frango a passarinho congelado 1kg.png',
+        'imagem' => 'Frango a Passarinho congelado 1kg.png',
         'descricao' => 'Congelado e prático para diferentes preparações.',
         'peso' => '1 kg',
         'conservacao' => 'Informação em atualização',

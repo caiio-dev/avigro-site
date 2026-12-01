@@ -1,0 +1,452 @@
+/* ========================================
+   AVIGRO RH - CONFIGURAÇÕES
+======================================== */
+
+.rh-config-heading {
+    margin-bottom: 25px;
+}
+
+
+.rh-config-heading h2 {
+    margin: 0 0 7px;
+
+    color: #222222;
+
+    font-size: 26px;
+}
+
+
+.rh-config-heading p {
+    margin: 0;
+
+    color: #777777;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   ALERTAS
+======================================== */
+
+.rh-config-alert {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 22px;
+
+    padding: 15px 18px;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.rh-config-alert-success {
+    background: #EAF8EE;
+
+    border: 1px solid #BCE4C7;
+
+    color: #206B35;
+}
+
+
+.rh-config-alert-error {
+    background: #FFF0F0;
+
+    border: 1px solid #F0C4C6;
+
+    color: #9E2025;
+}
+
+
+/* ========================================
+   FORM
+======================================== */
+
+.rh-config-form {
+    max-width: 1000px;
+}
+
+
+/* ========================================
+   CARDS
+======================================== */
+
+.rh-config-card {
+    margin-bottom: 22px;
+
+    padding: 30px;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, .04);
+}
+
+
+.rh-config-card-header {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 28px;
+
+    padding-bottom: 22px;
+
+    border-bottom: 1px solid #F0F0EE;
+}
+
+
+.rh-config-card-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 46px;
+    height: 46px;
+
+    background: #FFF0F0;
+
+    color: #EB1E25;
+
+    border-radius: 11px;
+
+    font-size: 17px;
+}
+
+
+.rh-config-card-header span {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #EB1E25;
+
+    font-size: 10px;
+    font-weight: 900;
+
+    letter-spacing: .8px;
+}
+
+
+.rh-config-card-header h2 {
+    margin: 0;
+
+    color: #222222;
+
+    font-size: 20px;
+}
+
+
+/* ========================================
+   GRID
+======================================== */
+
+.rh-config-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+
+.rh-config-field {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+.rh-config-field-full {
+    grid-column: 1 / -1;
+}
+
+
+.rh-config-field label {
+    color: #333333;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+
+.rh-config-field input {
+    width: 100%;
+
+    min-height: 45px;
+
+    padding: 0 14px;
+
+    border: 1px solid #DDDDDD;
+
+    border-radius: 8px;
+
+    background: #FFFFFF;
+
+    color: #333333;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+.rh-config-field input:focus {
+    border-color: #EB1E25;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(235, 30, 37, .08);
+}
+
+
+.rh-config-field small {
+    color: #888888;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   LOGIN BLOQUEADO
+======================================== */
+
+.rh-config-readonly {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    min-height: 45px;
+
+    padding: 0 14px;
+
+    background: #F7F7F6;
+
+    border: 1px solid #E3E3E1;
+
+    border-radius: 8px;
+
+    color: #555555;
+
+    font-size: 14px;
+}
+
+
+.rh-config-readonly i {
+    color: #999999;
+
+    font-size: 12px;
+}
+
+
+/* ========================================
+   AVISO DE SEGURANÇA
+======================================== */
+
+.rh-config-security-note {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+    padding: 15px 17px;
+
+    background: #FFF9E8;
+
+    border: 1px solid #F1DFAB;
+
+    border-radius: 10px;
+
+    color: #6F5A20;
+}
+
+
+.rh-config-security-note i {
+    margin-top: 2px;
+
+    color: #D39A00;
+}
+
+
+.rh-config-security-note p {
+    margin: 0;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   SENHAS
+======================================== */
+
+.rh-config-password {
+    position: relative;
+}
+
+
+.rh-config-password input {
+    padding-right: 48px;
+}
+
+
+.rh-config-password-toggle {
+    position: absolute;
+
+    top: 50%;
+    right: 7px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    padding: 0;
+
+    transform: translateY(-50%);
+
+    background: transparent;
+
+    border: 0;
+    border-radius: 7px;
+
+    color: #888888;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease;
+}
+
+
+.rh-config-password-toggle:hover {
+    background: #F3F3F2;
+
+    color: #EB1E25;
+}
+
+
+/* ========================================
+   AÇÕES
+======================================== */
+
+.rh-config-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    padding-bottom: 40px;
+}
+
+
+.rh-config-save {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    min-height: 46px;
+
+    padding: 0 22px;
+
+    background: #EB1E25;
+
+    border: 0;
+    border-radius: 8px;
+
+    color: #FFFFFF;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+.rh-config-save:hover {
+    transform: translateY(-1px);
+
+    background: #B9141B;
+
+    box-shadow:
+        0 6px 15px
+        rgba(235, 30, 37, .18);
+}
+
+
+/* ========================================
+   RESPONSIVO
+======================================== */
+
+@media (max-width: 700px) {
+
+    .rh-config-card {
+        padding: 22px;
+    }
+
+
+    .rh-config-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .rh-config-field-full {
+        grid-column: auto;
+    }
+
+
+    .rh-config-actions {
+        flex-direction: column;
+    }
+
+
+    .rh-config-save {
+        width: 100%;
+    }
+
+}
