@@ -139,11 +139,11 @@ $activePage =
         <!-- RELATÓRIOS -->
 
         <a
-            href="#"
-            title="Em desenvolvimento"
+            href="/Site_Avigro_MVC/public/index.php?route=rh/relatorios"
             class="<?= $activePage === 'relatorios'
                 ? 'active'
                 : '' ?>"
+            <?= $activePage === 'relatorios' ? 'aria-current="page"' : '' ?>
         >
 
             <i class="fa-solid fa-chart-column"></i>

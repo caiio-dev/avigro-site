@@ -76,6 +76,9 @@ require_once __DIR__
 require_once __DIR__
     . '/../app/Controllers/RhConfiguracoesController.php';
 
+require_once __DIR__
+    . '/../app/Controllers/RhRelatoriosController.php';
+
 
 /* ========================================
    ROUTER
@@ -130,6 +133,9 @@ $rhVagasController =
 
 $rhConfiguracoesController =
     new RhConfiguracoesController();
+
+$rhRelatoriosController =
+    new RhRelatoriosController();
 
 
 /* ========================================
@@ -555,6 +561,9 @@ $router->post(
             ->update();
     }
 );
+
+
+$router->get('/rh/relatorios', [$rhRelatoriosController, 'index']);
 
 
 /* ========================================
