@@ -169,3 +169,37 @@ h4 {
     color: var(--avigro-yellow);
 
 }
+
+@media (min-width: 1536px) {
+    :root {
+        --container-width: clamp(1200px, 78vw, 1720px);
+    }
+
+    body {
+        font-size: clamp(16px, 1vw, 19px);
+    }
+
+    main :is(.company-hero, .products-page-hero, .recipes-page-hero, .careers-hero, .social-hero, .privacy-hero) h1 {
+        font-size: clamp(78px, 4.45vw, 94px);
+    }
+
+    main :is(.about, .stats, .differentials, .recipes, .products-catalog-header, .recipes-catalog-header, .careers-intro, .social-intro) h2 {
+        font-size: clamp(58px, 3.7vw, 76px);
+    }
+
+    main :is(.about-content, .differentials-header, .recipes-header, .products-catalog-header, .recipes-catalog-header, .careers-intro-content, .social-intro-content) p {
+        font-size: clamp(17px, 1.05vw, 21px);
+    }
+
+    main .about-image {
+        height: clamp(500px, 32vw, 620px);
+    }
+
+    main .products-catalog .product-page-image {
+        height: clamp(330px, 20vw, 440px);
+    }
+
+    main .recipes .recipe-image {
+        height: clamp(480px, 27vw, 620px);
+    }
+}

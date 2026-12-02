@@ -38,11 +38,11 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/style.css">
+        href="/Site_Avigro_MVC/public/assets/css/style.css?v=2">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/navbar.css">
+        href="/Site_Avigro_MVC/public/assets/css/navbar.css?v=3">
 
     <link
         rel="stylesheet"

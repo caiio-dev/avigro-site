@@ -42,7 +42,7 @@
 ======================================== */
 
 .navbar-container {
-    width: min(90%, 1200px);
+    width: min(90%, var(--container-width, 1200px));
     height: 100%;
 
     margin: 0 auto;
@@ -139,6 +139,20 @@
 
 .navbar-menu a:hover::after {
     width: 100%;
+}
+
+@media (min-width: 1536px) {
+    .navbar-logo img {
+        width: clamp(110px, 6.5vw, 128px);
+    }
+
+    .navbar-menu {
+        gap: clamp(36px, 2vw, 50px);
+    }
+
+    .navbar-menu a {
+        font-size: clamp(15px, .9vw, 19px);
+    }
 }
 
 
