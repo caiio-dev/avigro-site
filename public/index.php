@@ -13,6 +13,18 @@ if (
     !== PHP_SESSION_ACTIVE
 ) {
 
+    ini_set('session.use_strict_mode', '1');
+    ini_set('session.use_only_cookies', '1');
+    ini_set('session.gc_maxlifetime', (string) max(1800, (int) ini_get('session.gc_maxlifetime')));
+
+    // Usa o estado TLS informado pelo servidor, sem confiar em cabeçalhos do cliente.
+    $httpsAtivo = in_array(strtolower($_SERVER['HTTPS'] ?? ''), ['on', '1'], true);
+    session_set_cookie_params(array_replace(session_get_cookie_params(), [
+        'httponly' => true,
+        'secure' => $httpsAtivo,
+        'samesite' => 'Lax',
+    ]));
+
     session_start();
 }
 
