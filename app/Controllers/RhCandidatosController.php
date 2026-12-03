@@ -655,18 +655,84 @@ public function bancoTalentos(): void
             $this->getStatusOpcoes();
 
 
-        $flashError =
-            $_SESSION['rh_flash_error']
-            ?? '';
+        $csrfToken = $_SESSION['rh_csrf_token'] ?? null;
+        if (!is_string($csrfToken) || $csrfToken === '') {
+            $csrfToken = bin2hex(random_bytes(32));
+            $_SESSION['rh_csrf_token'] = $csrfToken;
+        }
 
-
-        unset(
-            $_SESSION['rh_flash_error']
-        );
+        $flashError = $_SESSION['rh_flash_error'] ?? '';
+        $flashSuccess = $_SESSION['rh_flash_candidato_success'] ?? '';
+        unset($_SESSION['rh_flash_error'], $_SESSION['rh_flash_candidato_success']);
 
 
         require __DIR__
             . '/../Views/rh/candidato.php';
+    }
+
+
+    public function status(): void
+    {
+        RhAuth::requireLogin();
+
+        if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+            header('Allow: POST');
+            http_response_code(405);
+            exit('Método não permitido.');
+        }
+
+        $tokenSessao = $_SESSION['rh_csrf_token'] ?? null;
+        $tokenFormulario = $_POST['csrf_token'] ?? null;
+        if (!is_string($tokenSessao) || $tokenSessao === '' || !is_string($tokenFormulario)
+            || !hash_equals($tokenSessao, $tokenFormulario)
+        ) {
+            http_response_code(403);
+            exit('Não foi possível validar a solicitação.');
+        }
+
+        $id = filter_input(INPUT_POST, 'id', FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+        $origem = $_POST['origem'] ?? null;
+        $tabela = match ($origem) {
+            'vaga' => 'candidaturas',
+            'talento' => 'banco_talentos',
+            default => null,
+        };
+        if (!$id || $tabela === null) {
+            $this->redirectLista('Candidato não encontrado.');
+        }
+
+        $status = $_POST['status'] ?? null;
+        if (!is_string($status) || !isset($this->getStatusOpcoes()[$status])) {
+            $this->redirectDetalhe($id, $origem, 'Selecione um status válido.');
+        }
+
+        $mensagem = 'Status atualizado com sucesso.';
+        try {
+            $pdo = Database::connect();
+            $stmt = $pdo->prepare("UPDATE $tabela SET status = :status WHERE id = :id");
+            $stmt->execute(['status' => $status, 'id' => $id]);
+
+            // No MySQL, reenviar o mesmo status pode afetar zero linhas.
+            if ($stmt->rowCount() === 0) {
+                $consulta = $pdo->prepare("SELECT status FROM $tabela WHERE id = :id");
+                $consulta->execute(['id' => $id]);
+                $statusAtual = $consulta->fetchColumn();
+
+                if ($statusAtual === false) {
+                    $this->redirectLista('Candidato não encontrado.');
+                }
+                if ($statusAtual !== $status) {
+                    $this->redirectDetalhe($id, $origem, 'O status mudou durante o envio. Confira o valor atual.');
+                }
+
+                $mensagem = 'O candidato já está com esse status.';
+            }
+        } catch (Throwable) {
+            error_log('RH: falha ao atualizar status do candidato.');
+            $this->redirectDetalhe($id, $origem, 'Não foi possível atualizar o status. Tente novamente.');
+        }
+
+        $this->redirectDetalhe($id, $origem, $mensagem, sucesso: true);
     }
 
 
@@ -936,6 +1002,9 @@ public function bancoTalentos(): void
 
             'nao-selecionado' =>
                 'Não selecionado',
+
+            'contratado' =>
+                'Contratado',
         ];
     }
 
@@ -968,10 +1037,11 @@ public function bancoTalentos(): void
     private function redirectDetalhe(
         int $id,
         string $origem,
-        string $mensagem
+        string $mensagem,
+        bool $sucesso = false
     ): void {
 
-        $_SESSION['rh_flash_error'] =
+        $_SESSION[$sucesso ? 'rh_flash_candidato_success' : 'rh_flash_error'] =
             $mensagem;
 
 

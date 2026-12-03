@@ -26,6 +26,13 @@
 }
 
 
+.rh-page-alert-success {
+    background: #EAF8EE;
+    border-color: #BCE4C7;
+    color: #206139;
+}
+
+
 /* ========================================
    FILTROS
 ======================================== */
@@ -428,6 +435,12 @@
 }
 
 
+.rh-status-contratado {
+    background: #E6F4F8;
+    color: #1A607E;
+}
+
+
 .rh-status-nao-selecionado {
     background: #EEEEEE;
 
@@ -713,6 +726,20 @@
     border-radius: 10px;
 
     font-size: 16px;
+}
+
+
+.rh-candidate-status-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.rh-candidate-status-form .rh-filter-field {
+    flex: 1 1 160px;
+    min-width: 0;
 }
 
 

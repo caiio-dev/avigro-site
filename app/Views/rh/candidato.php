@@ -228,7 +228,7 @@ $origemNome =
             )
         ): ?>
 
-            <div class="rh-page-alert">
+            <div class="rh-page-alert" role="alert">
 
                 <i class="fa-solid fa-circle-exclamation"></i>
 
@@ -242,6 +242,14 @@ $origemNome =
 
             </div>
 
+        <?php endif; ?>
+
+
+        <?php if ($flashSuccess !== ''): ?>
+            <div class="rh-page-alert rh-page-alert-success" role="status">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span><?= $escape($flashSuccess) ?></span>
+            </div>
         <?php endif; ?>
 
 
@@ -538,6 +546,29 @@ $origemNome =
 
 
                 </div>
+
+
+                <form method="post" action="<?= AppUrl::path('/index.php?route=rh/candidato/status') ?>" class="rh-candidate-status-form">
+                    <input type="hidden" name="id" value="<?= (int) $candidato['id'] ?>">
+                    <input type="hidden" name="origem" value="<?= $escape($origem) ?>">
+                    <input type="hidden" name="csrf_token" value="<?= $escape($csrfToken) ?>">
+
+                    <div class="rh-filter-field">
+                        <label for="candidato-status">Status</label>
+                        <select id="candidato-status" name="status" required>
+                            <?php if (!isset($statusOpcoes[$statusCodigo])): ?>
+                                <option value="" selected disabled>Selecione um status</option>
+                            <?php endif; ?>
+                            <?php foreach ($statusOpcoes as $codigo => $nome): ?>
+                                <option value="<?= $escape($codigo) ?>" <?= $codigo === $statusCodigo ? 'selected' : '' ?>>
+                                    <?= $escape($nome) ?>
+                                </option>
+                            <?php endforeach; ?>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="rh-filter-button">Atualizar status</button>
+                </form>
 
 
             </section>

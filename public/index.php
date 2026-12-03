@@ -454,6 +454,9 @@ $router->get(
 );
 
 
+$router->post('/rh/candidato/status', [$rhCandidatosController, 'status']);
+
+
 /* ========================================
    RH DOWNLOAD PROTEGIDO
 ======================================== */
