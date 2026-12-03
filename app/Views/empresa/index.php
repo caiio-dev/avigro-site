@@ -70,7 +70,7 @@ ob_start();
             <p>
                 Antes de se consolidar como AVIGRO,
                 a empresa também foi conhecida como
-                Nutiraves. Um dos momentos importantes
+                Nutriaves. Um dos momentos importantes
                 dessa trajetória aconteceu quando a família
                 decidiu ir além da comercialização de milho
                 triturado para ração e passou a alimentar
@@ -329,12 +329,12 @@ ob_start();
                     </span>
 
                     <h3>
-                        De Nutiraves à AVIGRO
+                        De Nutriaves à AVIGRO
                     </h3>
 
                     <p>
                         Antes de se consolidar como AVIGRO,
-                        a empresa foi conhecida como Nutiraves.
+                        a empresa foi conhecida como Nutriaves.
                         A atividade evoluiu da comercialização
                         de milho triturado para ração para
                         a criação dos próprios animais.
@@ -871,7 +871,7 @@ AINDA PODEMOS MELHORAR ESTA PÁGINA COM:
 
 1. Foto autorizada da família / geração atual.
 
-2. Fotos antigas da AVIGRO / Nutiraves.
+2. Fotos antigas da AVIGRO / Nutriaves.
 
 3. Foto antiga da fábrica.
 
