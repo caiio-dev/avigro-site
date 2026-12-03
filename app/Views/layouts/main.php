@@ -103,7 +103,7 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/empresa.css">
+        href="/Site_Avigro_MVC/public/assets/css/empresa.css?v=5">
 
     <link
         rel="stylesheet"
