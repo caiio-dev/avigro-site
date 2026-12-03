@@ -8,7 +8,7 @@
         playsinline
     >
         <source
-            src="/Site_Avigro_MVC/public/assets/videos/CARTELADO-2.mp4"
+            src="<?= AppUrl::basePath() ?>/assets/videos/CARTELADO-2.mp4"
             type="video/mp4"
         >
     </video>

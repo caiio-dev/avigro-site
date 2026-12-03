@@ -1,5 +1,6 @@
 <?php
 
+require_once __DIR__ . '/../Core/AppUrl.php';
 require_once __DIR__
     . '/../Core/Database.php';
 
@@ -57,10 +58,7 @@ class RhConfiguracoesController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro configurações RH AVIGRO: '
-                . $e->getMessage()
-            );
+            error_log('Erro configurações RH AVIGRO.');
         }
 
 
@@ -308,10 +306,7 @@ class RhConfiguracoesController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro ao buscar usuário RH nas configurações: '
-                . $e->getMessage()
-            );
+            error_log('Erro ao buscar usuário RH nas configurações.');
 
 
             $this->redirectError(
@@ -416,10 +411,7 @@ class RhConfiguracoesController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro atualização configurações RH AVIGRO: '
-                . $e->getMessage()
-            );
+            error_log('Erro atualização configurações RH AVIGRO.');
 
 
             $this->redirectError(
@@ -486,7 +478,7 @@ class RhConfiguracoesController
     private function redirect(): void
     {
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=rh/configuracoes'
+            'Location: ' . AppUrl::path('/index.php?route=rh/configuracoes')
         );
 
         exit;

@@ -88,7 +88,7 @@ ob_start();
         <figure class="social-intro-visual">
 
             <img
-                src="/Site_Avigro_MVC/public/assets/images/social/nossa-atuacao.jpg"
+                src="<?= AppUrl::basePath() ?>/assets/images/social/nossa-atuacao.jpg"
                 alt="Imagem ilustrativa de uma equipe montando uma caixa de alimentos para doação."
                 width="1280"
                 height="960"
@@ -192,7 +192,7 @@ ob_start();
 
 
                                 <img
-                                    src="/Site_Avigro_MVC/public/assets/images/<?= $imagemCard ?>"
+                                    src="<?= AppUrl::basePath() ?>/assets/images/<?= $imagemCard ?>"
                                     alt="<?= htmlspecialchars(
                                         $acao['titulo'],
                                         ENT_QUOTES,
@@ -263,7 +263,7 @@ ob_start();
 
 
                             <a
-                                href="/Site_Avigro_MVC/public/index.php?route=acao-social&amp;id=<?= urlencode($acao['id']) ?>"
+                                href="<?= AppUrl::basePath() ?>/index.php?route=acao-social&amp;id=<?= urlencode($acao['id']) ?>"
                                 class="social-button"
                             >
 

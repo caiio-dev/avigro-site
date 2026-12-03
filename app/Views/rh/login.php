@@ -35,7 +35,7 @@ unset(
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh.css"
     >
 
 
@@ -114,7 +114,7 @@ unset(
 
             <form
                 method="POST"
-                action="/Site_Avigro_MVC/public/index.php?route=rh/login"
+                action="<?= AppUrl::basePath() ?>/index.php?route=rh/login"
                 class="rh-login-form"
                 autocomplete="off"
             >
@@ -209,7 +209,7 @@ unset(
 
 
             <a
-                href="/Site_Avigro_MVC/public/index.php"
+                href="<?= AppUrl::basePath() ?>/index.php"
                 class="rh-back-site"
             >
 

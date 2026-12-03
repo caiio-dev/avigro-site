@@ -12,7 +12,7 @@ ob_start();
     <div class="container">
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=vaga&id=<?= urlencode($vaga['id']) ?>"
+            href="<?= AppUrl::basePath() ?>/index.php?route=vaga&id=<?= urlencode($vaga['id']) ?>"
             class="social-back"
         >
 
@@ -162,7 +162,7 @@ ob_start();
                 class="talent-form"
                 method="POST"
                 enctype="multipart/form-data"
-                action="/Site_Avigro_MVC/public/index.php?route=candidatar"
+                action="<?= AppUrl::basePath() ?>/index.php?route=candidatar"
             >
 
 
@@ -347,7 +347,7 @@ ob_start();
                             Li e estou ciente do
 
                             <a
-                                href="/Site_Avigro_MVC/public/index.php?route=privacidade"
+                                href="<?= AppUrl::basePath() ?>/index.php?route=privacidade"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >

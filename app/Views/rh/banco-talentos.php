@@ -45,12 +45,12 @@ $nomeUsuario =
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/rh.css">
 
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh-vagas.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/rh-vagas.css">
 
 
     <link
@@ -169,7 +169,7 @@ $nomeUsuario =
 
                 <form
                     method="GET"
-                    action="/Site_Avigro_MVC/public/index.php"
+                    action="<?= AppUrl::basePath() ?>/index.php"
                     style="
                     display:grid;
                     grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
@@ -301,7 +301,7 @@ $nomeUsuario =
 
 
                         <a
-                            href="/Site_Avigro_MVC/public/index.php?route=rh/banco-talentos"
+                            href="<?= AppUrl::basePath() ?>/index.php?route=rh/banco-talentos"
                             class="rh-talentos-clear">
 
                             <i class="fa-solid fa-rotate-left"></i>
@@ -476,7 +476,7 @@ $nomeUsuario =
                                                 <!-- DETALHES -->
 
                                                 <a
-                                                    href="/Site_Avigro_MVC/public/index.php?route=rh/candidato&origem=talento&id=<?= (int) $talento['id'] ?>"
+                                                    href="<?= AppUrl::basePath() ?>/index.php?route=rh/candidato&origem=talento&id=<?= (int) $talento['id'] ?>"
                                                     class="rh-vaga-action"
                                                     title="Ver detalhes">
 
@@ -488,7 +488,7 @@ $nomeUsuario =
                                                 <!-- CURRÍCULO -->
 
                                                 <a
-                                                    href="/Site_Avigro_MVC/public/index.php?route=rh/candidato/download&origem=talento&id=<?= (int) $talento['id'] ?>"
+                                                    href="<?= AppUrl::basePath() ?>/index.php?route=rh/candidato/download&origem=talento&id=<?= (int) $talento['id'] ?>"
                                                     class="rh-vaga-action rh-vaga-action-publish"
                                                     title="Baixar currículo">
 

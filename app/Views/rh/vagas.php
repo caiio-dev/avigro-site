@@ -45,13 +45,13 @@ $nomeUsuario =
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh.css"
     >
 
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh-vagas.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh-vagas.css"
     >
 
 
@@ -142,7 +142,7 @@ $nomeUsuario =
 
 
             <a
-                href="/Site_Avigro_MVC/public/index.php?route=rh/vaga/nova"
+                href="<?= AppUrl::basePath() ?>/index.php?route=rh/vaga/nova"
                 class="rh-new-vaga"
             >
 
@@ -374,7 +374,7 @@ $nomeUsuario =
                                         <!-- EDITAR -->
 
                                         <a
-                                            href="/Site_Avigro_MVC/public/index.php?route=rh/vaga/editar&id=<?= (int) $vaga['id'] ?>"
+                                            href="<?= AppUrl::basePath() ?>/index.php?route=rh/vaga/editar&id=<?= (int) $vaga['id'] ?>"
                                             class="rh-vaga-action"
                                             title="Editar"
                                         >
@@ -394,7 +394,7 @@ $nomeUsuario =
 
                                             <form
                                                 method="POST"
-                                                action="/Site_Avigro_MVC/public/index.php?route=rh/vaga/status"
+                                                action="<?= AppUrl::basePath() ?>/index.php?route=rh/vaga/status"
                                             >
 
                                                 <input
@@ -444,7 +444,7 @@ $nomeUsuario =
 
                                             <form
                                                 method="POST"
-                                                action="/Site_Avigro_MVC/public/index.php?route=rh/vaga/status"
+                                                action="<?= AppUrl::basePath() ?>/index.php?route=rh/vaga/status"
                                                 onsubmit="return confirm('Tem certeza que deseja encerrar esta vaga? Ela deixará de aparecer no site público.');"
                                             >
 

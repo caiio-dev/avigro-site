@@ -120,13 +120,13 @@ $origemNome =
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh.css"
     >
 
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh-candidatos.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh-candidatos.css"
     >
 
 
@@ -207,7 +207,7 @@ $origemNome =
         ======================================== -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=rh/candidatos"
+            href="<?= AppUrl::basePath() ?>/index.php?route=rh/candidatos"
             class="rh-back-button"
         >
 
@@ -677,7 +677,7 @@ $origemNome =
                 ======================================== -->
 
                 <a
-                    href="/Site_Avigro_MVC/public/index.php?route=rh/candidato/download&origem=<?= urlencode(
+                    href="<?= AppUrl::basePath() ?>/index.php?route=rh/candidato/download&origem=<?= urlencode(
                         $origem
                     ) ?>&id=<?= urlencode(
                         (string) $candidato['id']

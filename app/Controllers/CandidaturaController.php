@@ -1,5 +1,6 @@
 <?php
 
+require_once __DIR__ . '/../Core/AppUrl.php';
 require_once __DIR__ . '/../Core/Database.php';
 require_once __DIR__ . '/../Core/Curriculo.php';
 
@@ -343,7 +344,7 @@ class CandidaturaController
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=candidatar&id='
+            'Location: ' . AppUrl::path('/index.php?route=candidatar&id=')
             . urlencode(
                 $vagaId
             )
@@ -408,6 +409,8 @@ class CandidaturaController
             return $vaga;
 
 
+        } catch (DatabaseUnavailableException $e) {
+            throw $e;
         } catch (Throwable $e) {
 
             error_log('Candidatura AVIGRO: falha ao consultar vaga.');
@@ -434,7 +437,7 @@ class CandidaturaController
         if ($vagaId !== '') {
 
             header(
-                'Location: /Site_Avigro_MVC/public/index.php?route=candidatar&id='
+                'Location: ' . AppUrl::path('/index.php?route=candidatar&id=')
                 . urlencode(
                     $vagaId
                 )
@@ -443,7 +446,7 @@ class CandidaturaController
         } else {
 
             header(
-                'Location: /Site_Avigro_MVC/public/index.php?route=trabalhe-conosco'
+                'Location: ' . AppUrl::path('/index.php?route=trabalhe-conosco')
             );
         }
 

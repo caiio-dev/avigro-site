@@ -100,7 +100,7 @@ ob_start();
 
         <figure class="careers-intro-visual">
             <img
-                src="/Site_Avigro_MVC/public/assets/images/pessoas-oportunidades.jpg"
+                src="<?= AppUrl::basePath() ?>/assets/images/pessoas-oportunidades.jpg"
                 alt="Três profissionais conversam em um corredor de uma fábrica de alimentos."
                 width="1280"
                 height="960"
@@ -250,7 +250,7 @@ ob_start();
 
 
                         <a
-                            href="/Site_Avigro_MVC/public/index.php?route=vaga&id=<?= urlencode($vaga['id'] ?? '') ?>"
+                            href="<?= AppUrl::basePath() ?>/index.php?route=vaga&id=<?= urlencode($vaga['id'] ?? '') ?>"
                             class="career-job-button"
                         >
 
@@ -480,7 +480,7 @@ ob_start();
             <form
                 class="talent-form"
                 method="POST"
-                action="/Site_Avigro_MVC/public/index.php?route=banco-talentos"
+                action="<?= AppUrl::basePath() ?>/index.php?route=banco-talentos"
                 enctype="multipart/form-data"
             >
 
@@ -745,7 +745,7 @@ ob_start();
                             Li e estou ciente do
 
                             <a
-                                href="/Site_Avigro_MVC/public/index.php?route=privacidade"
+                                href="<?= AppUrl::basePath() ?>/index.php?route=privacidade"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >

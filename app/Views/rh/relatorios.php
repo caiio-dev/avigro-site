@@ -1,7 +1,7 @@
 <?php
 
 $activePage = 'relatorios';
-$entradaRh = '/Site_Avigro_MVC/public/index.php';
+$entradaRh = AppUrl::path('/index.php');
 $urlRelatorios = $entradaRh . '?route=rh/relatorios';
 $escape = static fn (string $texto): string => htmlspecialchars($texto, ENT_QUOTES, 'UTF-8');
 $numero = static fn (int $total): string => number_format($total, 0, ',', '.');
@@ -38,9 +38,9 @@ $grupos = [
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <title>Relatórios do RH | AVIGRO</title>
-    <link rel="stylesheet" href="/Site_Avigro_MVC/public/assets/css/rh.css">
-    <link rel="stylesheet" href="/Site_Avigro_MVC/public/assets/css/rh-candidatos.css">
-    <link rel="stylesheet" href="/Site_Avigro_MVC/public/assets/css/rh-relatorios.css">
+    <link rel="stylesheet" href="<?= AppUrl::basePath() ?>/assets/css/rh.css">
+    <link rel="stylesheet" href="<?= AppUrl::basePath() ?>/assets/css/rh-candidatos.css">
+    <link rel="stylesheet" href="<?= AppUrl::basePath() ?>/assets/css/rh-relatorios.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body class="rh-panel-body rh-relatorios">

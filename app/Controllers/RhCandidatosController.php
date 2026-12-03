@@ -1,5 +1,6 @@
 <?php
 
+require_once __DIR__ . '/../Core/AppUrl.php';
 require_once __DIR__ . '/../Core/Database.php';
 require_once __DIR__ . '/../Core/Curriculo.php';
 require_once __DIR__ . '/../Middleware/RhAuth.php';
@@ -337,10 +338,7 @@ class RhCandidatosController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro lista candidatos RH: '
-                . $e->getMessage()
-            );
+            error_log('Erro lista candidatos RH.');
         }
 
 
@@ -551,10 +549,7 @@ public function bancoTalentos(): void
 
     } catch (Throwable $e) {
 
-        error_log(
-            'Erro banco de talentos RH: '
-            . $e->getMessage()
-        );
+        error_log('Erro banco de talentos RH.');
 
 
         $_SESSION['rh_flash_error'] =
@@ -635,10 +630,7 @@ public function bancoTalentos(): void
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro detalhes candidato RH: '
-                . $e->getMessage()
-            );
+            error_log('Erro detalhes candidato RH.');
 
 
             $this->redirectLista(
@@ -961,7 +953,7 @@ public function bancoTalentos(): void
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=rh/candidatos'
+            'Location: ' . AppUrl::path('/index.php?route=rh/candidatos')
         );
 
 
@@ -984,7 +976,7 @@ public function bancoTalentos(): void
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=rh/candidato'
+            'Location: ' . AppUrl::path('/index.php?route=rh/candidato')
             . '&origem='
             . urlencode(
                 $origem

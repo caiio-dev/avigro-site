@@ -13,7 +13,7 @@
                 preload="metadata"
             >
                 <source
-                    src="/Site_Avigro_MVC/public/assets/videos/fabrica01.mp4"
+                    src="<?= AppUrl::basePath() ?>/assets/videos/fabrica01.mp4"
                     type="video/mp4"
                 >
 
@@ -56,7 +56,7 @@
 
 
                 <a
-                    href="/Site_Avigro_MVC/public/index.php?route=empresa"
+                    href="<?= AppUrl::basePath() ?>/index.php?route=empresa"
                     class="btn btn-primary"
                 >
                     Conheça nossa história

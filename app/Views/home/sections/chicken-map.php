@@ -33,7 +33,7 @@
                 <div class="chicken-image-wrapper">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/frango.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/frango.png"
                         alt="Frango AVIGRO"
                         class="chicken-image">
 
@@ -184,7 +184,7 @@
 
 
                 <a
-                    href="/Site_Avigro_MVC/public/index.php?route=produtos"
+                    href="<?= AppUrl::basePath() ?>/index.php?route=produtos"
                     class="chicken-map-button">
                     Ver produtos
                 </a>
@@ -217,7 +217,7 @@
                 <div class="cut-card-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/cortes/peito cortado.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/cortes/peito cortado.png"
                         alt="Peito de frango">
 
                 </div>
@@ -239,7 +239,7 @@
                 <div class="cut-card-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/cortes/asa cortada.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/cortes/asa cortada.png"
                         alt="Asa de frango">
 
                 </div>
@@ -261,7 +261,7 @@
                 <div class="cut-card-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/cortes/sobrecoxa cortada.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/cortes/sobrecoxa cortada.png"
                         alt="Sobrecoxa de frango">
 
                 </div>
@@ -283,7 +283,7 @@
                 <div class="cut-card-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/cortes/coxa cortada.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/cortes/coxa cortada.png"
                         alt="Coxa de frango">
 
                 </div>
@@ -305,7 +305,7 @@
                 <div class="cut-card-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/cortes/frango congelado ct.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/cortes/frango congelado ct.png"
                         alt="Carcaça de frango">
 
                 </div>

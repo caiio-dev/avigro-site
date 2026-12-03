@@ -1,5 +1,6 @@
 <?php
 
+require_once __DIR__ . '/../Core/AppUrl.php';
 require_once __DIR__ . '/../Core/Database.php';
 
 class RhAuth
@@ -47,7 +48,7 @@ class RhAuth
     public static function requireLogin(): void
     {
         if (!self::check()) {
-            header('Location: /Site_Avigro_MVC/public/index.php?route=rh/login');
+            header('Location: ' . AppUrl::path('/index.php?route=rh/login'));
             exit;
         }
     }

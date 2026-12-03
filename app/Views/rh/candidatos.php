@@ -87,13 +87,13 @@ function nomeStatusRh(
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh.css"
     >
 
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh-candidatos.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh-candidatos.css"
     >
 
 
@@ -232,7 +232,7 @@ function nomeStatusRh(
 
             <form
                 method="GET"
-                action="/Site_Avigro_MVC/public/index.php"
+                action="<?= AppUrl::basePath() ?>/index.php"
                 class="rh-filters"
             >
 
@@ -481,7 +481,7 @@ function nomeStatusRh(
 
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=rh/candidatos"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=rh/candidatos"
                         class="rh-filter-clear"
                     >
 
@@ -715,7 +715,7 @@ function nomeStatusRh(
                                     <td>
 
                                         <a
-                                            href="/Site_Avigro_MVC/public/index.php?route=rh/candidato&origem=<?= urlencode(
+                                            href="<?= AppUrl::basePath() ?>/index.php?route=rh/candidato&origem=<?= urlencode(
                                                 $origem
                                             ) ?>&id=<?= urlencode(
                                                 $candidato['id']

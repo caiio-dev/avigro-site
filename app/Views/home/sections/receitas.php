@@ -32,7 +32,7 @@
 
                     <video
                         class="recipe-video"
-                        src="/Site_Avigro_MVC/public/assets/videos/coxinha.mp4"
+                        src="<?= AppUrl::basePath() ?>/assets/videos/coxinha.mp4"
                         preload="metadata"
                         playsinline
                         controls>
@@ -70,7 +70,7 @@
 
                     <video
                         class="recipe-video"
-                        src="/Site_Avigro_MVC/public/assets/videos/pãoliça.mp4"
+                        src="<?= AppUrl::basePath() ?>/assets/videos/pãoliça.mp4"
                         preload="metadata"
                         playsinline
                         controls>
@@ -108,7 +108,7 @@
 
                     <video
                         class="recipe-video"
-                        src="/Site_Avigro_MVC/public/assets/videos/sobrecoxa.mp4"
+                        src="<?= AppUrl::basePath() ?>/assets/videos/sobrecoxa.mp4"
                         preload="metadata"
                         playsinline
                         controls>
@@ -145,7 +145,7 @@
         <div class="recipes-more">
 
             <a
-                href="/Site_Avigro_MVC/public/index.php?route=receitas"
+                href="<?= AppUrl::basePath() ?>/index.php?route=receitas"
                 class="recipe-more-button">
                 Ver mais receitas
 

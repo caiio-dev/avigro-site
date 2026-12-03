@@ -2,10 +2,10 @@
 
     <div class="navbar-container">
 
-        <a href="/Site_Avigro_MVC/public/" class="navbar-logo">
+        <a href="<?= AppUrl::basePath() ?>/" class="navbar-logo">
 
             <img
-                src="/Site_Avigro_MVC/public/assets/images/logo.png"
+                src="<?= AppUrl::basePath() ?>/assets/images/logo.png"
                 alt="AVIGRO">
 
         </a>
@@ -27,43 +27,43 @@
             <ul class="navbar-menu">
 
                 <li>
-                    <a href="/Site_Avigro_MVC/public/">
+                    <a href="<?= AppUrl::basePath() ?>/">
                         Home
                     </a>
                 </li>
 
                 <li>
-                    <a href="/Site_Avigro_MVC/public/index.php?route=empresa">
+                    <a href="<?= AppUrl::basePath() ?>/index.php?route=empresa">
                         Empresa
                     </a>
                 </li>
 
                 <li>
-                    <a href="/Site_Avigro_MVC/public/index.php?route=produtos">
+                    <a href="<?= AppUrl::basePath() ?>/index.php?route=produtos">
                         Produtos
                     </a>
                 </li>
 
                 <li>
-                    <a href="/Site_Avigro_MVC/public/index.php?route=receitas">
+                    <a href="<?= AppUrl::basePath() ?>/index.php?route=receitas">
                         Receitas
                     </a>
                 </li>
 
                 <li>
-                    <a href="/Site_Avigro_MVC/public/index.php?route=social">
+                    <a href="<?= AppUrl::basePath() ?>/index.php?route=social">
                         Social
                     </a>
                 </li>
 
                 <li>
-                    <a href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco">
+                    <a href="<?= AppUrl::basePath() ?>/index.php?route=trabalhe-conosco">
                         Trabalhe Conosco
                     </a>
                 </li>
 
                 <li>
-                    <a href="/Site_Avigro_MVC/public/#contato">
+                    <a href="<?= AppUrl::basePath() ?>/#contato">
                         Contato
                     </a>
                 </li>

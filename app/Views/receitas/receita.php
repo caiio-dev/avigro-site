@@ -13,7 +13,7 @@ ob_start();
     <div class="container">
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=receitas"
+            href="<?= AppUrl::basePath() ?>/index.php?route=receitas"
             class="recipe-back">
 
             <i class="fa-solid fa-arrow-left"></i>
@@ -53,7 +53,7 @@ ob_start();
                 <div class="recipe-detail-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/receitas/<?= rawurlencode($receita['imagem']) ?>"
+                        src="<?= AppUrl::basePath() ?>/assets/images/receitas/<?= rawurlencode($receita['imagem']) ?>"
                         alt="<?= htmlspecialchars($receita['titulo'], ENT_QUOTES, 'UTF-8') ?>">
 
                 </div>

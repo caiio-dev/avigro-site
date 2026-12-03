@@ -47,7 +47,7 @@ ob_start();
         ======================================== -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=social"
+            href="<?= AppUrl::basePath() ?>/index.php?route=social"
             class="social-back"
         >
 
@@ -131,7 +131,7 @@ ob_start();
                 <div class="social-detail-cover">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/<?= $imagemPrincipal ?>"
+                        src="<?= AppUrl::basePath() ?>/assets/images/<?= $imagemPrincipal ?>"
                         alt="<?= htmlspecialchars(
                             $acao['titulo'],
                             ENT_QUOTES,
@@ -222,7 +222,7 @@ ob_start();
                             <div class="social-gallery-item">
 
                                 <img
-                                    src="/Site_Avigro_MVC/public/assets/images/<?= $fotoPath ?>"
+                                    src="<?= AppUrl::basePath() ?>/assets/images/<?= $fotoPath ?>"
                                     alt="<?= htmlspecialchars(
                                         'Registro da ação ' . $acao['titulo'],
                                         ENT_QUOTES,

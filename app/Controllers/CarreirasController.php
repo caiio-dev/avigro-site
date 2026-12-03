@@ -74,12 +74,11 @@ class CarreirasController
             }
 
 
+        } catch (DatabaseUnavailableException $e) {
+            throw $e;
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro ao carregar vagas: '
-                . $e->getMessage()
-            );
+            error_log('Erro ao carregar vagas.');
 
 
             $vagas = [];
@@ -184,12 +183,11 @@ class CarreirasController
             }
 
 
+        } catch (DatabaseUnavailableException $e) {
+            throw $e;
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro ao carregar vaga: '
-                . $e->getMessage()
-            );
+            error_log('Erro ao carregar vaga.');
 
 
             http_response_code(500);

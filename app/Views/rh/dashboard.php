@@ -80,7 +80,7 @@ $activePage =
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh.css"
     >
 
 

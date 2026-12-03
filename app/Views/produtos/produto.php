@@ -19,7 +19,7 @@ ob_start();
         ======================================== -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=produtos"
+            href="<?= AppUrl::basePath() ?>/index.php?route=produtos"
             class="product-back"
         >
 
@@ -66,7 +66,7 @@ ob_start();
                 <div class="product-detail-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/<?= rawurlencode($produto['imagem']) ?>"
+                        src="<?= AppUrl::basePath() ?>/assets/images/<?= rawurlencode($produto['imagem']) ?>"
                         alt="<?= htmlspecialchars(
                             $produto['nome'],
                             ENT_QUOTES,

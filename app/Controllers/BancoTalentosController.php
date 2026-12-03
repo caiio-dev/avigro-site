@@ -1,5 +1,6 @@
 <?php
 
+require_once __DIR__ . '/../Core/AppUrl.php';
 require_once __DIR__ . '/../Core/Database.php';
 require_once __DIR__ . '/../Core/Curriculo.php';
 
@@ -256,7 +257,7 @@ class BancoTalentosController
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=trabalhe-conosco#banco-talentos'
+            'Location: ' . AppUrl::path('/index.php?route=trabalhe-conosco#banco-talentos')
         );
 
         exit;
@@ -276,7 +277,7 @@ class BancoTalentosController
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=trabalhe-conosco#banco-talentos'
+            'Location: ' . AppUrl::path('/index.php?route=trabalhe-conosco#banco-talentos')
         );
 
         exit;

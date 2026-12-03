@@ -34,7 +34,7 @@ ob_start();
         ======================================== -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco#vagas"
+            href="<?= AppUrl::basePath() ?>/index.php?route=trabalhe-conosco#vagas"
             class="social-back"
         >
 
@@ -67,7 +67,7 @@ ob_start();
 
 
                 <a
-                    href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco"
+                    href="<?= AppUrl::basePath() ?>/index.php?route=trabalhe-conosco"
                     class="career-apply-button"
                 >
 
@@ -165,7 +165,7 @@ ob_start();
                 ======================================== -->
 
                 <a
-                    href="/Site_Avigro_MVC/public/index.php?route=candidatar&id=<?= urlencode($vaga['id']) ?>"
+                    href="<?= AppUrl::basePath() ?>/index.php?route=candidatar&id=<?= urlencode($vaga['id']) ?>"
                     class="career-apply-button"
                 >
 
@@ -402,7 +402,7 @@ ob_start();
 
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=candidatar&id=<?= urlencode($vaga['id']) ?>"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=candidatar&id=<?= urlencode($vaga['id']) ?>"
                         class="career-apply-button"
                     >
 
@@ -424,7 +424,7 @@ ob_start();
 
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco#banco-talentos"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=trabalhe-conosco#banco-talentos"
                         class="career-talent-link"
                     >
 
@@ -445,7 +445,7 @@ ob_start();
                             nosso
 
                             <a
-                                href="/Site_Avigro_MVC/public/index.php?route=privacidade"
+                                href="<?= AppUrl::basePath() ?>/index.php?route=privacidade"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >

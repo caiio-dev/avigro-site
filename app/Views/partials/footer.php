@@ -11,11 +11,11 @@
             <div class="footer-brand">
 
                 <a
-                    href="/Site_Avigro_MVC/public/"
+                    href="<?= AppUrl::basePath() ?>/"
                     class="footer-logo"
                 >
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/logo.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/logo.png"
                         alt="AVIGRO"
                     >
                 </a>
@@ -60,43 +60,43 @@
                 <ul>
 
                     <li>
-                        <a href="/Site_Avigro_MVC/public/">
+                        <a href="<?= AppUrl::basePath() ?>/">
                             Home
                         </a>
                     </li>
 
                     <li>
-                        <a href="/Site_Avigro_MVC/public/index.php?route=empresa">
+                        <a href="<?= AppUrl::basePath() ?>/index.php?route=empresa">
                             Empresa
                         </a>
                     </li>
 
                     <li>
-                        <a href="/Site_Avigro_MVC/public/index.php?route=produtos">
+                        <a href="<?= AppUrl::basePath() ?>/index.php?route=produtos">
                             Produtos
                         </a>
                     </li>
 
                     <li>
-                        <a href="/Site_Avigro_MVC/public/index.php?route=receitas">
+                        <a href="<?= AppUrl::basePath() ?>/index.php?route=receitas">
                             Receitas
                         </a>
                     </li>
 
                     <li>
-                        <a href="/Site_Avigro_MVC/public/index.php?route=social">
+                        <a href="<?= AppUrl::basePath() ?>/index.php?route=social">
                             Social
                         </a>
                     </li>
 
                     <li>
-                        <a href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco">
+                        <a href="<?= AppUrl::basePath() ?>/index.php?route=trabalhe-conosco">
                             Trabalhe Conosco
                         </a>
                     </li>
 
                     <li>
-                        <a href="/Site_Avigro_MVC/public/index.php?route=privacidade">
+                        <a href="<?= AppUrl::basePath() ?>/index.php?route=privacidade">
                             Privacidade e Proteção de Dados
                         </a>
                     </li>
@@ -219,7 +219,7 @@
 
             <div class="footer-bottom-links">
 
-                <a href="/Site_Avigro_MVC/public/index.php?route=privacidade">
+                <a href="<?= AppUrl::basePath() ?>/index.php?route=privacidade">
                     Privacidade e Proteção de Dados
                 </a>
 

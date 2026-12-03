@@ -49,7 +49,7 @@ $activePage =
         <!-- DASHBOARD -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=rh"
+            href="<?= AppUrl::basePath() ?>/index.php?route=rh"
             class="<?= $activePage === 'dashboard'
                 ? 'active'
                 : '' ?>"
@@ -67,7 +67,7 @@ $activePage =
         <!-- CANDIDATOS -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=rh/candidatos"
+            href="<?= AppUrl::basePath() ?>/index.php?route=rh/candidatos"
             class="<?= $activePage === 'candidatos'
                 ? 'active'
                 : '' ?>"
@@ -85,7 +85,7 @@ $activePage =
         <!-- BANCO DE TALENTOS -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=rh/banco-talentos"
+            href="<?= AppUrl::basePath() ?>/index.php?route=rh/banco-talentos"
             class="<?= $activePage === 'banco-talentos'
                 ? 'active'
                 : '' ?>"
@@ -103,7 +103,7 @@ $activePage =
         <!-- VAGAS -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=rh/vagas"
+            href="<?= AppUrl::basePath() ?>/index.php?route=rh/vagas"
             class="<?= $activePage === 'vagas'
                 ? 'active'
                 : '' ?>"
@@ -121,7 +121,7 @@ $activePage =
         <!-- CONFIGURAÇÕES -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=rh/configuracoes"
+            href="<?= AppUrl::basePath() ?>/index.php?route=rh/configuracoes"
             class="<?= $activePage === 'configuracoes'
                 ? 'active'
                 : '' ?>"
@@ -139,7 +139,7 @@ $activePage =
         <!-- RELATÓRIOS -->
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=rh/relatorios"
+            href="<?= AppUrl::basePath() ?>/index.php?route=rh/relatorios"
             class="<?= $activePage === 'relatorios'
                 ? 'active'
                 : '' ?>"
@@ -167,7 +167,7 @@ $activePage =
 
         <form
             method="POST"
-            action="/Site_Avigro_MVC/public/index.php?route=rh/logout"
+            action="<?= AppUrl::basePath() ?>/index.php?route=rh/logout"
         >
 
 

@@ -115,7 +115,7 @@ class RhRelatoriosController
             $erro = $e->getMessage();
         } catch (Throwable $e) {
             http_response_code(500);
-            error_log('Erro ao gerar relatórios RH: ' . $e->getMessage());
+            error_log('Erro ao gerar relatórios RH.');
             $erro = 'Não foi possível carregar o relatório. Tente novamente.';
         }
 

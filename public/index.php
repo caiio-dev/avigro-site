@@ -3,6 +3,17 @@
 error_reporting(E_ALL);
 ini_set('display_errors', getenv('APP_ENV') === 'local' ? '1' : '0');
 ini_set('log_errors', '1');
+ini_set('zend.exception_ignore_args', '1');
+
+require_once __DIR__ . '/../app/Core/AppUrl.php';
+
+try {
+    AppUrl::basePath();
+} catch (InvalidArgumentException $e) {
+    error_log('Aplicação: APP_BASE_PATH inválido.');
+    http_response_code(500);
+    exit(getenv('APP_ENV') === 'local' ? $e->getMessage() : 'Não foi possível carregar o site.');
+}
 
 
 /* ========================================
@@ -603,7 +614,10 @@ if ($route !== '/') {
    EXECUTA
 ======================================== */
 
-$router->dispatch(
-    $route,
-    $_SERVER['REQUEST_METHOD']
-);
+try {
+    $router->dispatch($route, $_SERVER['REQUEST_METHOD']);
+} catch (DatabaseUnavailableException $e) {
+    http_response_code(503);
+    header('Content-Type: text/plain; charset=UTF-8');
+    exit(getenv('APP_ENV') === 'local' ? $e->getMessage() : 'Não foi possível acessar o banco de dados.');
+}

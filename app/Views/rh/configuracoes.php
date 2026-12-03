@@ -47,13 +47,13 @@ $nomeUsuario =
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh.css"
     >
 
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh-configuracoes.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh-configuracoes.css"
     >
 
 
@@ -193,7 +193,7 @@ $nomeUsuario =
 
         <form
             method="POST"
-            action="/Site_Avigro_MVC/public/index.php?route=rh/configuracoes"
+            action="<?= AppUrl::basePath() ?>/index.php?route=rh/configuracoes"
             class="rh-config-form"
             autocomplete="off"
         >

@@ -7,3 +7,34 @@ public/assets/videos/
 /storage/curriculos/*
 !/storage/curriculos/.htaccess
 !/storage/curriculos/.gitkeep
+
+# Configuração local e segredos
+.env
+.env.*
+*.local.php
+/config/database.php
+/config/local.php
+/config/*.local.*
+/config/local/
+/secrets/
+*.secret
+*.secrets
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dumps, backups e arquivos temporários
+*.[Ss][Qq][Ll]
+*.[Ss][Qq][Ll].*
+!/database/rh_login_tentativas.sql
+*.dump
+*.bak
+*.backup
+*.zip
+*.7z
+*.rar
+*.tmp
+*.swp
+*~
+*.log

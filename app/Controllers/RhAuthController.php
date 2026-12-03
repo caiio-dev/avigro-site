@@ -1,5 +1,6 @@
 <?php
 
+require_once __DIR__ . '/../Core/AppUrl.php';
 require_once __DIR__ . '/../Core/Database.php';
 require_once __DIR__ . '/../Core/RhLoginThrottle.php';
 require_once __DIR__ . '/../Middleware/RhAuth.php';
@@ -15,7 +16,7 @@ class RhAuthController
     public function login(): void
     {
         if (RhAuth::check()) {
-            header('Location: /Site_Avigro_MVC/public/index.php?route=rh');
+            header('Location: ' . AppUrl::path('/index.php?route=rh'));
             exit;
         }
 
@@ -100,7 +101,7 @@ class RhAuthController
             error_log('RH: falha ao atualizar o último login.');
         }
 
-        header('Location: /Site_Avigro_MVC/public/index.php?route=rh');
+        header('Location: ' . AppUrl::path('/index.php?route=rh'));
         exit;
     }
 
@@ -119,7 +120,7 @@ class RhAuthController
         }
 
         RhAuth::encerrarSessao();
-        header('Location: /Site_Avigro_MVC/public/index.php?route=rh/login');
+        header('Location: ' . AppUrl::path('/index.php?route=rh/login'));
         exit;
     }
 
@@ -136,7 +137,7 @@ class RhAuthController
     private function redirectError(string $mensagem): never
     {
         $_SESSION['rh_login_error'] = $mensagem;
-        header('Location: /Site_Avigro_MVC/public/index.php?route=rh/login');
+        header('Location: ' . AppUrl::path('/index.php?route=rh/login'));
         exit;
     }
 }

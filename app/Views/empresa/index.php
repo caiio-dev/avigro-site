@@ -85,7 +85,7 @@ ob_start();
         <div class="company-history-photo">
 
             <img
-                src="/Site_Avigro_MVC/public/assets/images/empresa/olinto-e-heda.jpeg"
+                src="<?= AppUrl::basePath() ?>/assets/images/empresa/olinto-e-heda.jpeg"
                 alt="Registro histórico da família AVIGRO"
                 loading="lazy"
             >
@@ -174,7 +174,7 @@ ob_start();
         <div class="company-history-photo">
 
             <img
-                src="/Site_Avigro_MVC/public/assets/images/empresa/olinto-entrevista.jpeg"
+                src="<?= AppUrl::basePath() ?>/assets/images/empresa/olinto-entrevista.jpeg"
                 alt="Registro histórico de Olinto Pereira Alves"
                 loading="lazy"
             >
@@ -236,7 +236,7 @@ ob_start();
                 substitua este placeholder por:
 
                 <img
-                    src="/Site_Avigro_MVC/public/assets/images/empresa/familia-avigro.jpeg"
+                    src="<?= AppUrl::basePath() ?>/assets/images/empresa/familia-avigro.jpeg"
                     alt="Família AVIGRO e continuidade entre gerações"
                     loading="lazy"
                 >

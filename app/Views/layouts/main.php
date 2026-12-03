@@ -38,22 +38,22 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/style.css?v=2">
+        href="<?= AppUrl::basePath() ?>/assets/css/style.css?v=2">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/navbar.css?v=5">
+        href="<?= AppUrl::basePath() ?>/assets/css/navbar.css?v=5">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/privacidade.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/privacidade.css">
     <!-- ========================================
          ANIMAÇÕES
     ======================================== -->
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/animations.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/animations.css">
 
 
     <!-- ========================================
@@ -62,39 +62,39 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/hero.css?v=5">
+        href="<?= AppUrl::basePath() ?>/assets/css/hero.css?v=5">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/about.css?v=5">
+        href="<?= AppUrl::basePath() ?>/assets/css/about.css?v=5">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/stats.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/stats.css">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/differentials.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/differentials.css">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/chicken-map.css?v=5">
+        href="<?= AppUrl::basePath() ?>/assets/css/chicken-map.css?v=5">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/receitas.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/receitas.css">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/receitas-page.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/receitas-page.css">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/products.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/products.css">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/social.css?v=5">
+        href="<?= AppUrl::basePath() ?>/assets/css/social.css?v=5">
 
 
     <!-- ========================================
@@ -103,15 +103,15 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/empresa.css?v=5">
+        href="<?= AppUrl::basePath() ?>/assets/css/empresa.css?v=5">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/carreiras.css?v=5">
+        href="<?= AppUrl::basePath() ?>/assets/css/carreiras.css?v=5">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/produtos-page.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/produtos-page.css">
 
 
     <!-- ========================================
@@ -120,7 +120,7 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/footer.css">
+        href="<?= AppUrl::basePath() ?>/assets/css/footer.css">
 
 
     <!-- ========================================
@@ -171,22 +171,22 @@
     ======================================== -->
 
     <script
-        src="/Site_Avigro_MVC/public/assets/js/chicken-map.js?v=2">
+        src="<?= AppUrl::basePath() ?>/assets/js/chicken-map.js?v=2">
     </script>
 
 
     <script
-        src="/Site_Avigro_MVC/public/assets/js/navbar.js?v=5">
+        src="<?= AppUrl::basePath() ?>/assets/js/navbar.js?v=5">
     </script>
 
 
     <script
-        src="/Site_Avigro_MVC/public/assets/js/products.js">
+        src="<?= AppUrl::basePath() ?>/assets/js/products.js">
     </script>
 
-    <script src="/Site_Avigro_MVC/public/assets/js/privacidade.js"></script>
+    <script src="<?= AppUrl::basePath() ?>/assets/js/privacidade.js"></script>
 
-    <script src="/Site_Avigro_MVC/public/assets/js/carreiras.js"></script>
+    <script src="<?= AppUrl::basePath() ?>/assets/js/carreiras.js"></script>
 
 
     <!-- ========================================
@@ -194,7 +194,7 @@
     ======================================== -->
 
     <script
-        src="/Site_Avigro_MVC/public/assets/js/animations.js">
+        src="<?= AppUrl::basePath() ?>/assets/js/animations.js">
     </script>
 
 
@@ -203,7 +203,7 @@
     ======================================== -->
 
     <script
-        src="/Site_Avigro_MVC/public/assets/js/produtos-page.js">
+        src="<?= AppUrl::basePath() ?>/assets/js/produtos-page.js">
     </script>
 
 
@@ -212,7 +212,7 @@
     ======================================== -->
 
     <script
-        src="/Site_Avigro_MVC/public/assets/js/receitas-page.js">
+        src="<?= AppUrl::basePath() ?>/assets/js/receitas-page.js">
     </script>
 
 

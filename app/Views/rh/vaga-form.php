@@ -27,9 +27,9 @@ $tituloPagina =
 $action =
     $editando
 
-        ? '/Site_Avigro_MVC/public/index.php?route=rh/vaga/atualizar'
+        ? AppUrl::path('/index.php?route=rh/vaga/atualizar')
 
-        : '/Site_Avigro_MVC/public/index.php?route=rh/vaga/salvar';
+        : AppUrl::path('/index.php?route=rh/vaga/salvar');
 
 ?>
 
@@ -60,13 +60,13 @@ $action =
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh.css"
     >
 
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/rh-vagas.css"
+        href="<?= AppUrl::basePath() ?>/assets/css/rh-vagas.css"
     >
 
 
@@ -115,7 +115,7 @@ $action =
 
 
         <a
-            href="/Site_Avigro_MVC/public/index.php?route=rh/vagas"
+            href="<?= AppUrl::basePath() ?>/index.php?route=rh/vagas"
             class="rh-vaga-back"
         >
 

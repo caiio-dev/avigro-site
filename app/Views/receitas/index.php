@@ -108,7 +108,7 @@ ob_start();
                         <!-- POR ENQUANTO SEM IMAGEM -->
 
                         <img
-                            src="/Site_Avigro_MVC/public/assets/images/receitas/<?= rawurlencode($receita['imagem']) ?>"
+                            src="<?= AppUrl::basePath() ?>/assets/images/receitas/<?= rawurlencode($receita['imagem']) ?>"
                             alt="<?= htmlspecialchars($receita['titulo'], ENT_QUOTES, 'UTF-8') ?>">
 
                     </div>
@@ -150,7 +150,7 @@ ob_start();
 
 
                         <a
-                            href="/Site_Avigro_MVC/public/index.php?route=receita&amp;id=<?= urlencode($receita['id']) ?>"
+                            href="<?= AppUrl::basePath() ?>/index.php?route=receita&amp;id=<?= urlencode($receita['id']) ?>"
                             class="recipe-page-button">
 
                             Ver receita

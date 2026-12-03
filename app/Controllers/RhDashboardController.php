@@ -159,10 +159,7 @@ class RhDashboardController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro dashboard RH AVIGRO: '
-                . $e->getMessage()
-            );
+            error_log('Erro dashboard RH AVIGRO.');
         }
 
 

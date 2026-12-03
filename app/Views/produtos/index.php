@@ -117,7 +117,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/ASINHA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/ASINHA.png"
                         alt="Asa de frango Avigro">
 
                 </div>
@@ -137,7 +137,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=asa"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=asa"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -157,7 +157,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/COXA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/COXA.png"
                         alt="Coxa de frango Avigro">
 
                 </div>
@@ -177,7 +177,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxa"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=coxa"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -197,7 +197,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/SOBRECOXA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/SOBRECOXA.png"
                         alt="Sobrecoxa de frango Avigro">
 
                 </div>
@@ -217,7 +217,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=sobrecoxa"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=sobrecoxa"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -237,7 +237,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/CORAÇÃO.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/CORAÇÃO.png"
                         alt="Coração de frango Avigro">
 
                 </div>
@@ -257,7 +257,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=coracao"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=coracao"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -277,7 +277,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/COXINHA-DA-ASA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/COXINHA-DA-ASA.png"
                         alt="Coxinha da asa Avigro">
 
                 </div>
@@ -297,7 +297,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxinha-da-asa"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=coxinha-da-asa"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -317,7 +317,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/FIGADO.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/FIGADO.png"
                         alt="Fígado de frango Avigro">
 
                 </div>
@@ -337,7 +337,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=figado"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=figado"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -356,7 +356,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/PEITO.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/PEITO.png"
                         alt="Filé de peito Avigro">
 
                 </div>
@@ -376,7 +376,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=peito"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=peito"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -396,7 +396,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/SASSAMI1.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/SASSAMI1.png"
                         alt="Sassami de frango Avigro">
 
                 </div>
@@ -416,7 +416,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=sassami-bandeja"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=sassami-bandeja"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -436,7 +436,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/COXA-SOBRECOXA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/COXA-SOBRECOXA.png"
                         alt="Coxa e sobrecoxa de frango Avigro">
 
                 </div>
@@ -456,7 +456,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxa-sobrecoxa"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=coxa-sobrecoxa"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -476,7 +476,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/FILE-DE-PEITO.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/FILE-DE-PEITO.png"
                         alt="Filé de peito Avigro">
 
                 </div>
@@ -496,7 +496,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=file-de-peito"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=file-de-peito"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -516,7 +516,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/MEIO DA ASA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/MEIO DA ASA.png"
                         alt="Meio da asa Avigro">
 
                 </div>
@@ -536,7 +536,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=meio-da-asa"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=meio-da-asa"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -556,7 +556,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/MOELA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/MOELA.png"
                         alt="Moela de frango Avigro">
 
                 </div>
@@ -576,7 +576,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=moela"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=moela"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -601,7 +601,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/ASA TEMPERADA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/ASA TEMPERADA.png"
                         alt="Asa temperada Avigro">
 
                 </div>
@@ -621,7 +621,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=asa-temperada"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=asa-temperada"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -641,7 +641,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/COXA E SOBRECOXA TEMPERADA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/COXA E SOBRECOXA TEMPERADA.png"
                         alt="Coxa e sobrecoxa temperada Avigro">
 
                 </div>
@@ -661,7 +661,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxa-sobrecoxa-temperada"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=coxa-sobrecoxa-temperada"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -681,7 +681,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/COXA TEMPERADA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/COXA TEMPERADA.png"
                         alt="Coxa temperada Avigro">
 
                 </div>
@@ -701,7 +701,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxa-temperada"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=coxa-temperada"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -721,7 +721,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/COXINHA DA ASA TEMPERADA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/COXINHA DA ASA TEMPERADA.png"
                         alt="Coxinha da asa temperada Avigro">
 
                 </div>
@@ -741,7 +741,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=coxinha-asa-temperada"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=coxinha-asa-temperada"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -761,7 +761,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/FILE DE PEITO TEMPERADO.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/FILE DE PEITO TEMPERADO.png"
                         alt="Filé de peito temperado Avigro">
 
                 </div>
@@ -781,7 +781,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=file-peito-temperado"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=file-peito-temperado"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -801,7 +801,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/frango a passarinho.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/frango a passarinho.png"
                         alt="Frango a passarinho temperado Avigro">
 
                 </div>
@@ -821,7 +821,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-passarinho-temperado"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=frango-passarinho-temperado"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -841,7 +841,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/meio da asa temperada.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/meio da asa temperada.png"
                         alt="Meio da asa temperada Avigro">
 
                 </div>
@@ -861,7 +861,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=meio-asa-temperada"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=meio-asa-temperada"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -881,7 +881,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/sassami.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/sassami.png"
                         alt="Sassami Avigro">
 
                 </div>
@@ -901,7 +901,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=sassami"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=sassami"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -921,7 +921,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/SOBRECOXA TEMPERADA.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/SOBRECOXA TEMPERADA.png"
                         alt="Sobrecoxa temperada Avigro">
 
                 </div>
@@ -941,7 +941,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=sobrecoxa-temperada"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=sobrecoxa-temperada"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -966,7 +966,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/Frango Congelado.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/Frango Congelado.png"
                         alt="Frango congelado Avigro">
 
                 </div>
@@ -986,7 +986,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-congelado"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=frango-congelado"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -1006,7 +1006,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/Frango congelado 2 figados.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/Frango congelado 2 figados.png"
                         alt="Frango congelado com dois fígados Avigro">
 
                 </div>
@@ -1026,7 +1026,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-congelado-2-figados"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=frango-congelado-2-figados"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -1046,7 +1046,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/Frango congelado  2 moelas e 2 figados.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/Frango congelado  2 moelas e 2 figados.png"
                         alt="Frango congelado com duas moelas e dois fígados Avigro">
 
                 </div>
@@ -1066,7 +1066,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-2-moelas-2-figados"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=frango-2-moelas-2-figados"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -1086,7 +1086,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/Frango a Passarinho congelado 1kg.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/Frango a Passarinho congelado 1kg.png"
                         alt="Frango a passarinho congelado Avigro">
 
                 </div>
@@ -1106,7 +1106,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=frango-passarinho-congelado"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=frango-passarinho-congelado"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -1126,7 +1126,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/congelado.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/congelado.png"
                         alt="Galinha congelada Avigro">
 
                 </div>
@@ -1146,7 +1146,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=galinha-congelada"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=galinha-congelada"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -1166,7 +1166,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/LINGUIÇA DE FRANGO 1KG.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/LINGUIÇA DE FRANGO 1KG.png"
                         alt="Linguiça de frango congelada Avigro 1 kg">
 
                 </div>
@@ -1186,7 +1186,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=linguica-frango-1kg"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=linguica-frango-1kg"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>
@@ -1206,7 +1206,7 @@ ob_start();
                 <div class="product-page-image">
 
                     <img
-                        src="/Site_Avigro_MVC/public/assets/images/LINGUIÇA DE FRANGO 5KG.png"
+                        src="<?= AppUrl::basePath() ?>/assets/images/LINGUIÇA DE FRANGO 5KG.png"
                         alt="Linguiça de frango congelada Avigro 5 kg">
 
                 </div>
@@ -1226,7 +1226,7 @@ ob_start();
                     </p>
 
                     <a
-                        href="/Site_Avigro_MVC/public/index.php?route=produto&id=linguica-frango-5kg"
+                        href="<?= AppUrl::basePath() ?>/index.php?route=produto&id=linguica-frango-5kg"
                         class="product-page-button">
                         Ver produto
                         <i class="fa-solid fa-arrow-right"></i>

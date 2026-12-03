@@ -1,5 +1,6 @@
 <?php
 
+require_once __DIR__ . '/../Core/AppUrl.php';
 require_once __DIR__ . '/../Core/Database.php';
 require_once __DIR__ . '/../Middleware/RhAuth.php';
 
@@ -65,10 +66,7 @@ class RhVagasController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro ao carregar vagas RH: '
-                . $e->getMessage()
-            );
+            error_log('Erro ao carregar vagas RH.');
         }
 
 
@@ -204,7 +202,7 @@ class RhVagasController
 
 
             header(
-                'Location: /Site_Avigro_MVC/public/index.php?route=rh/vaga/nova'
+                'Location: ' . AppUrl::path('/index.php?route=rh/vaga/nova')
             );
 
             exit;
@@ -335,10 +333,7 @@ class RhVagasController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro ao criar vaga RH: '
-                . $e->getMessage()
-            );
+            error_log('Erro ao criar vaga RH.');
 
 
             $_SESSION['rh_flash_error'] =
@@ -347,7 +342,7 @@ class RhVagasController
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=rh/vagas'
+            'Location: ' . AppUrl::path('/index.php?route=rh/vagas')
         );
 
         exit;
@@ -409,10 +404,7 @@ class RhVagasController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro ao editar vaga RH: '
-                . $e->getMessage()
-            );
+            error_log('Erro ao editar vaga RH.');
 
 
             $vaga = false;
@@ -516,7 +508,7 @@ class RhVagasController
 
 
             header(
-                'Location: /Site_Avigro_MVC/public/index.php?route=rh/vaga/editar&id='
+                'Location: ' . AppUrl::path('/index.php?route=rh/vaga/editar&id=')
                 . urlencode(
                     (string) $id
                 )
@@ -627,10 +619,7 @@ class RhVagasController
                 $pdo->rollBack();
             }
 
-            error_log(
-                'Erro ao atualizar vaga RH: '
-                . $e->getMessage()
-            );
+            error_log('Erro ao atualizar vaga RH.');
 
 
             $_SESSION['rh_flash_error'] =
@@ -639,7 +628,7 @@ class RhVagasController
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=rh/vagas'
+            'Location: ' . AppUrl::path('/index.php?route=rh/vagas')
         );
 
         exit;
@@ -782,10 +771,7 @@ class RhVagasController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro ao alterar status da vaga: '
-                . $e->getMessage()
-            );
+            error_log('Erro ao alterar status da vaga.');
 
 
             $_SESSION['rh_flash_error'] =
@@ -794,7 +780,7 @@ class RhVagasController
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=rh/vagas'
+            'Location: ' . AppUrl::path('/index.php?route=rh/vagas')
         );
 
         exit;
@@ -1131,7 +1117,7 @@ class RhVagasController
 
 
         header(
-            'Location: /Site_Avigro_MVC/public/index.php?route=rh/vagas'
+            'Location: ' . AppUrl::path('/index.php?route=rh/vagas')
         );
 
 
