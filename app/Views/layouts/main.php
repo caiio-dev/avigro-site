@@ -42,7 +42,7 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/navbar.css?v=3">
+        href="/Site_Avigro_MVC/public/assets/css/navbar.css?v=5">
 
     <link
         rel="stylesheet"
@@ -62,11 +62,11 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/hero.css">
+        href="/Site_Avigro_MVC/public/assets/css/hero.css?v=5">
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/about.css">
+        href="/Site_Avigro_MVC/public/assets/css/about.css?v=5">
 
     <link
         rel="stylesheet"
@@ -78,7 +78,7 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/chicken-map.css">
+        href="/Site_Avigro_MVC/public/assets/css/chicken-map.css?v=5">
 
     <link
         rel="stylesheet"
@@ -94,11 +94,7 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/social.css">
-
-    <link
-        rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/carreiras.css">
+        href="/Site_Avigro_MVC/public/assets/css/social.css?v=5">
 
 
     <!-- ========================================
@@ -111,7 +107,7 @@
 
     <link
         rel="stylesheet"
-        href="/Site_Avigro_MVC/public/assets/css/carreiras.css">
+        href="/Site_Avigro_MVC/public/assets/css/carreiras.css?v=5">
 
     <link
         rel="stylesheet"
@@ -180,7 +176,7 @@
 
 
     <script
-        src="/Site_Avigro_MVC/public/assets/js/navbar.js">
+        src="/Site_Avigro_MVC/public/assets/js/navbar.js?v=5">
     </script>
 
 

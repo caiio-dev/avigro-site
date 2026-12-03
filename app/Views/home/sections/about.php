@@ -25,42 +25,45 @@
 
         <div class="about-content reveal-right">
 
-            <span class="about-label">
-                QUEM SOMOS
-            </span>
+            <div class="about-heading">
+                <span class="about-label">
+                    QUEM SOMOS
+                </span>
 
 
-            <h2>
-                Tradição,
-                <br>
-                qualidade e inovação.
-            </h2>
+                <h2>
+                    Tradição,
+                    <br>
+                    qualidade e inovação.
+                </h2>
+            </div>
+
+            <div class="about-copy">
+                <p>
+                    A AVIGRO trabalha diariamente para levar
+                    alimentos de qualidade à mesa dos brasileiros,
+                    unindo experiência, tecnologia e compromisso
+                    em cada etapa da produção.
+                </p>
 
 
-            <p>
-                A AVIGRO trabalha diariamente para levar
-                alimentos de qualidade à mesa dos brasileiros,
-                unindo experiência, tecnologia e compromisso
-                em cada etapa da produção.
-            </p>
+                <p>
+                    Nossa trajetória é construída por pessoas,
+                    processos e investimentos constantes,
+                    buscando sempre evoluir e atender às
+                    necessidades dos nossos clientes.
+                </p>
 
 
-            <p>
-                Nossa trajetória é construída por pessoas,
-                processos e investimentos constantes,
-                buscando sempre evoluir e atender às
-                necessidades dos nossos clientes.
-            </p>
+                <a
+                    href="/Site_Avigro_MVC/public/index.php?route=empresa"
+                    class="btn btn-primary"
+                >
+                    Conheça nossa história
 
-
-            <a
-                href="/Site_Avigro_MVC/public/index.php?route=empresa"
-                class="btn btn-primary"
-            >
-                Conheça nossa história
-
-                <i class="fa-solid fa-arrow-right"></i>
-            </a>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
 
         </div>
 

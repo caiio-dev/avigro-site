@@ -98,19 +98,24 @@ ob_start();
         </div>
 
 
-        <div class="careers-intro-visual">
+        <figure class="careers-intro-visual">
+            <img
+                src="/Site_Avigro_MVC/public/assets/images/pessoas-oportunidades.jpg"
+                alt="Três profissionais conversam em um corredor de uma fábrica de alimentos."
+                width="1280"
+                height="960"
+                loading="lazy"
+                decoding="async">
 
-            <i class="fa-solid fa-people-group"></i>
-
-            <strong>
-                Pessoas fazem a diferença
-            </strong>
-
-            <span>
-                Faça parte da AVIGRO
-            </span>
-
-        </div>
+            <figcaption class="careers-intro-visual-caption">
+                <strong>
+                    Pessoas fazem a diferença
+                </strong>
+                <span>
+                    Faça parte da AVIGRO
+                </span>
+            </figcaption>
+        </figure>
 
     </div>
 

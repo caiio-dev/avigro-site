@@ -804,6 +804,142 @@
 
 
 /* ========================================
+   CONECTORES — ATÉ 1100 PX
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .cut-point {
+        line-height: 18px;
+    }
+
+    /* A imagem fica centralizada. Os pares acompanham o seu eixo. */
+    .cut-wing-left,
+    .cut-thigh-left,
+    .cut-leg-left {
+        right: calc(50% + var(--cut-label-offset));
+        left: auto;
+    }
+
+    .cut-wing-right,
+    .cut-thigh-right,
+    .cut-leg-right {
+        right: auto;
+        left: calc(50% + var(--cut-label-offset));
+    }
+
+    /* Mantém as pontas no lugar mesmo com foco ou toque no rótulo. */
+    .cut-point:not(.cut-breast) {
+        transform: none;
+    }
+
+    .cut-breast {
+        top: 5px;
+        left: 50%;
+    }
+
+    .cut-breast:hover,
+    .cut-breast:focus-visible {
+        transform: translateX(-50%);
+    }
+
+    .cut-breast::after {
+        height: 171px;
+    }
+
+    .cut-wing {
+        --cut-label-offset: 102px;
+        --cut-line-inset: 38px;
+        --cut-line-length: 35px;
+        --cut-line-angle: 18deg;
+        top: 151px;
+    }
+
+    .cut-thigh {
+        --cut-label-offset: 96px;
+        --cut-line-inset: 36px;
+        --cut-line-length: 34px;
+        --cut-line-angle: 45deg;
+        bottom: 151px;
+    }
+
+    .cut-leg {
+        --cut-label-offset: 64px;
+        --cut-line-inset: 19px;
+        --cut-line-length: 40px;
+        --cut-line-angle: 43deg;
+        bottom: 44px;
+    }
+
+    .cut-wing::after,
+    .cut-thigh::after,
+    .cut-leg::after {
+        width: 2px;
+        height: var(--cut-line-length);
+    }
+
+    .cut-wing::after {
+        top: 100%;
+        transform-origin: center top;
+    }
+
+    .cut-thigh::after,
+    .cut-leg::after {
+        top: auto;
+        bottom: 100%;
+        transform-origin: center bottom;
+    }
+
+    .cut-wing-left::after,
+    .cut-thigh-left::after,
+    .cut-leg-left::after {
+        right: var(--cut-line-inset);
+        left: auto;
+    }
+
+    .cut-wing-right::after,
+    .cut-thigh-right::after,
+    .cut-leg-right::after {
+        right: auto;
+        left: var(--cut-line-inset);
+    }
+
+    .cut-wing-left::after,
+    .cut-thigh-right::after,
+    .cut-leg-right::after {
+        transform: rotate(calc(0deg - var(--cut-line-angle)));
+    }
+
+    .cut-wing-right::after,
+    .cut-thigh-left::after,
+    .cut-leg-left::after {
+        transform: rotate(var(--cut-line-angle));
+    }
+}
+
+
+/* No mapa em duas colunas, o centro da imagem fica 10px mais alto. */
+@media (1000px < width <= 1100px) {
+
+    .cut-breast::after {
+        height: 161px;
+    }
+
+    .cut-wing {
+        top: 141px;
+    }
+
+    .cut-thigh {
+        bottom: 141px;
+    }
+
+    .cut-leg {
+        bottom: 34px;
+    }
+}
+
+
+/* ========================================
    RESPONSIVO — CELULAR
 ======================================== */
 
@@ -829,6 +965,8 @@
     /* Área do frango */
 
     .chicken-illustration {
+        width: min(100%, 351px);
+        margin-inline: auto;
         min-height: 480px;
     }
 
@@ -851,68 +989,35 @@
         padding: 10px 15px;
 
         font-size: 12px;
+        line-height: 14px;
     }
 
-
-    .cut-breast {
-        top: 5px;
+    .cut-breast::after {
+        height: 139px;
     }
 
-
-    /* Asas */
-
-    .cut-wing-left {
-        top: 135px;
-        left: -5px;
+    .cut-wing {
+        --cut-label-offset: 57px;
+        --cut-line-inset: 42px;
+        --cut-line-length: 33px;
+        --cut-line-angle: 19deg;
+        top: 119px;
     }
 
-    .cut-wing-right {
-        top: 135px;
-        right: -5px;
+    .cut-thigh {
+        --cut-label-offset: 54px;
+        --cut-line-inset: 35px;
+        --cut-line-length: 31px;
+        --cut-line-angle: 30deg;
+        bottom: 117px;
     }
 
-
-    /* Sobrecoxas */
-
-    .cut-thigh-left {
-        bottom: 115px;
-        left: -5px;
-    }
-
-    .cut-thigh-right {
-        bottom: 115px;
-        right: -5px;
-    }
-
-
-    /* Coxas */
-
-    .cut-leg-left {
+    .cut-leg {
+        --cut-label-offset: 46px;
+        --cut-line-inset: 18px;
+        --cut-line-length: 39px;
+        --cut-line-angle: 42deg;
         bottom: 45px;
-        left: 5px;
-    }
-
-    .cut-leg-right {
-        bottom: 45px;
-        right: 5px;
-    }
-
-
-    /* Linhas menores no celular */
-
-    .cut-wing-left::after,
-    .cut-wing-right::after {
-        width: 45px;
-    }
-
-    .cut-thigh-left::after,
-    .cut-thigh-right::after {
-        width: 45px;
-    }
-
-    .cut-leg-left::after,
-    .cut-leg-right::after {
-        width: 45px;
     }
 
 

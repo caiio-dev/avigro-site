@@ -141,6 +141,10 @@
     width: 100%;
 }
 
+.navbar-toggle {
+    display: none;
+}
+
 @media (min-width: 1536px) {
     .navbar-logo img {
         width: clamp(110px, 6.5vw, 128px);
@@ -152,6 +156,101 @@
 
     .navbar-menu a {
         font-size: clamp(15px, .9vw, 19px);
+    }
+}
+
+.navbar a:focus-visible,
+.navbar-toggle:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+#contato {
+    scroll-margin-top: 86px;
+}
+
+@media (max-width: 960px) {
+    .navbar:not(.navbar-ready) {
+        position: relative;
+        height: auto;
+        background: #fff;
+    }
+
+    .navbar:not(.navbar-ready) .navbar-container {
+        padding: 12px 0;
+        flex-wrap: wrap;
+    }
+
+    .navbar-ready .navbar-toggle:not([hidden]) {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        min-height: 44px;
+        padding: 0 13px;
+        border: 1px solid currentColor;
+        border-radius: 8px;
+        background: #fff;
+        color: #b9141b;
+        font: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .navbar-toggle:hover,
+    .navbar-toggle[aria-expanded="true"] {
+        background: #fff0f0;
+    }
+
+    .navbar-toggle-icon {
+        width: 18px;
+        height: 14px;
+        border-block: 2px solid currentColor;
+        background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+    }
+
+    .navbar-nav {
+        width: 100%;
+    }
+
+    .navbar-ready .navbar-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        max-height: calc(100vh - 75px);
+        max-height: calc(100dvh - 75px);
+        overflow-y: auto;
+        background: #fff;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, .12);
+    }
+
+    .navbar-menu {
+        width: 90%;
+        margin: 0 auto;
+        padding: 8px 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .navbar-menu a,
+    .navbar.scrolled .navbar-menu a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 8px 12px;
+        color: #b9141b;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .navbar-menu a:hover,
+    .navbar-menu a:focus-visible {
+        background: #fff0f0;
+    }
+
+    .navbar-menu a::after {
+        display: none;
     }
 }
 

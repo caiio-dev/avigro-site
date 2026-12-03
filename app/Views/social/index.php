@@ -85,15 +85,21 @@ ob_start();
         </div>
 
 
-        <div class="social-intro-visual">
+        <figure class="social-intro-visual">
 
-            <i class="fa-solid fa-hand-holding-heart"></i>
+            <img
+                src="/Site_Avigro_MVC/public/assets/images/social/nossa-atuacao.jpg"
+                alt="Imagem ilustrativa de uma equipe montando uma caixa de alimentos para doação."
+                width="1280"
+                height="960"
+                loading="lazy"
+                decoding="async">
 
-            <span>
+            <figcaption>
                 AVIGRO SOCIAL
-            </span>
+            </figcaption>
 
-        </div>
+        </figure>
 
     </div>
 

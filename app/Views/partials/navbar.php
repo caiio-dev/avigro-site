@@ -11,7 +11,18 @@
         </a>
 
 
-        <nav>
+        <button
+            type="button"
+            class="navbar-toggle"
+            hidden
+            aria-expanded="false"
+            aria-controls="navbar-publica"
+        >
+            <span class="navbar-toggle-icon" aria-hidden="true"></span>
+            Menu
+        </button>
+
+        <nav id="navbar-publica" class="navbar-nav" aria-label="Navegação principal">
 
             <ul class="navbar-menu">
 
@@ -48,15 +59,6 @@
                 <li>
                     <a href="/Site_Avigro_MVC/public/index.php?route=trabalhe-conosco">
                         Trabalhe Conosco
-                    </a>
-                </li>
-
-                <li>
-                    <a
-                        href="#"
-                        class="navbar-boleto"
-                        title="Em breve">
-                        2ª Via de Boletos
                     </a>
                 </li>
 
