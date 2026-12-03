@@ -1,6 +1,7 @@
 <?php
 
 require_once __DIR__ . '/../Core/Database.php';
+require_once __DIR__ . '/../Core/Curriculo.php';
 
 
 class CandidaturaController
@@ -69,6 +70,9 @@ class CandidaturaController
 
             return;
         }
+
+
+        Curriculo::rejeitarRequisicaoGrande();
 
 
         /* ========================================
@@ -212,239 +216,14 @@ class CandidaturaController
         /* ========================================
            CURRÍCULO
         ======================================== */
-
-        if (
-            !isset(
-                $_FILES['curriculo']
-            )
-        ) {
-
-            $this->redirectError(
-                'Selecione um currículo.',
-                $vagaId
-            );
+        try {
+            $curriculo = Curriculo::salvar($_FILES['curriculo'] ?? null, true);
+        } catch (DomainException $e) {
+            $this->redirectError($e->getMessage(), $vagaId);
+        } catch (Throwable $e) {
+            error_log('Candidatura AVIGRO: falha ao processar currículo.');
+            $this->redirectError('Não foi possível processar o currículo. Tente novamente.', $vagaId);
         }
-
-
-        $arquivo =
-            $_FILES['curriculo'];
-
-
-        if (
-            $arquivo['error']
-            !== UPLOAD_ERR_OK
-        ) {
-
-            $this->redirectError(
-                'Não foi possível receber o currículo.',
-                $vagaId
-            );
-        }
-
-
-        $tamanhoMaximo =
-            5 * 1024 * 1024;
-
-
-        if (
-            $arquivo['size']
-            > $tamanhoMaximo
-        ) {
-
-            $this->redirectError(
-                'O currículo deve ter no máximo 5 MB.',
-                $vagaId
-            );
-        }
-
-
-        if (
-            !is_uploaded_file(
-                $arquivo['tmp_name']
-            )
-        ) {
-
-            $this->redirectError(
-                'O arquivo enviado não é válido.',
-                $vagaId
-            );
-        }
-
-
-        /* ========================================
-           EXTENSÃO
-        ======================================== */
-
-        $extensaoOriginal =
-            strtolower(
-                pathinfo(
-                    $arquivo['name'],
-                    PATHINFO_EXTENSION
-                )
-            );
-
-
-        if (
-            !in_array(
-                $extensaoOriginal,
-                [
-                    'pdf',
-                    'doc',
-                    'docx'
-                ],
-                true
-            )
-        ) {
-
-            $this->redirectError(
-                'Envie um currículo em PDF, DOC ou DOCX.',
-                $vagaId
-            );
-        }
-
-
-        /* ========================================
-           MIME
-        ======================================== */
-
-        $finfo =
-            new finfo(
-                FILEINFO_MIME_TYPE
-            );
-
-
-        $mime =
-            $finfo->file(
-                $arquivo['tmp_name']
-            );
-
-
-        $arquivoValido =
-            false;
-
-
-        if (
-            $extensaoOriginal === 'pdf'
-            && $mime === 'application/pdf'
-        ) {
-
-            $arquivoValido = true;
-        }
-
-
-        if (
-            $extensaoOriginal === 'doc'
-            && in_array(
-                $mime,
-                [
-                    'application/msword',
-                    'application/octet-stream'
-                ],
-                true
-            )
-        ) {
-
-            $arquivoValido = true;
-        }
-
-
-        if (
-            $extensaoOriginal === 'docx'
-            && in_array(
-                $mime,
-                [
-                    'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-                    'application/zip',
-                    'application/octet-stream'
-                ],
-                true
-            )
-        ) {
-
-            $arquivoValido = true;
-        }
-
-
-        if (!$arquivoValido) {
-
-            $this->redirectError(
-                'O arquivo enviado não corresponde a um currículo válido.',
-                $vagaId
-            );
-        }
-
-
-        /* ========================================
-           NOME SEGURO
-        ======================================== */
-
-        $nomeSeguro =
-            bin2hex(
-                random_bytes(20)
-            )
-            . '.'
-            . $extensaoOriginal;
-
-
-        /* ========================================
-           DIRETÓRIO
-        ======================================== */
-
-        $diretorio =
-            dirname(
-                __DIR__,
-                2
-            )
-            . DIRECTORY_SEPARATOR
-            . 'storage'
-            . DIRECTORY_SEPARATOR
-            . 'curriculos'
-            . DIRECTORY_SEPARATOR
-            . 'candidaturas'
-            . DIRECTORY_SEPARATOR;
-
-
-        if (!is_dir($diretorio)) {
-
-            if (
-                !mkdir(
-                    $diretorio,
-                    0755,
-                    true
-                )
-            ) {
-
-                $this->redirectError(
-                    'Não foi possível preparar o armazenamento do currículo.',
-                    $vagaId
-                );
-            }
-        }
-
-
-        $destino =
-            $diretorio
-            . $nomeSeguro;
-
-
-        if (
-            !move_uploaded_file(
-                $arquivo['tmp_name'],
-                $destino
-            )
-        ) {
-
-            $this->redirectError(
-                'Não foi possível salvar o currículo.',
-                $vagaId
-            );
-        }
-
-
-        $nomeOriginal =
-            basename(
-                $arquivo['name']
-            );
 
 
         /* ========================================
@@ -529,31 +308,17 @@ class CandidaturaController
                         : null,
 
                 ':curriculo_nome_original' =>
-                    $nomeOriginal,
+                    $curriculo['original'],
 
                 ':curriculo_arquivo' =>
-                    $nomeSeguro,
+                    $curriculo['arquivo'],
             ]);
 
 
         } catch (Throwable $e) {
 
-            if (
-                file_exists(
-                    $destino
-                )
-            ) {
-
-                unlink(
-                    $destino
-                );
-            }
-
-
-            error_log(
-                'Erro candidatura AVIGRO: '
-                . $e->getMessage()
-            );
+            Curriculo::remover($curriculo['caminho']);
+            error_log('Candidatura AVIGRO: falha ao salvar candidatura.');
 
 
             $this->redirectError(
@@ -645,10 +410,7 @@ class CandidaturaController
 
         } catch (Throwable $e) {
 
-            error_log(
-                'Erro ao buscar vaga para candidatura AVIGRO: '
-                . $e->getMessage()
-            );
+            error_log('Candidatura AVIGRO: falha ao consultar vaga.');
 
 
             return null;

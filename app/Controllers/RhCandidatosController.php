@@ -1,6 +1,7 @@
 <?php
 
 require_once __DIR__ . '/../Core/Database.php';
+require_once __DIR__ . '/../Core/Curriculo.php';
 require_once __DIR__ . '/../Middleware/RhAuth.php';
 
 
@@ -685,413 +686,73 @@ public function bancoTalentos(): void
     {
         RhAuth::requireLogin();
 
-
-        /* ========================================
-           IDENTIFICA CANDIDATO
-        ======================================== */
-
-        $id =
-            filter_input(
-                INPUT_GET,
-                'id',
-                FILTER_VALIDATE_INT
-            );
-
-
-        $origem =
-            trim(
-                $_GET['origem']
-                ?? ''
-            );
-
-
-        if (
-            !$id
-            ||
-            !in_array(
-                $origem,
-                [
-                    'vaga',
-                    'talento'
-                ],
-                true
-            )
-        ) {
-
-            $this->redirectLista(
-                'Currículo não encontrado.'
-            );
+        $id = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+        $origem = $_GET['origem'] ?? '';
+        $origem = is_string($origem) ? trim($origem) : '';
+        if (!$id || !in_array($origem, ['vaga', 'talento'], true)) {
+            $this->redirectLista('Currículo não encontrado.');
         }
-
-
-        /* ========================================
-           BUSCA CANDIDATO
-        ======================================== */
 
         try {
-
-            $pdo =
-                Database::connect();
-
-
-            $candidato =
-                $this->buscarCandidato(
-                    $pdo,
-                    (int) $id,
-                    $origem
-                );
-
-
+            $candidato = $this->buscarCandidato(Database::connect(), $id, $origem);
         } catch (Throwable $e) {
-
-            error_log(
-                'Erro download currículo RH: '
-                . $e->getMessage()
-            );
-
-
-            $this->redirectLista(
-                'Não foi possível localizar o currículo.'
-            );
+            error_log('RH: falha ao consultar candidato para download.');
+            $this->redirectLista('Não foi possível localizar o currículo.');
         }
-
-
         if (!$candidato) {
-
-            $this->redirectLista(
-                'Candidato não encontrado.'
-            );
+            $this->redirectLista('Candidato não encontrado.');
         }
 
-
-        /* ========================================
-           NOME ARMAZENADO
-        ======================================== */
-
-        $arquivoArmazenado =
-            basename(
-                (string) (
-                    $candidato[
-                        'curriculo_arquivo'
-                    ]
-                    ?? ''
-                )
-            );
-
-
-        if ($arquivoArmazenado === '') {
-
-            $this->redirectDetalhe(
-                (int) $id,
-                $origem,
-                'Este candidato não possui currículo disponível.'
-            );
+        $arquivo = (string) ($candidato['curriculo_arquivo'] ?? '');
+        if ($arquivo === '') {
+            $this->redirectDetalhe($id, $origem, 'Este candidato não possui currículo disponível.');
+        }
+        $caminho = Curriculo::localizar($arquivo, $origem === 'vaga');
+        if ($caminho === null) {
+            $this->redirectDetalhe($id, $origem, 'O arquivo do currículo não foi encontrado no servidor.');
         }
 
-
-        /* ========================================
-           DIRETÓRIO CORRETO
-        ======================================== */
-
-        $storageBase =
-            dirname(
-                __DIR__,
-                2
-            )
-            . DIRECTORY_SEPARATOR
-            . 'storage'
-            . DIRECTORY_SEPARATOR
-            . 'curriculos';
-
-
-        if ($origem === 'vaga') {
-
-            $diretorio =
-                $storageBase
-                . DIRECTORY_SEPARATOR
-                . 'candidaturas';
-
-        } else {
-
-            $diretorio =
-                $storageBase;
+        $extensao = strtolower(pathinfo($arquivo, PATHINFO_EXTENSION));
+        try {
+            $mime = Curriculo::mimeValidado($caminho, $extensao);
+        } catch (Throwable $e) {
+            error_log('RH: falha ao validar o tipo do currículo.');
+            $this->redirectDetalhe($id, $origem, 'Não foi possível validar o currículo.');
+        }
+        if ($mime === null) {
+            $this->redirectDetalhe($id, $origem, 'Não foi possível validar o currículo.');
         }
 
+        $original = basename(str_replace('\\', '/', (string) ($candidato['curriculo_nome_original'] ?? '')));
+        $nome = pathinfo($original, PATHINFO_FILENAME);
+        $nome = trim(preg_replace('/[^\p{L}\p{M}\p{N} _()-]+/u', '_', $nome) ?? '', ' _-');
+        if ($nome === '' || strlen($nome) > 160) {
+            $nome = 'curriculo';
+        }
+        $nomeAscii = trim(preg_replace('/[^A-Za-z0-9_-]/', '_', $nome), '_') ?: 'curriculo';
 
-        /* ========================================
-           CAMINHO
-        ======================================== */
+        $leitura = @fopen($caminho, 'rb');
+        if ($leitura === false) {
+            $this->redirectDetalhe($id, $origem, 'O arquivo do currículo não foi encontrado no servidor.');
+        }
+        $info = fstat($leitura);
 
-        $caminho =
-            $diretorio
-            . DIRECTORY_SEPARATOR
-            . $arquivoArmazenado;
-
-
-        $diretorioReal =
-            realpath(
-                $diretorio
-            );
-
-
-        $arquivoReal =
-            realpath(
-                $caminho
-            );
-
-
-        /* ========================================
-           VALIDA EXISTÊNCIA
-        ======================================== */
-
-        if (
-            $diretorioReal === false
-            ||
-            $arquivoReal === false
-            ||
-            !is_file(
-                $arquivoReal
-            )
-            ||
-            !is_readable(
-                $arquivoReal
-            )
-        ) {
-
-            error_log(
-                'Currículo não encontrado no storage: '
-                . $caminho
-            );
-
-
-            $this->redirectDetalhe(
-                (int) $id,
-                $origem,
-                'O arquivo do currículo não foi encontrado no servidor.'
-            );
+        while (ob_get_level() > 0 && @ob_end_clean()) {
         }
 
-
-        /* ========================================
-           PROTEÇÃO CONTRA PATH TRAVERSAL
-        ======================================== */
-
-        $prefixoPermitido =
-            rtrim(
-                $diretorioReal,
-                DIRECTORY_SEPARATOR
-            )
-            . DIRECTORY_SEPARATOR;
-
-
-        if (
-            strncasecmp(
-                $arquivoReal,
-                $prefixoPermitido,
-                strlen(
-                    $prefixoPermitido
-                )
-            )
-            !== 0
-        ) {
-
-            error_log(
-                'Tentativa de acesso inválido a currículo.'
-            );
-
-
-            http_response_code(403);
-
-            exit(
-                'Acesso não autorizado.'
-            );
+        header('Content-Type: ' . $mime);
+        header('X-Content-Type-Options: nosniff');
+        header('Cache-Control: private, no-store, no-cache, must-revalidate');
+        header('Pragma: no-cache');
+        header('Expires: 0');
+        if ($info !== false) {
+            header('Content-Length: ' . $info['size']);
         }
+        header('Content-Disposition: attachment; filename="' . $nomeAscii . '.' . $extensao
+            . '"; filename*=UTF-8\'\'' . rawurlencode($nome . '.' . $extensao));
 
-
-        /* ========================================
-           NOME ORIGINAL
-        ======================================== */
-
-        $nomeOriginal =
-            trim(
-                (string) (
-                    $candidato[
-                        'curriculo_nome_original'
-                    ]
-                    ?? ''
-                )
-            );
-
-
-        if ($nomeOriginal === '') {
-
-            $extensao =
-                pathinfo(
-                    $arquivoReal,
-                    PATHINFO_EXTENSION
-                );
-
-
-            $nomeOriginal =
-                'curriculo'
-                . (
-                    $extensao !== ''
-                        ? '.'
-                        . $extensao
-                        : ''
-                );
-        }
-
-
-        /* ========================================
-           REMOVE CARACTERES DE HEADER
-        ======================================== */
-
-        $nomeOriginal =
-            str_replace(
-                [
-                    "\r",
-                    "\n",
-                    '"'
-                ],
-                '',
-                $nomeOriginal
-            );
-
-
-        /* ========================================
-           NOME ASCII DE FALLBACK
-        ======================================== */
-
-        $nomeAscii =
-            preg_replace(
-                '/[^A-Za-z0-9._-]/',
-                '_',
-                $nomeOriginal
-            );
-
-
-        if (
-            !$nomeAscii
-            ||
-            $nomeAscii === ''
-        ) {
-
-            $nomeAscii =
-                'curriculo';
-        }
-
-
-        /* ========================================
-           MIME TYPE
-        ======================================== */
-
-        $mime =
-            'application/octet-stream';
-
-
-        if (
-            class_exists(
-                'finfo'
-            )
-        ) {
-
-            $finfo =
-                new finfo(
-                    FILEINFO_MIME_TYPE
-                );
-
-
-            $mimeDetectado =
-                $finfo->file(
-                    $arquivoReal
-                );
-
-
-            if (
-                is_string(
-                    $mimeDetectado
-                )
-                &&
-                $mimeDetectado !== ''
-            ) {
-
-                $mime =
-                    $mimeDetectado;
-            }
-        }
-
-
-        /* ========================================
-           LIMPA BUFFER
-        ======================================== */
-
-        while (
-            ob_get_level()
-            > 0
-        ) {
-
-            ob_end_clean();
-        }
-
-
-        /* ========================================
-           HEADERS DE SEGURANÇA
-        ======================================== */
-
-        header(
-            'Content-Type: '
-            . $mime
-        );
-
-
-        header(
-            'X-Content-Type-Options: nosniff'
-        );
-
-
-        header(
-            'Content-Length: '
-            . filesize(
-                $arquivoReal
-            )
-        );
-
-
-        header(
-            'Cache-Control: private, no-store, no-cache, must-revalidate'
-        );
-
-
-        header(
-            'Pragma: no-cache'
-        );
-
-
-        header(
-            'Expires: 0'
-        );
-
-
-        header(
-            'Content-Disposition: attachment; filename="'
-            . $nomeAscii
-            . '"; filename*=UTF-8\'\''
-            . rawurlencode(
-                $nomeOriginal
-            )
-        );
-
-
-        /* ========================================
-           ENVIA ARQUIVO
-        ======================================== */
-
-        readfile(
-            $arquivoReal
-        );
-
-
+        @fpassthru($leitura);
+        fclose($leitura);
         exit;
     }
 

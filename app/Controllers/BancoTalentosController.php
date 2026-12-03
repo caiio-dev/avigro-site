@@ -1,6 +1,7 @@
 <?php
 
 require_once __DIR__ . '/../Core/Database.php';
+require_once __DIR__ . '/../Core/Curriculo.php';
 
 class BancoTalentosController
 {
@@ -15,6 +16,9 @@ class BancoTalentosController
                 'Método de envio inválido.'
             );
         }
+
+
+        Curriculo::rejeitarRequisicaoGrande();
 
 
         /* ========================================
@@ -136,202 +140,14 @@ class BancoTalentosController
         /* ========================================
            CURRÍCULO
         ======================================== */
-
-        if (!isset($_FILES['curriculo'])) {
-
-            $this->redirectError(
-                'Selecione um currículo.'
-            );
-        }
-
-
-        if (
-            $_FILES['curriculo']['error']
-            !== UPLOAD_ERR_OK
-        ) {
-
-            $this->redirectError(
-                'Não foi possível receber o currículo. Tente novamente.'
-            );
-        }
-
-
-        $arquivo =
-            $_FILES['curriculo'];
-
-
-        /* ========================================
-           TAMANHO
-           5 MB
-        ======================================== */
-
-        $tamanhoMaximo =
-            5 * 1024 * 1024;
-
-
-        if (
-            $arquivo['size']
-            > $tamanhoMaximo
-        ) {
-
-            $this->redirectError(
-                'O currículo deve ter no máximo 5 MB.'
-            );
-        }
-
-
-        /* ========================================
-           VERIFICA SE É UPLOAD REAL
-        ======================================== */
-
-        if (
-            !is_uploaded_file(
-                $arquivo['tmp_name']
-            )
-        ) {
-
-            $this->redirectError(
-                'O arquivo enviado não é válido.'
-            );
-        }
-
-
-        /* ========================================
-           MIME TYPE
-        ======================================== */
-
-        if (!class_exists('finfo')) {
-
-            $this->redirectError(
-                'A extensão Fileinfo do PHP não está habilitada.'
-            );
-        }
-
-
-        $finfo =
-            new finfo(
-                FILEINFO_MIME_TYPE
-            );
-
-
-        $mime =
-            $finfo->file(
-                $arquivo['tmp_name']
-            );
-
-
-        $tiposPermitidos = [
-
-            'application/pdf'
-            => 'pdf',
-
-            'application/msword'
-            => 'doc',
-
-            'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
-            => 'docx',
-
-            'application/zip'
-            => 'docx',
-        ];
-
-
-        if (
-            !isset(
-                $tiposPermitidos[$mime]
-            )
-        ) {
-
-            $this->redirectError(
-                'Formato não permitido. Envie um currículo em PDF, DOC ou DOCX.'
-            );
-        }
-
-
-        $extensao =
-            $tiposPermitidos[$mime];
-
-
-        /* ========================================
-           GERA NOME SEGURO
-        ======================================== */
-
         try {
-
-            $nomeSeguro =
-                bin2hex(
-                    random_bytes(20)
-                )
-                . '.'
-                . $extensao;
+            $curriculo = Curriculo::salvar($_FILES['curriculo'] ?? null, false);
+        } catch (DomainException $e) {
+            $this->redirectError($e->getMessage());
         } catch (Throwable $e) {
-
-            $this->redirectError(
-                'Não foi possível processar o currículo.'
-            );
+            error_log('Banco de Talentos AVIGRO: falha ao processar currículo.');
+            $this->redirectError('Não foi possível processar o currículo. Tente novamente.');
         }
-
-
-        /* ========================================
-           DIRETÓRIO
-        ======================================== */
-
-        $diretorio =
-            dirname(__DIR__, 2)
-            . DIRECTORY_SEPARATOR
-            . 'storage'
-            . DIRECTORY_SEPARATOR
-            . 'curriculos'
-            . DIRECTORY_SEPARATOR;
-
-
-        if (!is_dir($diretorio)) {
-
-            if (
-                !mkdir(
-                    $diretorio,
-                    0755,
-                    true
-                )
-            ) {
-
-                $this->redirectError(
-                    'Não foi possível preparar a pasta de currículos.'
-                );
-            }
-        }
-
-
-        /* ========================================
-           DESTINO
-        ======================================== */
-
-        $destino =
-            $diretorio
-            . $nomeSeguro;
-
-
-        if (
-            !move_uploaded_file(
-                $arquivo['tmp_name'],
-                $destino
-            )
-        ) {
-
-            $this->redirectError(
-                'Não foi possível salvar o currículo.'
-            );
-        }
-
-
-        /* ========================================
-           NOME ORIGINAL
-        ======================================== */
-
-        $nomeOriginal =
-            basename(
-                $arquivo['name']
-            );
 
 
         /* ========================================
@@ -403,21 +219,16 @@ class BancoTalentosController
                     : null,
 
                 ':curriculo_nome_original' =>
-                $nomeOriginal,
+                $curriculo['original'],
 
                 ':curriculo_arquivo' =>
-                $nomeSeguro,
+                $curriculo['arquivo'],
             ]);
         } catch (Throwable $e) {
 
-            if (
-                isset($destino)
-                && file_exists($destino)
-            ) {
-                unlink($destino);
-            }
+            Curriculo::remover($curriculo['caminho']);
+            error_log('Banco de Talentos AVIGRO: falha ao salvar inscrição.');
 
-            error_log('Erro no Banco de Talentos AVIGRO. Código: ' . $e->getCode());
 
             $this->redirectError(
                 'Erro no banco.'
