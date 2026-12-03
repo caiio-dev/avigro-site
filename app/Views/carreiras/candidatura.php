@@ -1,12 +1,6 @@
 <?php
 
-$title =
-    'AVIGRO | Candidatura - '
-    . htmlspecialchars(
-        $vaga['titulo'],
-        ENT_QUOTES,
-        'UTF-8'
-    );
+$title = 'AVIGRO | Candidatura - ' . $vaga['titulo'];
 
 ob_start();
 

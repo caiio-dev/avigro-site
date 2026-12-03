@@ -417,8 +417,10 @@ class BancoTalentosController
                 unlink($destino);
             }
 
+            error_log('Erro no Banco de Talentos AVIGRO. Código: ' . $e->getCode());
+
             $this->redirectError(
-                'Erro no banco: ' . $e->getMessage()
+                'Erro no banco.'
             );
         }
 

@@ -10,7 +10,7 @@
         content="width=device-width, initial-scale=1.0">
 
     <title>
-        <?= $title ?? 'AVIGRO' ?>
+        <?= htmlspecialchars($title ?? 'AVIGRO', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>
     </title>
 
 
