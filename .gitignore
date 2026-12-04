@@ -28,6 +28,7 @@ public/assets/videos/
 *.[Ss][Qq][Ll]
 *.[Ss][Qq][Ll].*
 !/database/rh_login_tentativas.sql
+!/database/schema.sql
 *.dump
 *.bak
 *.backup
