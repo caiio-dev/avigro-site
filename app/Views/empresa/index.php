@@ -229,30 +229,17 @@ ob_start();
 
         <!-- FOTO 3 - FAMÍLIA / GERAÇÃO ATUAL -->
 
-        <div class="company-history-photo">
-
-            <!--
-                Quando recebermos a foto da família/geração atual,
-                substitua este placeholder por:
-
+        <!--
+            Quando recebermos a foto autorizada da família/geração atual,
+            inclua novamente este card:
+            <div class="company-history-photo">
                 <img
                     src="<?= AppUrl::basePath() ?>/assets/images/empresa/familia-avigro.jpeg"
                     alt="Família AVIGRO e continuidade entre gerações"
                     loading="lazy"
                 >
-            -->
-
-            <div class="company-photo-placeholder">
-
-                <i class="fa-solid fa-people-roof"></i>
-
-                <span>
-                    Família AVIGRO
-                </span>
-
             </div>
-
-        </div>
+        -->
 
     </div>
 

@@ -141,6 +141,11 @@
     min-width: 0;
 }
 
+.company-history-content:only-child {
+    grid-column: 1 / -1;
+    max-width: 720px;
+}
+
 .company-history-content h2 {
     margin: 0 0 30px;
 

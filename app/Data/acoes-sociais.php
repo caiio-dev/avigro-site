@@ -61,6 +61,7 @@ return [
 
     [
         'id' => 'projeto-plantar',
+        'publicada' => false,
 
         'titulo' => 'Projeto Plantar',
 
@@ -99,6 +100,7 @@ return [
 
     [
         'id' => 'dia-das-criancas',
+        'publicada' => false,
 
         'titulo' => 'Dia das Crianças',
 

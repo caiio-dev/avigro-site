@@ -623,6 +623,11 @@
 }
 
 
+.product-spec-item:only-child {
+    grid-column: 1 / -1;
+}
+
+
 .product-spec-item span {
     display: block;
 

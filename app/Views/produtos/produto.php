@@ -55,6 +55,17 @@ ob_start();
 
         <?php else: ?>
 
+            <?php
+            $temInformacao = static function (?string $valor): bool {
+                $valor = trim($valor ?? '');
+
+                return $valor !== ''
+                    && preg_match('/\b(?:em\s+atualiza[çc][ãa]o|provis[óo]ri[oa]s?)\b/iu', $valor) === 0;
+            };
+            $mostrarPeso = $temInformacao($produto['peso'] ?? null);
+            $mostrarConservacao = $temInformacao($produto['conservacao'] ?? null);
+            $mostrarInformacoes = $temInformacao($produto['informacoes'] ?? null);
+            ?>
 
             <div class="product-detail-grid">
 
@@ -121,113 +132,45 @@ ob_start();
                          ESPECIFICAÇÕES
                     ======================================== -->
 
-                    <div class="product-specifications">
+                    <?php if ($mostrarPeso || $mostrarConservacao): ?>
+                        <div class="product-specifications">
+                            <?php if ($mostrarPeso): ?>
+                                <div class="product-spec-item">
+                                    <div>
+                                        <i class="fa-solid fa-weight-hanging"></i>
+                                    </div>
+                                    <div>
+                                        <span>Peso / apresentação</span>
+                                        <strong><?= htmlspecialchars($produto['peso'], ENT_QUOTES, 'UTF-8') ?></strong>
+                                    </div>
+                                </div>
+                            <?php endif; ?>
 
-
-                        <!-- PESO -->
-
-                        <div class="product-spec-item">
-
-                            <div>
-
-                                <i class="fa-solid fa-weight-hanging"></i>
-
-                            </div>
-
-
-                            <div>
-
-                                <span>
-                                    Peso / apresentação
-                                </span>
-
-                                <strong>
-
-                                    <?= htmlspecialchars(
-                                        $produto['peso'],
-                                        ENT_QUOTES,
-                                        'UTF-8'
-                                    ) ?>
-
-                                </strong>
-
-                            </div>
-
+                            <?php if ($mostrarConservacao): ?>
+                                <div class="product-spec-item">
+                                    <div>
+                                        <i class="fa-solid fa-snowflake"></i>
+                                    </div>
+                                    <div>
+                                        <span>Conservação</span>
+                                        <strong><?= htmlspecialchars($produto['conservacao'], ENT_QUOTES, 'UTF-8') ?></strong>
+                                    </div>
+                                </div>
+                            <?php endif; ?>
                         </div>
-
-
-                        <!-- CONSERVAÇÃO -->
-
-                        <div class="product-spec-item">
-
-                            <div>
-
-                                <i class="fa-solid fa-snowflake"></i>
-
-                            </div>
-
-
-                            <div>
-
-                                <span>
-                                    Conservação
-                                </span>
-
-                                <strong>
-
-                                    <?= htmlspecialchars(
-                                        $produto['conservacao'],
-                                        ENT_QUOTES,
-                                        'UTF-8'
-                                    ) ?>
-
-                                </strong>
-
-                            </div>
-
-                        </div>
-
-
-                    </div>
+                    <?php endif; ?>
 
 
                     <!-- ========================================
                          INFORMAÇÕES
                     ======================================== -->
 
-                    <div class="product-more-info">
-
-                        <h2>
-                            Informações do produto
-                        </h2>
-
-                        <p>
-
-                            <?= htmlspecialchars(
-                                $produto['informacoes'],
-                                ENT_QUOTES,
-                                'UTF-8'
-                            ) ?>
-
-                        </p>
-
-                    </div>
-
-
-                    <!-- ========================================
-                         AVISO
-                    ======================================== -->
-
-                    <div class="product-update-notice">
-
-                        <i class="fa-solid fa-circle-info"></i>
-
-                        <p>
-                            Algumas informações técnicas
-                            estão sendo atualizadas.
-                        </p>
-
-                    </div>
+                    <?php if ($mostrarInformacoes): ?>
+                        <div class="product-more-info">
+                            <h2>Informações do produto</h2>
+                            <p><?= htmlspecialchars($produto['informacoes'], ENT_QUOTES, 'UTF-8') ?></p>
+                        </div>
+                    <?php endif; ?>
 
 
                 </div>
