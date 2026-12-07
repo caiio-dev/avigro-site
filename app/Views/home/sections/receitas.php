@@ -32,7 +32,8 @@
 
                     <video
                         class="recipe-video"
-                        src="<?= AppUrl::basePath() ?>/assets/videos/coxinha.mp4"
+                        src="<?= AppUrl::basePath() ?>/assets/videos/coxinha-web.mp4"
+                        poster="<?= AppUrl::basePath() ?>/assets/images/video-posters/coxinha.jpg"
                         preload="metadata"
                         playsinline
                         controls>
@@ -70,7 +71,8 @@
 
                     <video
                         class="recipe-video"
-                        src="<?= AppUrl::basePath() ?>/assets/videos/pãoliça.mp4"
+                        src="<?= AppUrl::basePath() ?>/assets/videos/paolica-web.mp4"
+                        poster="<?= AppUrl::basePath() ?>/assets/images/video-posters/paolica.jpg"
                         preload="metadata"
                         playsinline
                         controls>
@@ -108,7 +110,8 @@
 
                     <video
                         class="recipe-video"
-                        src="<?= AppUrl::basePath() ?>/assets/videos/sobrecoxa.mp4"
+                        src="<?= AppUrl::basePath() ?>/assets/videos/sobrecoxa-web.mp4"
+                        poster="<?= AppUrl::basePath() ?>/assets/images/video-posters/sobrecoxa.jpg"
                         preload="metadata"
                         playsinline
                         controls>

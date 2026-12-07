@@ -6,9 +6,10 @@
         muted
         loop
         playsinline
+        poster="<?= AppUrl::basePath() ?>/assets/images/video-posters/hero.jpg"
     >
         <source
-            src="<?= AppUrl::basePath() ?>/assets/videos/CARTELADO-2.mp4"
+            src="<?= AppUrl::basePath() ?>/assets/videos/hero-web.mp4"
             type="video/mp4"
         >
     </video>

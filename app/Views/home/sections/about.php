@@ -11,9 +11,10 @@
                 loop
                 playsinline
                 preload="metadata"
+                poster="<?= AppUrl::basePath() ?>/assets/images/video-posters/fabrica.jpg"
             >
                 <source
-                    src="<?= AppUrl::basePath() ?>/assets/videos/fabrica01.mp4"
+                    src="<?= AppUrl::basePath() ?>/assets/videos/fabrica-web.mp4"
                     type="video/mp4"
                 >
 
