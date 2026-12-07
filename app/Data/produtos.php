@@ -23,7 +23,7 @@ return [
         'categoria' => 'Bandejas',
         'imagem' => 'COXA.png',
         'descricao' => 'Sabor e qualidade em cada embalagem.',
-        'peso' => 'Informação em atualização',
+        'peso' => '1 kg',
         'conservacao' => 'Informação em atualização',
         'informacoes' => 'Informações adicionais em atualização.'
     ],
